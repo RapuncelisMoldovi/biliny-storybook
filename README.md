@@ -89,9 +89,17 @@ See `src/foundations/contributing.mdx` for the long version.
 
 ## Deployment
 
-`npm run build-storybook` emits a static site in `storybook-static/`. The bundle uses a relative base,
-so it can be served from a repository subpath (GitHub Pages) or a domain root. The CI workflow builds
-and uploads it as an artifact.
+`npm run build-storybook` emits a static site in `storybook-static/` with a relative asset base, so the
+same artifact works at a domain root and under a repository subpath.
+
+The site is live at <https://rapuncelismoldovi.github.io/biliny-storybook/>, published from the
+`gh-pages` branch. CI and Actions-deployment templates are in [`docs/ci`](docs/ci/README.md); enabling
+them needs the `workflow` token scope, which the repository-creating account does not have.
+
+## Screenshots
+
+The visual record is in [`docs/screens`](docs/screens/README.md): the three full screens at 1440×900,
+the button variants and the colour palette.
 
 ## Consuming it from `apps/web` (M0)
 

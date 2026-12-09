@@ -1,0 +1,22 @@
+# Screenshots
+
+Captured from the running gallery at 1440×900 canvas scale, dark manager theme.
+
+| File | What it shows |
+|---|---|
+| `travel-1440.png` | `Screens/Путешествие · Full` |
+| `combat-1440.png` | `Screens/Бой · Full` |
+| `hero-1440.png` | `Screens/Герой · Full` |
+| `button.png` | `Components/Button · Variants` with the docs page |
+| `color.png` | `Foundations/Color · Palette` |
+
+## Refreshing them
+
+1. `npm run storybook` and open the story.
+2. Set the browser to at least 1600 px wide so the screen frame reaches 1:1.
+3. Hide the addon panel (the `A` key) for full-screen captures.
+4. Save as PNG at 1440×900 for screens, viewport-size for docs pages.
+5. Replace the file here and mention it in the pull request.
+
+Chromatic is not wired: there is no token. Until there is, this folder is the visual record and the
+`play`-free stories keep the markup honest.
