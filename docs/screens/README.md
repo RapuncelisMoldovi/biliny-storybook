@@ -9,6 +9,7 @@ Captured from the running gallery at 1440×900 canvas scale, dark manager theme.
 | `hero-1440.png` | `Screens/Герой · Full` |
 | `button.png` | `Components/Button · Variants` with the docs page |
 | `color.png` | `Foundations/Color · Palette` |
+| `live-page.png` | The deployed gallery at 1920 px, screen frame at 1:1 |
 
 ## Refreshing them
 
