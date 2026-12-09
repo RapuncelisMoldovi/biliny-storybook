@@ -1,5 +1,6 @@
 import type { Preview } from "@storybook/react-vite";
 import { withGallery } from "../src/storybook/decorators";
+import { storybookTheme } from "./theme";
 import "../src/styles/index.css";
 
 const preview: Preview = {
@@ -49,6 +50,7 @@ const preview: Preview = {
   },
   parameters: {
     layout: "centered",
+    docs: { theme: storybookTheme },
     controls: { expanded: true },
     a11y: { test: "error" },
     options: {
