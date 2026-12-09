@@ -5,8 +5,8 @@ export const hero = {
   name: "Ведагор",
   cls: "Ратник",
   level: 5,
-  hp: { value: 96, max: 130 },
-  sp: { value: 22, max: 30 },
+  hp: { value: 170, max: 170 },
+  sp: { value: 25, max: 25 },
   gold: 2,
   silver: 50,
   forces: { value: 14, max: 20 },
@@ -14,6 +14,12 @@ export const hero = {
   armor: "7 (26%)",
   crit: "7.5%",
   dodge: "3%",
+} as const;
+
+/** The same hero mid-fight: the map is out of combat, the fight is not. */
+export const heroCombat = {
+  hp: { value: 149, max: 170 },
+  sp: { value: 23, max: 25 },
 } as const;
 
 export const enemy = {

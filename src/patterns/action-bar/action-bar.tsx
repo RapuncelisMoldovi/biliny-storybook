@@ -1,37 +1,24 @@
 import type { ReactNode } from "react";
-import { Button } from "../../components/button/button";
 import { SkillButton, type SkillButtonProps } from "../../components/skill-button/skill-button";
 
 export type ActionBarProps = {
-  /** Combat: eleven 64 px squares. */
+  /** Eleven 64 px squares in four groups. */
   skills?: SkillButtonProps[];
-  /** Travel: a hint and a single primary action. */
+  /** Optional line above the tiles; screens usually leave it empty. */
   hint?: ReactNode;
-  action?: { label: string; onClick?: () => void };
 };
 
 /**
- * The 88 px footer. Combat carries square abilities with hover tooltips; travel carries
- * a hint and one action. The retreat sits on the far right, away from the rotation.
+ * The 88 px footer of combat: square abilities with hover tooltips, grouped by kind and
+ * retreat pushed to the far edge. The map's confirmation lives in the destination card,
+ * not here.
  */
-export function ActionBar({ skills, hint, action }: ActionBarProps) {
-  if (hint || action) {
-    return (
-      <footer className="action-bar action-bar--travel">
-        <p className="action-bar__hint">{hint}</p>
-        {action ? (
-          <Button variant="primary" size="lg" onClick={action.onClick}>
-            {action.label}
-          </Button>
-        ) : null}
-      </footer>
-    );
-  }
-
+export function ActionBar({ skills, hint }: ActionBarProps) {
   const list = skills ?? [];
 
   return (
-    <footer className="action-bar action-bar--skills" role="toolbar" aria-label="Действия в бою">
+    <footer className="action-bar action-bar--skills" role="group" aria-label="Действия в бою">
+      {hint ? <p className="action-bar__hint">{hint}</p> : null}
       {list.map((skill, index) => {
         const edge = list.length === 1 ? "center" : index < 2 ? "start" : index >= list.length - 2 ? "end" : "center";
         return (

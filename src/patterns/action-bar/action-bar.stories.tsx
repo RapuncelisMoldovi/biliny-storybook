@@ -11,9 +11,9 @@ const meta = {
     docs: {
       description: {
         component:
-          "The 88 px footer. Combat carries eleven 64 px squares: the art sits inside, the cost on a corner badge, and " +
-          "the name with its description opens on hover or keyboard focus. The retreat sits on the far right. Travel " +
-          "keeps one primary action and a hint.",
+          "The 88 px footer of combat: eleven 64 px squares in four groups. The art sits inside, the cost on a corner " +
+          "badge, and the name with its description opens on hover or keyboard focus. The retreat sits on the far right. " +
+          "The map's travel confirmation is not here — it lives in the destination card.",
       },
     },
   },
@@ -30,14 +30,3 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Combat: Story = { args: { skills: combatSkills } };
-
-export const Travel: Story = {
-  args: {
-    hint: (
-      <>
-        До веси — <b>2 перехода</b>. Сил хватит на 7.
-      </>
-    ),
-    action: { label: "Идти · 1 сила" },
-  },
-};

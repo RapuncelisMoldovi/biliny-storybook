@@ -4,7 +4,7 @@ import { HeroRail } from "../../patterns/hero-rail/hero-rail";
 import { EnemyCard } from "../../patterns/enemy-card/enemy-card";
 import { CombatLog } from "../../patterns/combat-log/combat-log";
 import { ActionBar } from "../../patterns/action-bar/action-bar";
-import { combatSkills, enemy, hero, logLines, prayers, statuses } from "../../fixtures";
+import { combatSkills, enemy, hero, heroCombat, logLines, prayers, statuses } from "../../fixtures";
 import { ScreenState, type ScreenStateKind } from "../screen-state";
 import "../screens.css";
 
@@ -15,7 +15,7 @@ export type CombatScreenProps = {
 };
 
 /** «Бой»: art band, rail, enemy card, log, eleven actions. */
-export function CombatScreen({ state = "full", enemyHp = enemy.hp.value, playerHp = hero.hp.value }: CombatScreenProps) {
+export function CombatScreen({ state = "full", enemyHp = enemy.hp.value, playerHp = heroCombat.hp.value }: CombatScreenProps) {
   return (
     <div className="app">
       <TopBar
@@ -52,8 +52,8 @@ export function CombatScreen({ state = "full", enemyHp = enemy.hp.value, playerH
                 name={hero.name}
                 cls={hero.cls}
                 level={hero.level}
-                hp={{ value: playerHp, max: hero.hp.max }}
-                sp={hero.sp}
+                hp={{ value: playerHp, max: heroCombat.hp.max }}
+                sp={heroCombat.sp}
                 statuses={statuses}
                 prayers={prayers}
                 footnotes={["Покровители: Перун · Мокошь", "Ранги: Выпад 2 · Стойка 1 · Клич 1"]}

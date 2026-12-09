@@ -1,0 +1,68 @@
+.destination-card {
+  display: flex;
+  flex: 0 0 280px;
+  flex-direction: column;
+  gap: 16px;
+  width: 280px;
+  padding: 24px;
+  border-left: 1px solid var(--line);
+  background: var(--panel-2);
+}
+
+.destination-card h2 {
+  font-family: var(--serif);
+  font-size: var(--fs-18);
+  font-weight: 700;
+}
+
+.destination-card p {
+  color: var(--muted);
+}
+
+.destination-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.destination-card__body .btn {
+  margin-top: auto;
+}
+
+.destination-card__hint {
+  color: var(--dim);
+  font-size: var(--fs-12);
+}
+
+.destination-facts {
+  width: 100%;
+}
+
+.destination-facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.destination-facts dt {
+  color: var(--muted);
+}
+
+.destination-facts dd {
+  text-align: right;
+}
+
+.status-note {
+  padding: 12px;
+  border-left: 2px solid var(--gold);
+  background: var(--panel);
+  color: var(--gold-bright);
+}
+
+.status-note--muted {
+  border-left-color: var(--muted);
+  color: var(--muted);
+}

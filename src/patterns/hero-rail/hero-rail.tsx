@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { ArtSlot } from "../../components/art-slot/art-slot";
 import { Bar } from "../../components/bar/bar";
 import { Chip, type ChipTone } from "../../components/chip/chip";
@@ -13,10 +14,12 @@ export type HeroRailProps = {
   statuses?: { label: string; tone: ChipTone }[];
   prayers?: { name: string; cost: number; cooldown: number }[];
   footnotes?: string[];
+  /** The map adds its section list under the hero; combat passes nothing. */
+  children?: ReactNode;
 };
 
 /** The left rail: portrait, name, two bars, statuses, prayers. 320 px, never wider. */
-export function HeroRail({ name, cls, level, hp, sp, statuses = [], prayers = [], footnotes = [] }: HeroRailProps) {
+export function HeroRail({ name, cls, level, hp, sp, statuses = [], prayers = [], footnotes = [], children }: HeroRailProps) {
   return (
     <aside className="rail" aria-label="Состояние героя">
       <div className="hero-card">
@@ -85,6 +88,8 @@ export function HeroRail({ name, cls, level, hp, sp, statuses = [], prayers = []
           ))}
         </div>
       ) : null}
+
+      {children}
     </aside>
   );
 }

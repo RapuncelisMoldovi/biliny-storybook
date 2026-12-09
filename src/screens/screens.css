@@ -5,13 +5,43 @@
 }
 
 .map {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  padding: 24px;
+}
+
+.map__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.map__head h1 {
+  font-family: var(--serif);
+  font-size: var(--fs-28);
+  font-weight: 700;
+}
+
+.map__lead {
+  color: var(--muted);
+  font-size: var(--fs-12);
+}
+
+.map__surface {
   position: relative;
   flex: 1;
+  min-height: 0;
   overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
   background: radial-gradient(120% 90% at 30% 20%, var(--map-a) 0%, var(--map-b) 45%, var(--map-c) 100%);
 }
 
-.map svg {
+.map__surface svg {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -128,6 +158,17 @@
   background: var(--badge-bg);
   font-size: var(--fs-12);
   white-space: nowrap;
+}
+
+.map-node__sub {
+  color: var(--dim);
+  font-size: var(--fs-12);
+  white-space: nowrap;
+}
+
+.map-node--current .map-node__label {
+  border-color: var(--gold);
+  color: var(--gold-bright);
 }
 
 .map-node[aria-pressed="true"] .map-node__pin {
