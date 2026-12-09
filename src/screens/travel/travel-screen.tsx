@@ -81,7 +81,7 @@ export type TravelScreenProps = {
 export function TravelScreen({ state = "full", selected = "ostrog" }: TravelScreenProps) {
   return (
     <div className="app">
-      <TopBar region="ЗАРЕЧЬЕ" place="у Острога" forces={hero.forces} silver={hero.silver} level={hero.level} />
+      <TopBar region="ЗАРЕЧЬЕ" place="у Острога" forces={hero.forces} gold={hero.gold} silver={hero.silver} level={hero.level} />
       <main className="travel-main">
         <HeroRail
           name={hero.name}

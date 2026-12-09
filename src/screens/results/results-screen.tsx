@@ -16,7 +16,7 @@ export function ResultsScreen({ outcome = "win", levelUp = false }: ResultsScree
           levelUp={levelUp}
           rows={[
             { label: "Опыт", value: outcome === "win" ? "+120" : "+30" },
-            { label: "Сребреники", value: outcome === "win" ? "+80" : "0" },
+            { label: "Сребреники", value: outcome === "win" ? "+80" : "0", icon: "silver" },
             { label: "Убито", value: outcome === "win" ? "3" : "1" },
           ]}
           loot={outcome === "win" ? ["Меч железный", "Зелье крови · 2"] : []}

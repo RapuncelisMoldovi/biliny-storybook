@@ -38,7 +38,7 @@ export function HeroScreen({ state = "full", tooltip = false, filter = "all" }: 
         region="ОСТРОГ"
         place="лист героя"
         forces={hero.forces}
-        silver={hero.silver}
+        gold={hero.gold} silver={hero.silver}
         level={hero.level}
         back={{ href: "#travel", label: "Вернуться на карту" }}
       />

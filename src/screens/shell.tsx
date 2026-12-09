@@ -18,7 +18,7 @@ export function ScreenShell({ title, sub, back, children }: ScreenShellProps) {
         region="ОСТРОГ"
         place={title.toLowerCase()}
         forces={hero.forces}
-        silver={hero.silver}
+        gold={hero.gold} silver={hero.silver}
         level={hero.level}
         back={back ?? { href: "#travel", label: "Вернуться на карту" }}
       />

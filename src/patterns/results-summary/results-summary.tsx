@@ -1,8 +1,9 @@
 import { Button } from "../../components/button/button";
+import { Icon, type IconName } from "../../components/icon/icon";
 
 export type ResultsProps = {
   outcome: "win" | "loss";
-  rows: { label: string; value: string }[];
+  rows: { label: string; value: string; icon?: IconName }[];
   loot?: string[];
   levelUp?: boolean;
   onContinue?: () => void;
@@ -17,7 +18,10 @@ export function ResultsSummary({ outcome, rows, loot = [], levelUp = false, onCo
       <div className="results__rows">
         {rows.map((row) => (
           <div className="results__row" key={row.label}>
-            <span className="muted">{row.label}</span>
+            <span className="muted results__label">
+              {row.icon ? <Icon name={row.icon} size={20} /> : null}
+              {row.label}
+            </span>
             <span className="num">{row.value}</span>
           </div>
         ))}

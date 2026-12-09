@@ -12,6 +12,7 @@
 | 2026-12-09 | No icon package | Twelve glyphs cover the current screens; a real icon set is a later pass |
 | 2026-12-09 | Rarity is the frame colour, not a badge inside the frame | Owner decision: the six tiers read from the border colour of the slot, bag cell, item card and merchant row. The tier name stays in the accessible name and the tooltip. The game mockups and `docs/ui/design-system.md` still describe shape badges and need the same change |
 | 2026-12-09 | Divine equipment shimmers in pure CSS | A 9 s light walks the 2 px frame, three motes rise inside and one four-pointed star blooms per turn. No JS, no canvas, no extra DOM beyond three spans; the animation is off and the dust/star hidden under reduced motion |
+| 2026-12-09 | Painted gold, silver and heart icons | Owner-supplied 64 px sources, shown at 20 px beside a price or a purse value and at 16 px beside the health bar. They replace the «2 зл 50 ср» string with two coin pills, so the top bar reads as numbers plus a familiar mark |
 
 ## Measured contrast
 

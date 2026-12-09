@@ -18,6 +18,7 @@ const meta = {
     region: "ЗАРЕЧЬЕ",
     place: "у Острога",
     forces: hero.forces,
+    gold: hero.gold,
     silver: hero.silver,
     level: hero.level,
   },

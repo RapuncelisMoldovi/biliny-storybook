@@ -435,3 +435,20 @@
 .merchant-offer--divine {
   border-color: var(--gold-bright);
 }
+.statline__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.merchant-offer__price {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.results__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}

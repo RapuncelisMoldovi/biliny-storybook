@@ -1,4 +1,5 @@
 import { Button } from "../../components/button/button";
+import { Icon } from "../../components/icon/icon";
 import { RARITIES, type Rarity } from "../../components/rarity/rarity";
 
 export type MerchantOfferProps = {
@@ -19,7 +20,9 @@ export function MerchantOffer({ name, rarity, meta, price, affordable = true, on
         {meta ? <span className="dim" style={{ fontSize: 12 }}>{meta}</span> : null}
         <span className="sr-only">{RARITIES[rarity].name}</span>
       </div>
-      <span className="merchant-offer__price num">{price} ср</span>
+      <span className="merchant-offer__price num">
+        <Icon name="silver" size={20} /> {price} ср
+      </span>
       <Button size="sm" variant={affordable ? "primary" : "ghost"} disabled={!affordable} onClick={onBuy}>
         {affordable ? "Купить" : "Не хватает"}
       </Button>

@@ -22,7 +22,7 @@ export function CombatScreen({ state = "full", enemyHp = enemy.hp.value, playerH
         region="ЗАРЕЧЬЕ"
         place="Заброшенная весь"
         forces={hero.forces}
-        silver={hero.silver}
+        gold={hero.gold} silver={hero.silver}
         level={hero.level}
         back={{ href: "#map", label: "Покинуть бой и вернуться на карту", retreat: true }}
       />
