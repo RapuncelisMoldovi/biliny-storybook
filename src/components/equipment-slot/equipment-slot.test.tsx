@@ -12,8 +12,24 @@ describe("EquipmentSlot", () => {
   });
 
   it("names the empty slot instead of leaving an unlabelled square", () => {
-    render(<EquipmentSlot slotName="Щит" empty />);
-    expect(screen.getByRole("button", { name: "Щит: пусто" })).toBeInTheDocument();
+    render(<EquipmentSlot slotName="Оберег" empty />);
+    expect(screen.getByRole("button", { name: "Оберег: пусто" })).toBeInTheDocument();
+  });
+
+  it("shows the same silhouette filled and dimmed when empty", () => {
+    const { rerender } = render(<EquipmentSlot slotName="Оружие" itemName="Меч зари" rarity="divine" art="weapon" />);
+    expect(document.querySelector(".equip__art")).not.toHaveClass("equip__art--empty");
+
+    rerender(<EquipmentSlot slotName="Оружие" empty art="weapon" />);
+    expect(document.querySelector(".equip__art")).toHaveClass("equip__art--empty");
+  });
+
+  it("marks the selected empty slot with the gold frame and caption", () => {
+    render(<EquipmentSlot slotName="Оружие" empty art="weapon" selected />);
+    const slot = screen.getByRole("button", { name: "Оружие: пусто" });
+    expect(slot).toHaveClass("equip__slot--empty", "equip__slot--selected");
+    expect(slot).toHaveAttribute("aria-pressed", "true");
+    expect(document.querySelector(".equip__caption--selected")).toHaveTextContent("Оружие");
   });
 
   it("puts three motes of dust inside a divine frame, and nowhere else", () => {

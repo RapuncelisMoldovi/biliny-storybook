@@ -1,20 +1,21 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import type { DollSlot } from "./paper-doll";
 import { PaperDoll } from "./paper-doll";
 
-const left = [
-  { slotName: "Шлем", itemName: "Шапка", rarity: "common" as const, glyph: "▲" },
-  { slotName: "Доспех", itemName: "Кольчуга", rarity: "solid" as const, glyph: "▣" },
-  { slotName: "Перчатки", itemName: "Рукавицы", rarity: "common" as const, glyph: "✋" },
-  { slotName: "Поножи", itemName: "Ноговицы", rarity: "common" as const, glyph: "Ⅱ" },
-  { slotName: "Сапоги", itemName: "Сапоги", rarity: "rare" as const, glyph: "▽" },
+const left: DollSlot[] = [
+  { slotName: "Оружие", itemName: "Меч железный", rarity: "common", art: "weapon" },
+  { slotName: "Перчатки", itemName: "Рукавицы", rarity: "common", art: "gloves" },
+  { slotName: "Кольцо", itemName: "Кольцо", rarity: "common", art: "ring" },
+  { slotName: "Пояс", itemName: "Пояс", rarity: "common", art: "belt" },
+  { slotName: "Сапоги", itemName: "Сапоги", rarity: "common", art: "boots" },
 ];
 
-const right = [
-  { slotName: "Оружие", itemName: "Меч железный", rarity: "common" as const, glyph: "⚔" },
-  { slotName: "Щит", empty: true },
-  { slotName: "Амулет", itemName: "Оберег", rarity: "epic" as const, glyph: "◈" },
-  { slotName: "Плащ", itemName: "Плащ", rarity: "common" as const, glyph: "◤" },
-  { slotName: "Кольцо", empty: true },
+const right: DollSlot[] = [
+  { slotName: "Шлем", itemName: "Шапка", rarity: "common", art: "helm" },
+  { slotName: "Нагрудник", itemName: "Кольчуга", rarity: "solid", art: "chest" },
+  { slotName: "Амулет", itemName: "Оберег", rarity: "rare", art: "amulet" },
+  { slotName: "Поножи", itemName: "Ноговицы", rarity: "common", art: "legs" },
+  { slotName: "Оберег", itemName: "Оберег-клык", rarity: "legendary", art: "charm" },
 ];
 
 const meta = {
@@ -25,8 +26,8 @@ const meta = {
     docs: {
       description: {
         component:
-          "Ten equipment slots and the portrait between them. Empty slots keep the caption and the dashed border, so the " +
-          "player can see what is missing without hovering.",
+          "Ten equipment slots and the 264×392 painted portrait between them. Empty slots repeat the silhouette dimmed " +
+          "behind a dashed frame and keep the caption, so the player can see what is missing without hovering.",
       },
     },
   },
@@ -41,17 +42,15 @@ export const Geared: Story = {};
 export const DivineRelic: Story = {
   name: "Divine relic",
   args: {
-    right: right.map((slot) =>
-      slot.slotName === "Амулет"
-        ? { ...slot, itemName: "Оберег Сварога", rarity: "divine" as const }
-        : slot,
+    left: left.map((slot) =>
+      slot.slotName === "Оружие" ? { ...slot, itemName: "Меч зари", rarity: "divine" as const } : slot,
     ),
   },
 };
 
 export const Empty: Story = {
   args: {
-    left: left.map((slot) => ({ ...slot, empty: true, itemName: undefined })),
-    right: right.map((slot) => ({ ...slot, empty: true, itemName: undefined })),
+    left: left.map((slot) => ({ ...slot, empty: true, itemName: undefined, rarity: undefined })),
+    right: right.map((slot) => ({ ...slot, empty: true, itemName: undefined, rarity: undefined })),
   },
 };

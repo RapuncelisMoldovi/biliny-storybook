@@ -160,26 +160,78 @@ export const combatSkills: SkillButtonProps[] = [
 ];
 
 export const stats = [
-  { name: "Сила", description: "+2% к урону оружием", profile: "Ратник", value: 8 },
-  { name: "Ловкость", description: "+1% к уклонению и криту", profile: "Стрелец", value: 5 },
-  { name: "Ум", description: "+1 к силе молитв", profile: "Волхв", value: 5 },
-  { name: "Воля", description: "+1 к запасу духа", profile: "Пластун", value: 5 },
-  { name: "Живучесть", description: "+3 к здоровью", profile: "Ратник", value: 8 },
+  {
+    name: "Сила",
+    description: "+5% к урону за очко",
+    profile: "Ратник",
+    profilePrefix: true,
+    value: 10,
+    icon: "str" as const,
+    allocated: "+2",
+  },
+  {
+    name: "Ловкость",
+    description: "крит и уклонение",
+    profile: "Стрелец, Пластун",
+    profilePrefix: false,
+    value: 5,
+    icon: "agi" as const,
+  },
+  {
+    name: "Разум",
+    description: "Дух и урон магии",
+    profile: "Волхв",
+    profilePrefix: false,
+    value: 5,
+    icon: "mind" as const,
+  },
+  {
+    name: "Воля",
+    description: "магрезист, дебаффы",
+    profile: "любому классу",
+    profilePrefix: false,
+    value: 5,
+    icon: "will" as const,
+  },
+  {
+    name: "Живучесть",
+    description: "+10 здоровья за очко",
+    profile: "любому классу",
+    profilePrefix: false,
+    value: 10,
+    icon: "vit" as const,
+    allocated: "+2",
+  },
 ];
 
 export const derived = [
+  { name: "Здоровье", value: "170" },
+  { name: "Дух", value: "25" },
   { name: "Урон", value: "14" },
-  { name: "Броня", value: "7 · снижение 26%" },
+  { name: "Броня", value: "0 · снижение 0%" },
   { name: "Крит", value: "7.5%" },
   { name: "Уклонение", value: "3%" },
 ];
 
 export const bagItems = [
-  { name: "Меч железный", glyph: "⚔", rarity: "common" as const, category: "weapon" as const },
-  { name: "Топор тяжёлый", glyph: "🪓", rarity: "solid" as const, category: "weapon" as const },
-  { name: "Кольчуга", glyph: "▣", rarity: "solid" as const, category: "armor" as const },
-  { name: "Зелье крови", glyph: "♥", rarity: "common" as const, category: "potion" as const },
-  { name: "Клинок Перуна", glyph: "⚡", rarity: "legendary" as const, category: "weapon" as const },
+  { name: "Меч железный", art: "weapon" as const, rarity: "common" as const, category: "weapon" as const },
+  { name: "Топор тяжёлый", art: "weapon" as const, rarity: "solid" as const, category: "weapon" as const },
+  { name: "Кинжал", art: "weapon" as const, rarity: "common" as const, category: "weapon" as const },
+  { name: "Рубаха льняная", art: "chest" as const, rarity: "common" as const, category: "armor" as const },
+  { name: "Стёганый доспех", art: "chest" as const, rarity: "solid" as const, category: "armor" as const },
+  { name: "Шлем", art: "helm" as const, rarity: "common" as const, category: "armor" as const },
+  { name: "Ноговицы", art: "legs" as const, rarity: "common" as const, category: "armor" as const },
+  { name: "Рукавицы", art: "gloves" as const, rarity: "common" as const, category: "armor" as const },
+  { name: "Сапоги", art: "boots" as const, rarity: "common" as const, category: "armor" as const },
+  { name: "Пояс", art: "belt" as const, rarity: "common" as const, category: "armor" as const },
+  { name: "Кольцо", art: "ring" as const, rarity: "common" as const, category: "jewel" as const },
+  { name: "Оберег", art: "amulet" as const, rarity: "common" as const, category: "jewel" as const },
+  { name: "Зелье здоровья", glyph: "◍", rarity: "common" as const, category: "use" as const },
+  { name: "Настой духа", glyph: "✦", rarity: "common" as const, category: "use" as const },
+  { name: "Кольчужные поножи", art: "legs" as const, rarity: "rare" as const, category: "armor" as const },
+  { name: "Шелом кованый", art: "helm" as const, rarity: "epic" as const, category: "armor" as const },
+  { name: "Оберег-клык", art: "charm" as const, rarity: "legendary" as const, category: "jewel" as const },
+  { name: "Меч зари", art: "weapon" as const, rarity: "divine" as const, category: "weapon" as const },
 ];
 
 export const tasks = [

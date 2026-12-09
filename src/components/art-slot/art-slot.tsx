@@ -8,16 +8,18 @@ export type ArtSlotProps = {
   height: number;
   /** What a screen reader hears. Decorative slots pass an empty label. */
   label?: string;
+  /** Real illustration. Omit it and the slot shows the id and size placeholder. */
+  src?: string;
   className?: string;
   style?: CSSProperties;
   children?: ReactNode;
 };
 
 /**
- * A placeholder with the slot id and the real size, so layout is wrong on purpose
- * rather than by accident. The toolbar can outline every slot and print its id.
+ * A named slot with a fixed size. With `src` it shows the real illustration; without
+ * it the slot prints the id and size so a missing asset is obvious rather than silent.
  */
-export function ArtSlot({ id, width, height, label, className, style, children }: ArtSlotProps) {
+export function ArtSlot({ id, width, height, label, src, className, style, children }: ArtSlotProps) {
   return (
     <div
       className={["art-slot", className].filter(Boolean).join(" ")}
@@ -27,12 +29,16 @@ export function ArtSlot({ id, width, height, label, className, style, children }
       aria-label={label}
       aria-hidden={label ? undefined : true}
     >
-      {children ?? (
-        <span className="art-slot__label">
-          {id}
-          <br />
-          {width}×{height}
-        </span>
+      {src ? (
+        <img className="art-slot__image" src={src} alt="" aria-hidden="true" />
+      ) : (
+        (children ?? (
+          <span className="art-slot__label">
+            {id}
+            <br />
+            {width}×{height}
+          </span>
+        ))
       )}
     </div>
   );

@@ -1,3 +1,5 @@
+import { HERO_ART } from "../../assets/hero";
+import type { GearArt } from "../../assets/gear";
 import { ArtSlot } from "../../components/art-slot/art-slot";
 import { EquipmentSlot } from "../../components/equipment-slot/equipment-slot";
 import type { Rarity } from "../../components/rarity/rarity";
@@ -7,7 +9,9 @@ export type DollSlot = {
   itemName?: string;
   rarity?: Rarity;
   glyph?: string;
+  art?: GearArt;
   empty?: boolean;
+  selected?: boolean;
 };
 
 export type PaperDollProps = {
@@ -19,9 +23,9 @@ export type PaperDollProps = {
 };
 
 /**
- * Ten slots around a portrait. The portrait is exactly as tall as the five-slot
- * column: 5 × (56 slot + 4 caption gap + 16 caption) + 4 × 12 column gap = 428.
- * The art therefore ends on the same line as «Сапоги» and «Кольцо».
+ * Ten slots around the painted portrait. Each slot is 76 px (56 square, 4 gap,
+ * 16 caption) on an 84 px step; the 264×392 art is the height of the five slot
+ * squares, so it ends level with the last slot. The step matches the mockups.
  */
 export function PaperDoll({ name, cls, level, left, right }: PaperDollProps) {
   return (
@@ -32,7 +36,7 @@ export function PaperDoll({ name, cls, level, left, right }: PaperDollProps) {
         ))}
       </div>
       <div className="doll__center">
-        <ArtSlot id="class_ratnik" width={232} height={428} label={`Портрет: ${name}`} />
+        <ArtSlot id="class_ratnik" width={264} height={392} src={HERO_ART.full} label={`Портрет: ${name}`} />
         <span className="doll__name">
           {name} · {cls} · ур. {level}
         </span>

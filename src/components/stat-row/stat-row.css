@@ -9,9 +9,23 @@
   background: var(--cell-bg);
 }
 
+.stat-row__icon {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
 .stat-row__name {
   flex: 0 0 88px;
   font-size: var(--fs-14);
+}
+
+.stat-row__alloc {
+  flex: 0 0 24px;
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: var(--fs-12);
 }
 
 .stat-row__desc {

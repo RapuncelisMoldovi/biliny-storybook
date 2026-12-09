@@ -1,7 +1,16 @@
+import type { StatIcon } from "../../assets/stats";
 import { StatRow } from "../../components/stat-row/stat-row";
 import { Button } from "../../components/button/button";
 
-export type StatEntry = { name: string; description: string; profile?: string; value: number };
+export type StatEntry = {
+  name: string;
+  description: string;
+  profile?: string;
+  profilePrefix?: boolean;
+  value: number;
+  icon?: StatIcon;
+  allocated?: string;
+};
 export type DerivedEntry = { name: string; value: string };
 
 export type StatBlockProps = {

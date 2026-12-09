@@ -93,5 +93,8 @@
   --fs-28:28px;
   --ease:cubic-bezier(.2, 0, 0, 1);
   --border-width:2px;
+  --placeholder-opacity:.7;
+  --placeholder-gray:.3;
+  --placeholder-brightness:1.15;
   --fs-body: var(--fs-14);
 }

@@ -39,6 +39,16 @@
   color: var(--dim);
 }
 
+.equip__slot--selected {
+  border-color: var(--gold);
+  background: var(--hover);
+  box-shadow: 0 0 0 1px var(--gold);
+}
+
+.equip__slot--empty.equip__slot--selected {
+  border-style: dashed;
+}
+
 .equip__slot--solid {
   border-color: var(--green-fill);
 }
@@ -69,6 +79,24 @@
   line-height: 16px;
   text-align: center;
   white-space: nowrap;
+}
+
+.equip__caption--selected {
+  color: var(--gold-bright);
+}
+
+.equip__art {
+  position: relative;
+  z-index: 1;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.equip__art--empty {
+  opacity: var(--placeholder-opacity);
+  filter: grayscale(var(--placeholder-gray)) brightness(var(--placeholder-brightness));
 }
 
 .equip__glyph {

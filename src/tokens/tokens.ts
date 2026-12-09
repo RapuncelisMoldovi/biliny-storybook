@@ -374,6 +374,20 @@ export const tokens = {
   },
   "border": {
     "width": "2px"
+  },
+  "placeholder": {
+    "opacity": {
+      "value": ".7",
+      "use": "empty equipment silhouette"
+    },
+    "gray": {
+      "value": ".3",
+      "use": "empty equipment silhouette"
+    },
+    "brightness": {
+      "value": "1.15",
+      "use": "empty equipment silhouette"
+    }
   }
 } as const;
 export type TokenGroup = keyof typeof tokens;

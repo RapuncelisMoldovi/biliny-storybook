@@ -30,7 +30,7 @@ npm run build-storybook
 | Primitives | 17 components | `src/components/*` |
 | Patterns | 11 compositions | `src/patterns/*` |
 | Screens | 4 screens | `src/screens/*` |
-| Stories | 117 | co-located with their component |
+| Stories | 129 | co-located with their component |
 
 Only the screens that have actually been designed exist here: **Путешествие**, **Бой**, **Герой**
 and **Вход**, built from real components and the numbers from the game docs. The rest of the flow —

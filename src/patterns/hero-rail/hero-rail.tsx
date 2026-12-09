@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { HERO_ART } from "../../assets/hero";
 import { ArtSlot } from "../../components/art-slot/art-slot";
 import { Bar } from "../../components/bar/bar";
 import { Chip, type ChipTone } from "../../components/chip/chip";
@@ -23,7 +24,7 @@ export function HeroRail({ name, cls, level, hp, sp, statuses = [], prayers = []
   return (
     <aside className="rail" aria-label="Состояние героя">
       <div className="hero-card">
-        <ArtSlot id="class_ratnik" width={104} height={150} label="Портрет героя" />
+        <ArtSlot id="portrait_ratnik" width={104} height={104} src={HERO_ART.portrait} label="Портрет героя" />
         <div className="hero-card__meta">
           <h2>{name}</h2>
           <div className="cls">

@@ -1,3 +1,4 @@
+import type { DollSlot } from "../../patterns/paper-doll/paper-doll";
 import { TopBar } from "../../patterns/top-bar/top-bar";
 import { PaperDoll } from "../../patterns/paper-doll/paper-doll";
 import { BagGrid } from "../../patterns/bag-grid/bag-grid";
@@ -8,20 +9,20 @@ import { bagItems, derived, hero, stats } from "../../fixtures";
 import { ScreenState, type ScreenStateKind } from "../screen-state";
 import "../screens.css";
 
-const LEFT = [
-  { slotName: "Шлем", itemName: "Шапка", rarity: "common" as const, glyph: "▲" },
-  { slotName: "Доспех", itemName: "Кольчуга", rarity: "solid" as const, glyph: "▣" },
-  { slotName: "Перчатки", itemName: "Рукавицы", rarity: "common" as const, glyph: "✋" },
-  { slotName: "Поножи", itemName: "Ноговицы", rarity: "common" as const, glyph: "Ⅱ" },
-  { slotName: "Сапоги", itemName: "Сапоги", rarity: "rare" as const, glyph: "▽" },
+const LEFT: DollSlot[] = [
+  { slotName: "Оружие", empty: true, art: "weapon" },
+  { slotName: "Перчатки", empty: true, art: "gloves" },
+  { slotName: "Кольцо", empty: true, art: "ring" },
+  { slotName: "Пояс", empty: true, art: "belt" },
+  { slotName: "Сапоги", empty: true, art: "boots" },
 ];
 
-const RIGHT = [
-  { slotName: "Оружие", itemName: "Меч железный", rarity: "common" as const, glyph: "⚔" },
-  { slotName: "Щит", empty: true },
-  { slotName: "Амулет", itemName: "Оберег", rarity: "epic" as const, glyph: "◈" },
-  { slotName: "Плащ", itemName: "Плащ", rarity: "common" as const, glyph: "◤" },
-  { slotName: "Кольцо", empty: true },
+const RIGHT: DollSlot[] = [
+  { slotName: "Шлем", empty: true, art: "helm" },
+  { slotName: "Нагрудник", empty: true, art: "chest" },
+  { slotName: "Амулет", empty: true, art: "amulet" },
+  { slotName: "Поножи", empty: true, art: "legs" },
+  { slotName: "Оберег", empty: true, art: "charm" },
 ];
 
 export type HeroScreenProps = {
@@ -58,7 +59,7 @@ export function HeroScreen({ state = "full", tooltip = false, filter = "all" }: 
           </section>
 
           <aside className="hero-right" aria-label="Характеристики и предмет">
-            <StatBlock stats={stats} derived={derived} />
+            <StatBlock stats={stats} derived={derived} freePoints={4} />
             {tooltip ? (
               <ItemCard
                 title="Меч железный"

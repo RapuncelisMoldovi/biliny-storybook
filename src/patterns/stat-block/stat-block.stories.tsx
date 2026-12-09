@@ -30,4 +30,4 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
 
-export const WithFreePoints: Story = { args: { freePoints: 3 } };
+export const WithFreePoints: Story = { args: { freePoints: 4 } };

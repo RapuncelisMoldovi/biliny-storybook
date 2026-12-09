@@ -25,6 +25,7 @@
 }
 
 .bag-cell--filled {
+  border-width: 2px;
   border-color: var(--border);
   background: var(--hover);
 }
@@ -43,41 +44,50 @@
 
 .bag-cell--legendary {
   border-color: var(--orange);
+  animation: bag-legendary 6s ease-in-out infinite;
 }
 
 .bag-cell--divine {
   border-color: var(--gold-bright);
 }
 
-.bag-cell__dot {
-  position: absolute;
-  top: 4px;
-  right: 4px;
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: var(--dim);
+.bag-cell--recommended {
+  border-color: var(--gold);
+  background: var(--hover);
+  box-shadow: 0 0 0 2px var(--gold);
+  animation: none;
 }
 
-.bag-cell__dot--weapon {
-  background: var(--blood);
-}
-
-.bag-cell__dot--armor {
-  background: var(--blue);
-}
-
-.bag-cell__dot--potion {
-  background: var(--green);
+.bag-cell__art {
+  position: relative;
+  z-index: 1;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  pointer-events: none;
 }
 
 .bag-cell__glyph {
+  position: relative;
+  z-index: 1;
   font-size: var(--fs-14);
 }
 
+@keyframes bag-legendary {
+  0%,
+  100% {
+    box-shadow: 0 0 0 1px var(--glow-legendary);
+  }
 
+  50% {
+    box-shadow:
+      0 0 0 1px var(--glow-legendary),
+      0 0 8px var(--glow-legendary);
+  }
+}
 
-.bag-cell__glyph,
-.bag-cell__dot {
-  z-index: 4;
+@media (prefers-reduced-motion: reduce) {
+  .bag-cell--legendary {
+    animation: none;
+  }
 }
