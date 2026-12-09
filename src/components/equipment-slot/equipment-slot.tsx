@@ -1,0 +1,37 @@
+import { RarityBadge, type Rarity } from "../rarity/rarity";
+import "./equipment-slot.css";
+
+export type EquipmentSlotProps = {
+  /** Names the slot: «Оружие», «Перчатки». */
+  slotName: string;
+  /** Empty slots keep their caption and a dashed border. */
+  empty?: boolean;
+  itemName?: string;
+  rarity?: Rarity;
+  /** Short glyph standing in for the item icon. */
+  glyph?: string;
+};
+
+/**
+ * 56 px square on an 84 px step with the caption 4 px below. Rarity changes the border
+ * colour and the 8 px shape badge; the item's name lives in the accessible name.
+ */
+export function EquipmentSlot({ slotName, empty = false, itemName, rarity = "common", glyph }: EquipmentSlotProps) {
+  return (
+    <div className="equip">
+      <button
+        type="button"
+        className={`equip__slot equip__slot--${empty ? "empty" : rarity}`}
+        aria-label={empty ? `${slotName}: пусто` : `${slotName}: ${itemName ?? "предмет"}`}
+      >
+        {!empty && <RarityBadge rarity={rarity} size="sm" />}
+        {!empty ? (
+          <span className="equip__glyph" aria-hidden="true">
+            {glyph ?? "◆"}
+          </span>
+        ) : null}
+      </button>
+      <span className="equip__caption">{slotName}</span>
+    </div>
+  );
+}

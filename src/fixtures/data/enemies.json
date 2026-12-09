@@ -1,0 +1,147 @@
+{
+  "upyr": {
+    "name": "Упырь",
+    "hp": 80,
+    "damage": 8,
+    "type": "physical",
+    "armor": 0,
+    "agility": 4,
+    "xp": 25,
+    "silver": 15,
+    "habit": [
+      "Укус",
+      "Укус",
+      "Вцепиться"
+    ],
+    "location": "loc_ves"
+  },
+  "pes": {
+    "name": "Голодный пёс",
+    "hp": 60,
+    "damage": 7,
+    "type": "physical",
+    "armor": 0,
+    "agility": 8,
+    "xp": 20,
+    "silver": 10,
+    "habit": [
+      "Укус",
+      "Рывок",
+      "Укус"
+    ],
+    "location": "loc_ves"
+  },
+  "vedma": {
+    "name": "Ведьма-знахарка",
+    "hp": 130,
+    "damage": 10,
+    "type": "magic",
+    "armor": 2,
+    "agility": 6,
+    "xp": 45,
+    "silver": 35,
+    "habit": [
+      "Порча",
+      "Отвар",
+      "Огонь"
+    ],
+    "location": "loc_ves"
+  },
+  "leshiy": {
+    "name": "Леший",
+    "hp": 170,
+    "damage": 12,
+    "type": "physical",
+    "armor": 3,
+    "agility": 7,
+    "xp": 55,
+    "silver": 30,
+    "habit": [
+      "Замах",
+      "Хватка",
+      "Лесная тень"
+    ],
+    "location": "loc_bor"
+  },
+  "volk": {
+    "name": "Волк-оборотень",
+    "hp": 150,
+    "damage": 14,
+    "type": "physical",
+    "armor": 2,
+    "agility": 10,
+    "xp": 60,
+    "silver": 30,
+    "habit": [
+      "Рывок",
+      "Укус",
+      "Вой"
+    ],
+    "location": "loc_bor"
+  },
+  "mavka": {
+    "name": "Мавка",
+    "hp": 130,
+    "damage": 11,
+    "type": "magic",
+    "armor": 0,
+    "agility": 9,
+    "xp": 65,
+    "silver": 40,
+    "habit": [
+      "Морок",
+      "Поцелуй",
+      "Взгляд"
+    ],
+    "location": "loc_bor"
+  },
+  "vityaz": {
+    "name": "Костяной витязь",
+    "hp": 180,
+    "damage": 16,
+    "type": "physical",
+    "armor": 6,
+    "agility": 5,
+    "xp": 100,
+    "silver": 60,
+    "habit": [
+      "Тяжёлый удар",
+      "Стойка",
+      "Тяжёлый удар"
+    ],
+    "location": "loc_kurgan"
+  },
+  "navya": {
+    "name": "Навья",
+    "hp": 160,
+    "damage": 15,
+    "type": "magic",
+    "armor": 2,
+    "agility": 8,
+    "xp": 110,
+    "silver": 50,
+    "habit": [
+      "Порча",
+      "Взмах",
+      "Растворение"
+    ],
+    "location": "loc_kurgan"
+  },
+  "knyaz": {
+    "name": "Князь Нави",
+    "hp": 280,
+    "damage": 12,
+    "type": "magic",
+    "armor": 5,
+    "agility": 6,
+    "xp": 130,
+    "silver": 110,
+    "habit": [
+      "Рёв",
+      "Удар тьмы",
+      "Вихрь"
+    ],
+    "location": "loc_kurgan",
+    "boss": true
+  }
+}

@@ -1,0 +1,156 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-button);
+  background: var(--panel-2);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: var(--fs-14);
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 120ms var(--ease),
+    border-color 120ms var(--ease),
+    transform 80ms var(--ease);
+}
+
+.btn:hover {
+  border-color: var(--hover-border);
+  background: var(--hover);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.btn:disabled {
+  border-color: var(--line);
+  background: var(--disabled-bg);
+  color: var(--disabled-text);
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn:disabled:hover {
+  border-color: var(--line);
+  background: var(--disabled-bg);
+}
+
+.btn--sm {
+  min-height: 32px;
+  padding: 0 12px;
+  font-size: var(--fs-12);
+}
+
+.btn--md {
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: var(--fs-14);
+}
+
+.btn--lg {
+  min-height: 52px;
+  padding: 0 24px;
+  font-size: var(--fs-16);
+}
+
+.btn--ghost {
+  border-color: transparent;
+  background: transparent;
+  color: var(--muted);
+}
+
+.btn--ghost:hover {
+  border-color: var(--border);
+  background: var(--hover);
+  color: var(--text);
+}
+
+.btn--primary {
+  border-color: var(--blood-border);
+  background: var(--primary);
+  color: var(--primary-text);
+}
+
+.btn--primary:hover {
+  border-color: var(--blood-border);
+  background: var(--primary-hover);
+}
+
+.btn--gold {
+  border-color: var(--gold);
+  background: var(--hover);
+  color: var(--gold-bright);
+}
+
+.btn--gold:hover {
+  background: var(--gold-hover);
+}
+
+.btn--blue {
+  border-color: var(--blue-fill);
+  background: var(--blue-bg);
+  color: var(--blue);
+}
+
+.btn--blue:hover {
+  background: var(--blue-hover);
+}
+
+.btn[aria-busy="true"] {
+  pointer-events: none;
+  color: var(--muted);
+}
+
+.btn[aria-busy="true"]::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: btn-spin 800ms linear infinite;
+}
+
+@keyframes btn-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.btn__icon {
+  display: inline-flex;
+  flex: 0 0 16px;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+
+.btn--wide {
+  width: 100%;
+}
+
+/* Frozen states for the gallery: hover and focus cannot be screenshotted otherwise. */
+.btn.is-hover {
+  border-color: var(--hover-border);
+  background: var(--hover);
+}
+
+.btn.is-focus {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}

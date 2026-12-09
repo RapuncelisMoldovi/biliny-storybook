@@ -1,0 +1,40 @@
+{
+  "name": "@biliny/ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "tokens": "node src/tokens/build.mjs",
+    "fixtures:sync": "node tools/sync-fixtures.mjs",
+    "check": "node tools/check-tokens.mjs && node tools/check-spacing.mjs && node tools/check-stories.mjs && node tools/check-fixtures.mjs",
+    "verify": "npm run check && npm run typecheck && npm test && npm run build-storybook"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "11.0.3",
+    "@storybook/addon-docs": "11.0.3",
+    "@storybook/react-vite": "11.0.3",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "jsdom": "31.0.1",
+    "storybook": "11.0.3",
+    "typescript": "5.9.3",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}

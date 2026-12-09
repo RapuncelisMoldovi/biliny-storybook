@@ -1,0 +1,35 @@
+.stepper {
+  display: inline-flex;
+  flex: 0 0 28px;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-control);
+  background: var(--panel-2);
+  color: var(--gold-bright);
+  font-family: var(--serif);
+  font-size: var(--fs-16);
+  font-weight: 700;
+  line-height: 1;
+  transition:
+    background-color 120ms var(--ease),
+    border-color 120ms var(--ease);
+}
+
+.stepper:hover:not(:disabled) {
+  border-color: var(--hover-border);
+  background: var(--hover);
+}
+
+.stepper:disabled {
+  border-color: var(--line);
+  color: var(--disabled-text);
+  cursor: not-allowed;
+}
+
+.stepper:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}

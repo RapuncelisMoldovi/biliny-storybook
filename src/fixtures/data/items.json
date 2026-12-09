@@ -1,0 +1,42 @@
+{
+  "dagger_bone": {
+    "name": "Нож костяной",
+    "slot": "weapon",
+    "level": 1,
+    "rarity": "common",
+    "bonus": 0.05,
+    "price": 40
+  },
+  "sword_iron": {
+    "name": "Меч железный",
+    "slot": "weapon",
+    "level": 1,
+    "rarity": "common",
+    "bonus": 0.1,
+    "price": 100
+  },
+  "axe_heavy": {
+    "name": "Топор тяжёлый",
+    "slot": "weapon",
+    "level": 3,
+    "rarity": "solid",
+    "bonus": 0.15,
+    "price": 200
+  },
+  "bow_hunting": {
+    "name": "Лук охотничий",
+    "slot": "weapon",
+    "level": 1,
+    "rarity": "common",
+    "bonus": 0.1,
+    "price": 80
+  },
+  "staff_ash": {
+    "name": "Посох ясеневый",
+    "slot": "weapon",
+    "level": 1,
+    "rarity": "common",
+    "bonus": 0.1,
+    "price": 90
+  }
+}

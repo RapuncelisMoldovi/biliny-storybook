@@ -1,0 +1,50 @@
+{
+  "perun": {
+    "name": "Перун",
+    "passive": "damage+5%",
+    "prayers": [
+      "grom",
+      "klyatva"
+    ]
+  },
+  "mokosh": {
+    "name": "Мокошь",
+    "passive": "healing+15%",
+    "prayers": [
+      "pryazha",
+      "nit"
+    ]
+  },
+  "veles": {
+    "name": "Велес",
+    "passive": "spirit+10",
+    "prayers": [
+      "shepot",
+      "sglaz"
+    ]
+  },
+  "morana": {
+    "name": "Морана",
+    "passive": "crit+5%",
+    "prayers": [
+      "stuzha",
+      "hlad"
+    ]
+  },
+  "svarog": {
+    "name": "Сварог",
+    "passive": "armor+2",
+    "prayers": [
+      "gorn",
+      "zakalka"
+    ]
+  },
+  "stribog": {
+    "name": "Стрибог",
+    "passive": "priority+10",
+    "prayers": [
+      "poryv",
+      "smerch"
+    ]
+  }
+}

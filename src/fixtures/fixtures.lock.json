@@ -1,0 +1,14 @@
+{
+  "source": {
+    "repo": "D:/Biliny",
+    "commit": "bae6edb2c90d8ba73a90c14c34754b141031cada"
+  },
+  "files": {
+    "balance.json": "bb593e252963df302c9a80365e9e2342290fdecb8704d79b87778adae01dd663",
+    "classes.json": "1432b95f2208373b53ef7bb4387a6251bf2bd237ea13de5ea9e95a7439f43476",
+    "enemies.json": "e74fafc42f5b0c5c916355f75dfd193e2b2c321f6240e5ad4ca801db948400e3",
+    "gods.json": "18211572f6a2722441323a400d8b3b1f4a6d9c54fdd9e09477333c74575620d5",
+    "items.json": "91a351e9172db15c7f998c8b95efa86b63f56afef25193d15d39f073fcf3cd81",
+    "locations.json": "cfbcbe8835769eae3197a0cf277481e9b3ee3a526cfb950ce2cc057f14cdaaf3"
+  }
+}

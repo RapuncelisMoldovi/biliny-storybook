@@ -1,0 +1,14 @@
+.sb-screen {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 16px 0;
+  overflow: hidden;
+}
+
+.sb-screen__canvas {
+  flex: 0 0 auto;
+  width: 1440px;
+  height: 900px;
+  transform-origin: top center;
+}

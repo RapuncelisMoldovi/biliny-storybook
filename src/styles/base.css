@@ -1,0 +1,154 @@
+@layer tokens, base, components, utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#storybook-root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 400 var(--fs-14) / 1.45 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+  font-weight: inherit;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: var(--r-button);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.dim {
+  color: var(--dim);
+}
+
+.cap {
+  color: var(--dim);
+  font-size: var(--fs-12);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sb-root[data-motion="reduced"] *,
+.sb-root[data-motion="reduced"] *::before,
+.sb-root[data-motion="reduced"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+.sb-root[data-slots="on"] .art-slot {
+  outline: 1px dashed var(--gold);
+  outline-offset: 4px;
+}
+
+.sb-root[data-slots="on"] .art-slot::after {
+  content: attr(data-slot);
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  padding: 4px 8px;
+  border-radius: var(--r-badge);
+  background: var(--badge-bg);
+  color: var(--gold-bright);
+  font-size: var(--fs-12);
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+
+.sb-root[data-grid="on"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  height: 900px;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.sb-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.sb-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.sb-col--320 {
+  width: 320px;
+}

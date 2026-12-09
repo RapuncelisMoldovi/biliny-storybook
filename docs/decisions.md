@@ -1,0 +1,39 @@
+# Decisions and assumptions
+
+| Date | Decision | Why |
+|---|---|---|
+| 2026-12-09 | Storybook 11.0.3, React 19.3.1, Vite 8.4.2, TypeScript 5.9.3, pinned exactly | Latest stable at creation time; exact pins keep the CI reproducible |
+| 2026-12-09 | npm instead of pnpm | The build environment blocked pnpm's global store lock; npm needs no global state. The game repo can still use pnpm |
+| 2026-12-09 | One package, not a workspace | ADR 0001 |
+| 2026-12-09 | Tokens generated from JSON | ADR 0002 |
+| 2026-12-09 | Plain CSS in layers | ADR 0003 |
+| 2026-12-09 | Eight screens are shells | The game design docs define the flow, not the final layout; shells fix the contract without inventing screens |
+| 2026-12-09 | No Chromatic token | Visual regression runs as a documented manual screenshot pass until a token exists; CI never pretends to run it |
+| 2026-12-09 | No icon package | Twelve glyphs cover the current screens; a real icon set is a later pass |
+
+## Measured contrast
+
+The design system documents ratios against `--panel`; measured values on both surfaces:
+
+| Token | On `--bg` | On `--panel` | Documented |
+|---|---|---|---|
+| `--text` | 14.5:1 | 13.2:1 | 13.2:1 |
+| `--muted` | 7.9:1 | 7.2:1 | 7.2:1 |
+| `--dim` | 5.8:1 | 5.3:1 | 5.3:1 |
+| `--gold` | 7.8:1 | 7.2:1 | 7.2:1 |
+| `--gold-bright` | 13.5:1 | 12.4:1 | 12.4:1 |
+| `--blood-text` | 5.4:1 | 4.9:1 | 4.9:1 |
+| `--green` | 6.6:1 | 6.0:1 | 6.0:1 |
+| `--blue` | 8.3:1 | 7.6:1 | 7.6:1 |
+| `--border` | 3.7:1 | 3.3:1 | 3.3:1 |
+
+The mockups README and the CSS comment disagree with the design system about `--muted`
+(5.5:1 and 6.4:1). The measured value is 7.9:1 on `--bg` and 7.2:1 on `--panel`; the design
+system is correct and the two comments should be fixed in the game repository.
+
+## Assumptions to confirm with the owner
+
+1. The repository is `biliny-storybook`, owned by `RapuncelisMoldovi`.
+2. Screen shells are allowed to be `draft`; the three mockup screens are the only ones judged pixel-close.
+3. The action bar keeps eleven buttons at 1440 px; labels may shorten (Рассеч., Сокруш.) but never drop a cost.
+4. The gallery is public so GitHub Pages can serve it; if it must be private, deployment needs a paid plan or another host.

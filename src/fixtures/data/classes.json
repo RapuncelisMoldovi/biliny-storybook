@@ -1,0 +1,251 @@
+{
+  "ratnik": {
+    "name": "Ратник",
+    "power": 9,
+    "weaponBonus": 0.15,
+    "profile": "str",
+    "base": {
+      "str": 8,
+      "agi": 5,
+      "mind": 5,
+      "will": 5,
+      "vit": 8
+    },
+    "abilities": [
+      {
+        "id": "vy pad",
+        "name": "Выпад",
+        "unlock": 1,
+        "cost": 8,
+        "cooldown": 2,
+        "mult": 1.4,
+        "pierce": 0.3
+      },
+      {
+        "id": "stoyka",
+        "name": "Стойка",
+        "unlock": 3,
+        "cost": 6,
+        "cooldown": 3,
+        "mult": 0,
+        "pierce": 0
+      },
+      {
+        "id": "klich",
+        "name": "Боевой клич",
+        "unlock": 5,
+        "cost": 10,
+        "cooldown": 4,
+        "mult": 0,
+        "pierce": 0
+      },
+      {
+        "id": "rassechenie",
+        "name": "Рассечение",
+        "unlock": 7,
+        "cost": 9,
+        "cooldown": 3,
+        "mult": 1.1,
+        "pierce": 0
+      },
+      {
+        "id": "sokrushenie",
+        "name": "Сокрушение",
+        "unlock": 8,
+        "cost": 20,
+        "cooldown": 0,
+        "mult": 2.3,
+        "pierce": 0.5,
+        "ult": true
+      }
+    ]
+  },
+  "strelets": {
+    "name": "Стрелец",
+    "power": 9,
+    "weaponBonus": 0.1,
+    "profile": "agi",
+    "base": {
+      "str": 8,
+      "agi": 8,
+      "mind": 5,
+      "will": 5,
+      "vit": 5
+    },
+    "abilities": [
+      {
+        "id": "pricel",
+        "name": "Прицельный выстрел",
+        "unlock": 1,
+        "cost": 8,
+        "cooldown": 2,
+        "mult": 1.2,
+        "pierce": 0
+      },
+      {
+        "id": "grad",
+        "name": "Град стрел",
+        "unlock": 3,
+        "cost": 10,
+        "cooldown": 3,
+        "mult": 1.2,
+        "pierce": 0
+      },
+      {
+        "id": "shag",
+        "name": "Шаг назад",
+        "unlock": 5,
+        "cost": 6,
+        "cooldown": 3,
+        "mult": 0,
+        "pierce": 0
+      },
+      {
+        "id": "zmey",
+        "name": "Змеиный выстрел",
+        "unlock": 7,
+        "cost": 9,
+        "cooldown": 3,
+        "mult": 0.8,
+        "pierce": 0
+      },
+      {
+        "id": "zalp",
+        "name": "Смертельный залп",
+        "unlock": 8,
+        "cost": 20,
+        "cooldown": 0,
+        "mult": 2.8,
+        "pierce": 0,
+        "ult": true
+      }
+    ]
+  },
+  "plastun": {
+    "name": "Пластун",
+    "power": 8,
+    "weaponBonus": 0.05,
+    "profile": "agi",
+    "base": {
+      "str": 5,
+      "agi": 8,
+      "mind": 8,
+      "will": 5,
+      "vit": 5
+    },
+    "abilities": [
+      {
+        "id": "spin",
+        "name": "Удар в спину",
+        "unlock": 1,
+        "cost": 6,
+        "cooldown": 1,
+        "mult": 1.3,
+        "pierce": 0
+      },
+      {
+        "id": "skrytnost",
+        "name": "Скрытность",
+        "unlock": 3,
+        "cost": 8,
+        "cooldown": 4,
+        "mult": 0,
+        "pierce": 0
+      },
+      {
+        "id": "yad",
+        "name": "Яд",
+        "unlock": 5,
+        "cost": 8,
+        "cooldown": 3,
+        "mult": 0,
+        "pierce": 0
+      },
+      {
+        "id": "kovarstvo",
+        "name": "Коварство",
+        "unlock": 7,
+        "cost": 9,
+        "cooldown": 2,
+        "mult": 1.15,
+        "pierce": 0
+      },
+      {
+        "id": "tma",
+        "name": "Удар из тьмы",
+        "unlock": 8,
+        "cost": 20,
+        "cooldown": 0,
+        "mult": 1.7,
+        "pierce": 0,
+        "ult": true,
+        "guaranteedCrit": true
+      }
+    ]
+  },
+  "volhv": {
+    "name": "Волхв",
+    "power": 8,
+    "weaponBonus": 0.1,
+    "profile": "mind",
+    "base": {
+      "str": 5,
+      "agi": 5,
+      "mind": 8,
+      "will": 8,
+      "vit": 5
+    },
+    "abilities": [
+      {
+        "id": "ogon",
+        "name": "Огонь",
+        "unlock": 1,
+        "cost": 10,
+        "cooldown": 1,
+        "mult": 1.2,
+        "pierce": 1,
+        "magic": true
+      },
+      {
+        "id": "porcha",
+        "name": "Порча",
+        "unlock": 3,
+        "cost": 8,
+        "cooldown": 3,
+        "mult": 0,
+        "pierce": 0,
+        "magic": true
+      },
+      {
+        "id": "okovy",
+        "name": "Ледяные оковы",
+        "unlock": 5,
+        "cost": 12,
+        "cooldown": 4,
+        "mult": 0,
+        "pierce": 0,
+        "magic": true
+      },
+      {
+        "id": "obereg",
+        "name": "Оберег",
+        "unlock": 7,
+        "cost": 9,
+        "cooldown": 3,
+        "mult": 0,
+        "pierce": 0
+      },
+      {
+        "id": "navi",
+        "name": "Навьи оковы",
+        "unlock": 8,
+        "cost": 20,
+        "cooldown": 0,
+        "mult": 2,
+        "pierce": 1,
+        "ult": true,
+        "magic": true
+      }
+    ]
+  }
+}

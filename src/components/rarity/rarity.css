@@ -1,0 +1,60 @@
+.rarity {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rarity__shape {
+  display: inline-block;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+}
+
+.rarity__shape--sm {
+  width: 8px;
+  height: 8px;
+}
+
+.rarity__shape--md {
+  width: 12px;
+  height: 12px;
+}
+
+.rarity__shape--common {
+  border: 1px solid var(--muted);
+  border-radius: 1px;
+}
+
+.rarity__shape--solid {
+  border-radius: 1px;
+  background: var(--green-fill);
+}
+
+.rarity__shape--rare {
+  background: var(--blue-fill);
+  transform: rotate(45deg);
+}
+
+.rarity__shape--epic {
+  background: var(--purple);
+  box-shadow: 0 0 0 1px var(--purple);
+  transform: rotate(45deg);
+}
+
+.rarity__shape--legendary {
+  background: var(--orange);
+  box-shadow: 0 0 0 2px var(--glow-legendary-strong);
+  transform: rotate(45deg);
+}
+
+.rarity__shape--divine {
+  border-radius: 50%;
+  background: conic-gradient(var(--gold-bright), var(--blue), var(--purple), var(--orange), var(--gold-bright));
+  box-shadow: 0 0 0 1px var(--gold-bright);
+}
+
+.rarity__label {
+  color: var(--muted);
+  font-size: var(--fs-12);
+  white-space: nowrap;
+}

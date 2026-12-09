@@ -1,0 +1,38 @@
+{
+  "loc_ves": {
+    "name": "Заброшенная весь",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "enemies": [
+      "upyr",
+      "pes",
+      "vedma"
+    ],
+    "xpBonus": 30,
+    "silverBonus": 40
+  },
+  "loc_bor": {
+    "name": "Тихий бор",
+    "minLevel": 3,
+    "maxLevel": 6,
+    "enemies": [
+      "leshiy",
+      "volk",
+      "mavka"
+    ],
+    "xpBonus": 80,
+    "silverBonus": 80
+  },
+  "loc_kurgan": {
+    "name": "Курган",
+    "minLevel": 6,
+    "maxLevel": 10,
+    "enemies": [
+      "vityaz",
+      "navya",
+      "knyaz"
+    ],
+    "xpBonus": 140,
+    "silverBonus": 110
+  }
+}

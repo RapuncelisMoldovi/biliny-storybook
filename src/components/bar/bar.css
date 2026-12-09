@@ -1,0 +1,39 @@
+.bar {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--track);
+}
+
+.bar > i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  transition: width 240ms var(--ease);
+}
+
+.bar--sm {
+  height: 6px;
+  border-radius: 3px;
+}
+
+.bar--lg {
+  height: 14px;
+  border-radius: 7px;
+}
+
+.bar--hp > i {
+  background: var(--blood);
+}
+
+.bar--sp > i {
+  background: var(--blue-fill);
+}
+
+.bar--xp > i {
+  background: var(--xp);
+}
+
+.bar--forces > i {
+  background: var(--forces);
+}

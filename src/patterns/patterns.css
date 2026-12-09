@@ -1,0 +1,418 @@
+/* Pattern styles. Screens compose patterns; patterns compose components. */
+
+.top {
+  display: flex;
+  flex: 0 0 56px;
+  align-items: center;
+  gap: 16px;
+  height: 56px;
+  padding: 0 24px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bar-bg);
+}
+
+.top__region {
+  color: var(--gold-bright);
+  font-family: var(--serif);
+  font-size: var(--fs-17);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.top__place {
+  color: var(--muted);
+}
+
+.top__spacer {
+  flex: 1;
+}
+
+.action-bar {
+  display: flex;
+  flex: 0 0 88px;
+  align-items: center;
+  gap: 8px;
+  height: 88px;
+  padding: 0 20px;
+  border-top: 1px solid var(--line);
+  background: var(--bar-bg);
+}
+
+.action-bar .btn {
+  flex: 1;
+}
+
+.action-bar__hint {
+  flex: 1;
+  color: var(--muted);
+}
+
+.action-bar__hint b {
+  color: var(--text);
+}
+
+.rail {
+  display: flex;
+  flex: 0 0 320px;
+  flex-direction: column;
+  gap: 16px;
+  width: 320px;
+  padding: 16px;
+  overflow: hidden;
+  border-right: 1px solid var(--line);
+  background: var(--panel-2);
+}
+
+.hero-card {
+  display: flex;
+  gap: 12px;
+}
+
+.hero-card h2 {
+  font-family: var(--serif);
+  font-size: var(--fs-18);
+  font-weight: 700;
+}
+
+.hero-card .cls {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: var(--fs-12);
+}
+
+.statline {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: var(--fs-12);
+}
+
+.statline b {
+  color: var(--text);
+}
+
+.enemy {
+  display: flex;
+  gap: 24px;
+  min-width: 0;
+  padding: 20px;
+}
+
+.enemy__art {
+  flex: 0 0 360px;
+}
+
+.enemy__info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.enemy__name {
+  font-family: var(--serif);
+  font-size: var(--fs-26);
+  font-weight: 700;
+}
+
+.enemy__hp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.enemy__hp .bar {
+  flex: 1;
+}
+
+.round {
+  color: var(--gold-bright);
+  font-size: var(--fs-13);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.habits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.habit {
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--chip-bg);
+  font-size: var(--fs-12);
+  font-weight: 400;
+}
+
+.habit[data-now] {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+  box-shadow: inset 0 0 0 1px var(--glow-gold-soft);
+}
+
+.habit[data-now]::before {
+  content: "▸ ";
+}
+
+.combat-log {
+  display: flex;
+  flex: 0 0 320px;
+  flex-direction: column;
+  gap: 12px;
+  width: 320px;
+  padding: 16px;
+  overflow: hidden;
+  border-left: 1px solid var(--line);
+  background: var(--panel-2);
+}
+
+.stat-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stat-block__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.stat-block h3 {
+  color: var(--gold-bright);
+  font-family: var(--serif);
+  font-size: var(--fs-14);
+  letter-spacing: 0.06em;
+}
+
+.stat-block__free {
+  color: var(--gold-bright);
+  font-size: var(--fs-12);
+}
+
+.derived-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-12);
+}
+
+.derived-row span:first-child {
+  color: var(--muted);
+}
+
+.doll {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.doll__column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.doll__center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.doll__name {
+  color: var(--muted);
+  font-size: var(--fs-12);
+}
+
+.bag-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 28px;
+}
+
+.bag-head h3 {
+  color: var(--dim);
+  font-size: var(--fs-12);
+  letter-spacing: 0.08em;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.bag-grid {
+  display: grid;
+  grid-template-columns: repeat(14, 44px);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 640px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  background: var(--panel);
+}
+
+.results h2 {
+  font-family: var(--serif);
+  font-size: var(--fs-26);
+  font-weight: 700;
+}
+
+.results__rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.results__row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.merchant-offer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  background: var(--panel);
+}
+
+.merchant-offer__info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.merchant-offer__name {
+  font-family: var(--serif);
+  font-size: var(--fs-14);
+  font-weight: 700;
+}
+
+.merchant-offer__price {
+  color: var(--gold-bright);
+  font-size: var(--fs-12);
+}
+
+.pantheon-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 280px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-panel);
+  background: var(--panel);
+}
+
+.pantheon-card h3 {
+  color: var(--gold-bright);
+  font-family: var(--serif);
+  font-size: var(--fs-18);
+}
+
+.pantheon-card p {
+  color: var(--muted);
+  font-size: var(--fs-12);
+  line-height: 1.6;
+}
+
+.pantheon-card[data-selected] {
+  border-color: var(--gold);
+  box-shadow: inset 0 0 0 1px var(--glow-gold-ring);
+}
+
+.prayers {
+  display: flex;
+  gap: 8px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.task {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.task:last-child {
+  border-bottom: 0;
+}
+
+.task__row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: var(--fs-13);
+}
+
+.task__row span:last-child {
+  color: var(--muted);
+  font-size: var(--fs-12);
+}
+
+.action-bar__action {
+  position: relative;
+  padding: 0 16px;
+  white-space: nowrap;
+}
+
+.action-cost {
+  position: absolute;
+  right: 8px;
+  bottom: 4px;
+  color: var(--dim);
+  font-size: var(--fs-12);
+  font-weight: 400;
+}
+
+.action-bar__action:disabled .action-cost {
+  color: var(--disabled-text);
+}
+.hero-card__meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-card__meta .bar {
+  width: 100%;
+}
+.prayer {
+  flex-direction: column;
+  gap: 4px;
+  min-height: 52px;
+  height: auto;
+  padding: 4px 12px;
+  line-height: 1.2;
+}
+
+.prayer__meta {
+  color: var(--muted);
+  font-size: var(--fs-12);
+  font-weight: 400;
+}

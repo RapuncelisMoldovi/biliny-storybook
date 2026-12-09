@@ -1,0 +1,36 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Foundations/Overview" />
+
+# Былины · Storybook
+
+The single browsable reference for the visual language of «Былины». Every colour, size, state and screen lives here;
+if a screen and this gallery disagree, one of them is wrong and the build should say which.
+
+## How to read it
+
+- **Foundations** — the rules: colour, type, spacing, rarity, motion, icons. Read these before building a screen.
+- **Components** — one page per component, with props, states, do/don't and accessibility notes.
+- **Patterns** — compositions of components: top bar, rail, enemy card, bag, paper doll.
+- **Screens** — the real 1440×900 screens, with their loading, empty and error states.
+
+## The canvas
+
+Screens are authored at exactly 1440×900 and scaled to fit the frame. Supported widths are 1280–1440; a phone is a
+later pass. Content never exceeds 1440.
+
+## The toolbar switches
+
+| Switch | What it does |
+|---|---|
+| Motion | Switches every transition and animation off, proving the reduced-motion path |
+| Art slots | Outlines every illustration slot and prints its id and size |
+| Grid | Overlays the 4 px spacing grid |
+
+## The non-negotiables
+
+1. Tokens only: no colour, size or shadow outside `src/tokens/tokens.json`.
+2. The 4 px grid: every padding, margin, gap and offset is a multiple of 4.
+3. Russian for every player-facing string; English for code and docs.
+4. Nothing computes game state. Values arrive as props or fixtures and are rendered.
+5. Every interactive element is a real button or link, reachable by keyboard, with a visible focus ring.

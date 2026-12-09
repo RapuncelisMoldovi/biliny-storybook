@@ -1,0 +1,37 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  background: var(--chip-bg);
+  color: var(--text);
+  font-size: var(--fs-12);
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+.chip__dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.chip--green {
+  color: var(--green);
+}
+
+.chip--blue {
+  color: var(--blue);
+}
+
+.chip--blood {
+  color: var(--blood-text);
+}
+
+.chip--gold {
+  color: var(--gold-bright);
+}
