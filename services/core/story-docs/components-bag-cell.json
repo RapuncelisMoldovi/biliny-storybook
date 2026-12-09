@@ -9,38 +9,32 @@
         "components-bag-cell--filled": {
           "id": "components-bag-cell--filled",
           "name": "Filled",
-          "snippet": "const Filled = () => (\n  <BagCell\n    label=\"Меч железный\"\n    filled\n    rarity=\"common\"\n    category=\"weapon\"\n    glyph=\"⚔\"\n  />\n);",
+          "snippet": "const Filled = () => (\n  <BagCell label=\"Меч зари\" filled rarity=\"divine\" art=\"weapon\" />\n);",
           "template": [
             "const Filled = () => (\n  <BagCell",
             {
               "kind": "attr",
               "arg": "label",
-              "text": "\n    label=\"Меч железный\"",
-              "space": "\n    "
+              "text": " label=\"Меч зари\"",
+              "space": " "
             },
             {
               "kind": "attr",
               "arg": "filled",
-              "text": "\n    filled",
-              "space": "\n    "
+              "text": " filled",
+              "space": " "
             },
             {
               "kind": "attr",
               "arg": "rarity",
-              "text": "\n    rarity=\"common\"",
-              "space": "\n    "
+              "text": " rarity=\"divine\"",
+              "space": " "
             },
             {
               "kind": "attr",
-              "arg": "category",
-              "text": "\n    category=\"weapon\"",
-              "space": "\n    "
-            },
-            {
-              "kind": "attr",
-              "arg": "glyph",
-              "text": "\n    glyph=\"⚔\"",
-              "space": "\n    "
+              "arg": "art",
+              "text": " art=\"weapon\"",
+              "space": " "
             },
             {
               "kind": "attrs",
@@ -49,51 +43,44 @@
                 "label",
                 "filled",
                 "rarity",
-                "category",
-                "glyph"
+                "art"
               ],
-              "separator": "\n    ",
+              "separator": " ",
               "text": "",
-              "space": "\n    "
+              "space": " "
             },
-            "\n  />\n);"
+            " />\n);"
           ]
         },
         "components-bag-cell--empty": {
           "id": "components-bag-cell--empty",
           "name": "Empty",
-          "snippet": "const Empty = () => (\n  <BagCell\n    label=\"Пустая ячейка\"\n    filled={false}\n    rarity=\"common\"\n    category=\"weapon\"\n    glyph=\"⚔\"\n  />\n);",
+          "snippet": "const Empty = () => (\n  <BagCell label=\"Пустая ячейка\" filled={false} rarity=\"divine\" art=\"weapon\" />\n);",
           "template": [
             "const Empty = () => (\n  <BagCell",
             {
               "kind": "attr",
               "arg": "label",
-              "text": "\n    label=\"Пустая ячейка\"",
-              "space": "\n    "
+              "text": " label=\"Пустая ячейка\"",
+              "space": " "
             },
             {
               "kind": "attr",
               "arg": "filled",
-              "text": "\n    filled={false}",
-              "space": "\n    "
+              "text": " filled={false}",
+              "space": " "
             },
             {
               "kind": "attr",
               "arg": "rarity",
-              "text": "\n    rarity=\"common\"",
-              "space": "\n    "
+              "text": " rarity=\"divine\"",
+              "space": " "
             },
             {
               "kind": "attr",
-              "arg": "category",
-              "text": "\n    category=\"weapon\"",
-              "space": "\n    "
-            },
-            {
-              "kind": "attr",
-              "arg": "glyph",
-              "text": "\n    glyph=\"⚔\"",
-              "space": "\n    "
+              "arg": "art",
+              "text": " art=\"weapon\"",
+              "space": " "
             },
             {
               "kind": "attrs",
@@ -102,14 +89,74 @@
                 "label",
                 "filled",
                 "rarity",
-                "category",
-                "glyph"
+                "art"
               ],
-              "separator": "\n    ",
+              "separator": " ",
               "text": "",
-              "space": "\n    "
+              "space": " "
             },
-            "\n  />\n);"
+            " />\n);"
+          ]
+        },
+        "components-bag-cell--recommended": {
+          "id": "components-bag-cell--recommended",
+          "name": "Recommended",
+          "snippet": "const Recommended = () => (\n  <BagCell label=\"Меч зари\" filled rarity=\"divine\" art=\"weapon\" recommended />\n);",
+          "template": [
+            "const Recommended = () => (\n  <BagCell",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Меч зари\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filled",
+              "text": " filled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": " rarity=\"divine\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": " art=\"weapon\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "recommended",
+              "text": " recommended",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "filled",
+                "rarity",
+                "art",
+                "recommended"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-bag-cell--rarities": {
+          "id": "components-bag-cell--rarities",
+          "name": "Every rarity",
+          "snippet": "const Rarities = () => (\n  <div className=\"sb-row\" style={{ gap: 8 }}>\n    {([\"common\", \"solid\", \"rare\", \"epic\", \"legendary\", \"divine\"] as Rarity[]).map((rarity) => (\n      <BagCell key={rarity} label={`Предмет · ${rarity}`} filled rarity={rarity} art=\"weapon\" />\n    ))}\n  </div>\n);",
+          "template": [
+            "const Rarities = () => (\n  <div className=\"sb-row\" style={{ gap: 8 }}>\n    {([\"common\", \"solid\", \"rare\", \"epic\", \"legendary\", \"divine\"] as Rarity[]).map((rarity) => (\n      <BagCell key={rarity} label={`Предмет · ${rarity}`} filled rarity={rarity} art=\"weapon\" />\n    ))}\n  </div>\n);"
           ]
         },
         "components-bag-cell--grid": {
@@ -123,9 +170,9 @@
         "components-bag-cell--sparse": {
           "id": "components-bag-cell--sparse",
           "name": "Sparse",
-          "snippet": "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 28 }, (_, index) => (\n      <BagCell key={index} label={index < 5 ? `Предмет ${index + 1}` : \"Пустая ячейка\"} filled={index < 5} glyph=\"◆\" />\n    ))}\n  </div>\n);",
+          "snippet": "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 42 }, (_, index) => {\n      const item = ITEMS[index];\n      return item ? (\n        <BagCell key={index} label={item.name} filled rarity={item.rarity} art={item.art} />\n      ) : (\n        <BagCell key={index} label=\"Пустая ячейка\" />\n      );\n    })}\n  </div>\n);",
           "template": [
-            "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 28 }, (_, index) => (\n      <BagCell key={index} label={index < 5 ? `Предмет ${index + 1}` : \"Пустая ячейка\"} filled={index < 5} glyph=\"◆\" />\n    ))}\n  </div>\n);"
+            "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 42 }, (_, index) => {\n      const item = ITEMS[index];\n      return item ? (\n        <BagCell key={index} label={item.name} filled rarity={item.rarity} art={item.art} />\n      ) : (\n        <BagCell key={index} label=\"Пустая ячейка\" />\n      );\n    })}\n  </div>\n);"
           ]
         }
       }

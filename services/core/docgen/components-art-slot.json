@@ -4,7 +4,7 @@
       "id": "components-art-slot",
       "path": "./src/components/art-slot/art-slot.stories.tsx",
       "name": "ArtSlot",
-      "description": "A placeholder with the slot id and the real size, so layout is wrong on purpose\nrather than by accident. The toolbar can outline every slot and print its id.",
+      "description": "A named slot with a fixed size. With `src` it shows the real illustration; without\nit the slot prints the id and size so a missing asset is obvious rather than silent.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "ArtSlot",
@@ -75,6 +75,25 @@
               "name": "string"
             },
             "description": "What a screen reader hears. Decorative slots pass an empty label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArtSlotProps",
+              "fileName": "src/components/art-slot/art-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/art-slot/art-slot.tsx"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Real illustration. Omit it and the slot shows the id and size placeholder.",
             "defaultValue": null,
             "parent": {
               "name": "ArtSlotProps",
@@ -189,6 +208,19 @@
         "label": {
           "name": "label",
           "description": "What a screen reader hears. Decorative slots pass an empty label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "Real illustration. Omit it and the slot shows the id and size placeholder.",
           "type": {
             "required": false,
             "name": "string"

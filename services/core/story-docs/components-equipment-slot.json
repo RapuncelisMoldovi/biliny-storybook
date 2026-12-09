@@ -9,7 +9,7 @@
         "components-equipment-slot--filled": {
           "id": "components-equipment-slot--filled",
           "name": "Filled",
-          "snippet": "const Filled = () => (\n  <EquipmentSlot\n    slotName=\"Оружие\"\n    itemName=\"Меч железный\"\n    rarity=\"common\"\n    glyph=\"⚔\"\n  />\n);",
+          "snippet": "const Filled = () => (\n  <EquipmentSlot\n    slotName=\"Оружие\"\n    itemName=\"Меч зари\"\n    rarity=\"divine\"\n    art=\"weapon\"\n  />\n);",
           "template": [
             "const Filled = () => (\n  <EquipmentSlot",
             {
@@ -21,19 +21,19 @@
             {
               "kind": "attr",
               "arg": "itemName",
-              "text": "\n    itemName=\"Меч железный\"",
+              "text": "\n    itemName=\"Меч зари\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "rarity",
-              "text": "\n    rarity=\"common\"",
+              "text": "\n    rarity=\"divine\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
-              "arg": "glyph",
-              "text": "\n    glyph=\"⚔\"",
+              "arg": "art",
+              "text": "\n    art=\"weapon\"",
               "space": "\n    "
             },
             {
@@ -43,7 +43,7 @@
                 "slotName",
                 "itemName",
                 "rarity",
-                "glyph"
+                "art"
               ],
               "separator": "\n    ",
               "text": "",
@@ -55,7 +55,7 @@
         "components-equipment-slot--empty": {
           "id": "components-equipment-slot--empty",
           "name": "Empty",
-          "snippet": "const Empty = () => (\n  <EquipmentSlot\n    slotName=\"Оружие\"\n    itemName={undefined}\n    rarity=\"common\"\n    glyph=\"⚔\"\n    empty\n  />\n);",
+          "snippet": "const Empty = () => (\n  <EquipmentSlot\n    slotName=\"Оружие\"\n    itemName={undefined}\n    rarity=\"divine\"\n    art=\"weapon\"\n    empty\n  />\n);",
           "template": [
             "const Empty = () => (\n  <EquipmentSlot",
             {
@@ -73,13 +73,13 @@
             {
               "kind": "attr",
               "arg": "rarity",
-              "text": "\n    rarity=\"common\"",
+              "text": "\n    rarity=\"divine\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
-              "arg": "glyph",
-              "text": "\n    glyph=\"⚔\"",
+              "arg": "art",
+              "text": "\n    art=\"weapon\"",
               "space": "\n    "
             },
             {
@@ -95,7 +95,7 @@
                 "slotName",
                 "itemName",
                 "rarity",
-                "glyph",
+                "art",
                 "empty"
               ],
               "separator": "\n    ",
@@ -105,20 +105,88 @@
             "\n  />\n);"
           ]
         },
+        "components-equipment-slot--selected": {
+          "id": "components-equipment-slot--selected",
+          "name": "Selected empty slot",
+          "snippet": "const Selected = () => (\n  <EquipmentSlot\n    slotName=\"Оружие\"\n    itemName={undefined}\n    rarity=\"divine\"\n    art=\"weapon\"\n    empty\n    selected\n  />\n);",
+          "template": [
+            "const Selected = () => (\n  <EquipmentSlot",
+            {
+              "kind": "attr",
+              "arg": "slotName",
+              "text": "\n    slotName=\"Оружие\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemName",
+              "text": "\n    itemName={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"divine\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art=\"weapon\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "empty",
+              "text": "\n    empty",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    selected",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "slotName",
+                "itemName",
+                "rarity",
+                "art",
+                "empty",
+                "selected"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-equipment-slot--placeholder-art": {
+          "id": "components-equipment-slot--placeholder-art",
+          "name": "All ten placeholders",
+          "snippet": "const PlaceholderArt = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    {SLOTS.map((slot) => (\n      <EquipmentSlot key={slot.slotName} slotName={slot.slotName} art={slot.art} empty />\n    ))}\n  </div>\n);",
+          "template": [
+            "const PlaceholderArt = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    {SLOTS.map((slot) => (\n      <EquipmentSlot key={slot.slotName} slotName={slot.slotName} art={slot.art} empty />\n    ))}\n  </div>\n);"
+          ]
+        },
         "components-equipment-slot--rarities": {
           "id": "components-equipment-slot--rarities",
           "name": "Rarities",
-          "snippet": "const Rarities = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    {([\"common\", \"solid\", \"rare\", \"epic\", \"legendary\", \"divine\"] as Rarity[]).map((rarity) => (\n      <EquipmentSlot key={rarity} slotName=\"Слот\" itemName=\"Предмет\" rarity={rarity} glyph=\"◆\" />\n    ))}\n  </div>\n);",
+          "snippet": "const Rarities = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    {([\"common\", \"solid\", \"rare\", \"epic\", \"legendary\", \"divine\"] as Rarity[]).map((rarity) => (\n      <EquipmentSlot key={rarity} slotName=\"Слот\" itemName=\"Предмет\" rarity={rarity} art=\"weapon\" />\n    ))}\n  </div>\n);",
           "template": [
-            "const Rarities = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    {([\"common\", \"solid\", \"rare\", \"epic\", \"legendary\", \"divine\"] as Rarity[]).map((rarity) => (\n      <EquipmentSlot key={rarity} slotName=\"Слот\" itemName=\"Предмет\" rarity={rarity} glyph=\"◆\" />\n    ))}\n  </div>\n);"
+            "const Rarities = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    {([\"common\", \"solid\", \"rare\", \"epic\", \"legendary\", \"divine\"] as Rarity[]).map((rarity) => (\n      <EquipmentSlot key={rarity} slotName=\"Слот\" itemName=\"Предмет\" rarity={rarity} art=\"weapon\" />\n    ))}\n  </div>\n);"
           ]
         },
         "components-equipment-slot--paper-doll": {
           "id": "components-equipment-slot--paper-doll",
           "name": "Paper Doll",
-          "snippet": "const PaperDoll = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    <EquipmentSlot slotName=\"Шлем\" itemName=\"Шапка\" rarity=\"common\" glyph=\"▲\" />\n    <EquipmentSlot slotName=\"Доспех\" itemName=\"Кольчуга\" rarity=\"solid\" glyph=\"▣\" />\n    <EquipmentSlot slotName=\"Оружие\" itemName=\"Меч железный\" rarity=\"rare\" glyph=\"⚔\" />\n    <EquipmentSlot slotName=\"Щит\" empty />\n    <EquipmentSlot slotName=\"Перчатки\" itemName=\"Рукавицы\" rarity=\"common\" glyph=\"✋\" />\n  </div>\n);",
+          "snippet": "const PaperDoll = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    <EquipmentSlot slotName=\"Оружие\" itemName=\"Меч железный\" rarity=\"common\" art=\"weapon\" />\n    <EquipmentSlot slotName=\"Нагрудник\" itemName=\"Кольчуга\" rarity=\"solid\" art=\"chest\" />\n    <EquipmentSlot slotName=\"Шлем\" itemName=\"Шапка\" rarity=\"rare\" art=\"helm\" />\n    <EquipmentSlot slotName=\"Оберег\" empty art=\"charm\" />\n    <EquipmentSlot slotName=\"Перчатки\" itemName=\"Рукавицы\" rarity=\"epic\" art=\"gloves\" />\n  </div>\n);",
           "template": [
-            "const PaperDoll = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    <EquipmentSlot slotName=\"Шлем\" itemName=\"Шапка\" rarity=\"common\" glyph=\"▲\" />\n    <EquipmentSlot slotName=\"Доспех\" itemName=\"Кольчуга\" rarity=\"solid\" glyph=\"▣\" />\n    <EquipmentSlot slotName=\"Оружие\" itemName=\"Меч железный\" rarity=\"rare\" glyph=\"⚔\" />\n    <EquipmentSlot slotName=\"Щит\" empty />\n    <EquipmentSlot slotName=\"Перчатки\" itemName=\"Рукавицы\" rarity=\"common\" glyph=\"✋\" />\n  </div>\n);"
+            "const PaperDoll = () => (\n  <div className=\"sb-row\" style={{ gap: 0 }}>\n    <EquipmentSlot slotName=\"Оружие\" itemName=\"Меч железный\" rarity=\"common\" art=\"weapon\" />\n    <EquipmentSlot slotName=\"Нагрудник\" itemName=\"Кольчуга\" rarity=\"solid\" art=\"chest\" />\n    <EquipmentSlot slotName=\"Шлем\" itemName=\"Шапка\" rarity=\"rare\" art=\"helm\" />\n    <EquipmentSlot slotName=\"Оберег\" empty art=\"charm\" />\n    <EquipmentSlot slotName=\"Перчатки\" itemName=\"Рукавицы\" rarity=\"epic\" art=\"gloves\" />\n  </div>\n);"
           ]
         }
       }

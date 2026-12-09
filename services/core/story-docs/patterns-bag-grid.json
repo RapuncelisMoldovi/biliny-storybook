@@ -102,16 +102,56 @@
             " />;"
           ]
         },
+        "patterns-bag-grid--recommended": {
+          "id": "patterns-bag-grid--recommended",
+          "name": "Recommended",
+          "snippet": "const Recommended = () => (\n  <BagGrid items={bagItems} filter=\"all\" recommendedName=\"Меч зари\" />\n);",
+          "template": [
+            "const Recommended = () => (\n  <BagGrid",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={bagItems}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"all\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "recommendedName",
+              "text": " recommendedName=\"Меч зари\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "filter",
+                "recommendedName"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "After a weapon slot click the divine sword is highlighted, not opened."
+        },
         "patterns-bag-grid--divine": {
           "id": "patterns-bag-grid--divine",
           "name": "Divine",
-          "snippet": "const Divine = () => (\n  <BagGrid\n    items={[\n      { name: \"Меч железный\", glyph: \"⚔\", rarity: \"common\", category: \"weapon\" },\n      { name: \"Оберег Сварога\", glyph: \"☀\", rarity: \"divine\", category: \"misc\" },\n    ]}\n    filter=\"all\"\n  />\n);",
+          "snippet": "const Divine = () => (\n  <BagGrid\n    items={[\n      { name: \"Меч железный\", art: \"weapon\", rarity: \"common\", category: \"weapon\" },\n      { name: \"Оберег Сварога\", art: \"amulet\", rarity: \"divine\", category: \"jewel\" },\n    ]}\n    filter=\"all\"\n  />\n);",
           "template": [
             "const Divine = () => (\n  <BagGrid",
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n    items={[\n      { name: \"Меч железный\", glyph: \"⚔\", rarity: \"common\", category: \"weapon\" },\n      { name: \"Оберег Сварога\", glyph: \"☀\", rarity: \"divine\", category: \"misc\" },\n    ]}",
+              "text": "\n    items={[\n      { name: \"Меч железный\", art: \"weapon\", rarity: \"common\", category: \"weapon\" },\n      { name: \"Оберег Сварога\", art: \"amulet\", rarity: \"divine\", category: \"jewel\" },\n    ]}",
               "space": "\n    "
             },
             {

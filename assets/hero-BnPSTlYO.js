@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";var t;function n(){return(n=e((()=>{t=new URL(`class_ratnik-DVMvS_fi.jpg`,import.meta.url).href})))()}var r;function i(){return(i=e((()=>{r=new URL(`portrait_ratnik-DIHzdFUS.jpg`,import.meta.url).href})))()}var a;function o(){return(o=e((()=>{n(),i(),a={full:t,portrait:r}})))()}export{o as n,a as t};

@@ -4,7 +4,7 @@
       "id": "components-equipment-slot",
       "path": "./src/components/equipment-slot/equipment-slot.stories.tsx",
       "name": "EquipmentSlot",
-      "description": "56 px square on an 84 px step with the caption 4 px below. Rarity is the border\ncolour itself — no badge sits inside the slot.",
+      "description": "56 px square on an 84 px step with the caption 4 px below. Rarity is the border\ncolour itself — no badge sits inside the slot. An empty slot shows the same\nsilhouette at 70% opacity, 30% grayscale and 1.15 brightness.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "EquipmentSlot",
@@ -118,8 +118,81 @@
             "type": {
               "name": "string"
             },
-            "description": "Short glyph standing in for the item icon.",
+            "description": "Short glyph standing in for the item icon when no art is passed.",
             "defaultValue": null,
+            "parent": {
+              "name": "EquipmentSlotProps",
+              "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+              }
+            ]
+          },
+          "art": {
+            "name": "art",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"amulet\" | \"belt\" | \"boots\" | \"charm\" | \"chest\" | \"gloves\" | \"helm\" | \"legs\" | \"ring\" | \"weapon\"",
+              "value": [
+                {
+                  "value": "\"amulet\""
+                },
+                {
+                  "value": "\"belt\""
+                },
+                {
+                  "value": "\"boots\""
+                },
+                {
+                  "value": "\"charm\""
+                },
+                {
+                  "value": "\"chest\""
+                },
+                {
+                  "value": "\"gloves\""
+                },
+                {
+                  "value": "\"helm\""
+                },
+                {
+                  "value": "\"legs\""
+                },
+                {
+                  "value": "\"ring\""
+                },
+                {
+                  "value": "\"weapon\""
+                }
+              ]
+            },
+            "description": "Which painted silhouette to show, filled or dimmed when empty.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EquipmentSlotProps",
+              "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The player picked this empty slot to see a recommendation.",
+            "defaultValue": {
+              "value": "false"
+            },
             "parent": {
               "name": "EquipmentSlotProps",
               "fileName": "src/components/equipment-slot/equipment-slot.tsx"
@@ -203,7 +276,7 @@
         },
         "glyph": {
           "name": "glyph",
-          "description": "Short glyph standing in for the item icon.",
+          "description": "Short glyph standing in for the item icon when no art is passed.",
           "type": {
             "required": false,
             "name": "string"
@@ -211,6 +284,48 @@
           "table": {
             "type": {
               "summary": "string"
+            }
+          }
+        },
+        "art": {
+          "name": "art",
+          "description": "Which painted silhouette to show, filled or dimmed when empty.",
+          "type": {
+            "required": false,
+            "raw": "\"amulet\" | \"belt\" | \"boots\" | \"charm\" | \"chest\" | \"gloves\" | \"helm\" | \"legs\" | \"ring\" | \"weapon\"",
+            "name": "enum",
+            "value": [
+              "amulet",
+              "belt",
+              "boots",
+              "charm",
+              "chest",
+              "gloves",
+              "helm",
+              "legs",
+              "ring",
+              "weapon"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"amulet\" | \"belt\" | \"boots\" | \"charm\" | \"chest\" | \"gloves\" | \"helm\" | \"legs\" | \"ring\" | \"weapon\""
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "The player picked this empty slot to see a recommendation.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
             }
           }
         }

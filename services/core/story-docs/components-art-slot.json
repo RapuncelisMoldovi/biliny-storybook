@@ -4,37 +4,43 @@
       "id": "components-art-slot",
       "name": "ArtSlot",
       "path": "./src/components/art-slot/art-slot.stories.tsx",
-      "import": "import { ArtSlot } from './art-slot';",
+      "import": "import { ArtSlot } from './art-slot';\nimport { HERO_ART } from '../../assets/hero';",
       "stories": {
         "components-art-slot--portrait": {
           "id": "components-art-slot--portrait",
           "name": "Portrait",
-          "snippet": "const Portrait = () => (\n  <ArtSlot id=\"class_ratnik\" width={232} height={300} label=\"Портрет героя\" />\n);",
+          "snippet": "const Portrait = () => (\n  <ArtSlot\n    id=\"class_ratnik\"\n    width={264}\n    height={392}\n    label=\"Портрет героя\"\n    src={HERO_ART.full}\n  />\n);",
           "template": [
             "const Portrait = () => (\n  <ArtSlot",
             {
               "kind": "attr",
               "arg": "id",
-              "text": " id=\"class_ratnik\"",
-              "space": " "
+              "text": "\n    id=\"class_ratnik\"",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "width",
-              "text": " width={232}",
-              "space": " "
+              "text": "\n    width={264}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "height",
-              "text": " height={300}",
-              "space": " "
+              "text": "\n    height={392}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "label",
-              "text": " label=\"Портрет героя\"",
-              "space": " "
+              "text": "\n    label=\"Портрет героя\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src={HERO_ART.full}",
+              "space": "\n    "
             },
             {
               "kind": "attrs",
@@ -43,29 +49,83 @@
                 "id",
                 "width",
                 "height",
-                "label"
+                "label",
+                "src"
               ],
-              "separator": " ",
+              "separator": "\n    ",
               "text": "",
-              "space": " "
+              "space": "\n    "
             },
-            " />\n);"
+            "\n  />\n);"
+          ]
+        },
+        "components-art-slot--placeholder": {
+          "id": "components-art-slot--placeholder",
+          "name": "Placeholder",
+          "snippet": "const Placeholder = () => (\n  <ArtSlot\n    id=\"class_ratnik\"\n    width={264}\n    height={392}\n    label={undefined}\n    src={undefined}\n  />\n);",
+          "template": [
+            "const Placeholder = () => (\n  <ArtSlot",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"class_ratnik\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={264}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={392}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "width",
+                "height",
+                "label",
+                "src"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
           ]
         },
         "components-art-slot--sizes": {
           "id": "components-art-slot--sizes",
           "name": "Sizes",
-          "snippet": "const Sizes = () => (\n  <div className=\"sb-row\">\n    <ArtSlot id=\"class_ratnik\" width={104} height={150} />\n    <ArtSlot id=\"enemy_upyr\" width={360} height={300} className=\"art-slot--enemy\" />\n    <ArtSlot id=\"loc_ves\" width={320} height={180} />\n  </div>\n);",
+          "snippet": "const Sizes = () => (\n  <div className=\"sb-row\">\n    <ArtSlot id=\"portrait_ratnik\" width={104} height={104} src={HERO_ART.portrait} label=\"Портрет героя\" />\n    <ArtSlot id=\"enemy_upyr\" width={360} height={300} className=\"art-slot--enemy\" />\n    <ArtSlot id=\"loc_ves\" width={320} height={180} />\n  </div>\n);",
           "template": [
-            "const Sizes = () => (\n  <div className=\"sb-row\">\n    <ArtSlot id=\"class_ratnik\" width={104} height={150} />\n    <ArtSlot id=\"enemy_upyr\" width={360} height={300} className=\"art-slot--enemy\" />\n    <ArtSlot id=\"loc_ves\" width={320} height={180} />\n  </div>\n);"
+            "const Sizes = () => (\n  <div className=\"sb-row\">\n    <ArtSlot id=\"portrait_ratnik\" width={104} height={104} src={HERO_ART.portrait} label=\"Портрет героя\" />\n    <ArtSlot id=\"enemy_upyr\" width={360} height={300} className=\"art-slot--enemy\" />\n    <ArtSlot id=\"loc_ves\" width={320} height={180} />\n  </div>\n);"
           ]
         },
         "components-art-slot--outlined": {
           "id": "components-art-slot--outlined",
           "name": "Outlined",
-          "snippet": "const Outlined = () => (\n  <div className=\"sb-root\" data-slots=\"on\" style={{ padding: 16 }}>\n    <ArtSlot id=\"class_ratnik\" width={232} height={300} />\n  </div>\n);",
+          "snippet": "const Outlined = () => (\n  <div className=\"sb-root\" data-slots=\"on\" style={{ padding: 16 }}>\n    <ArtSlot id=\"class_ratnik\" width={264} height={392} src={HERO_ART.full} />\n  </div>\n);",
           "template": [
-            "const Outlined = () => (\n  <div className=\"sb-root\" data-slots=\"on\" style={{ padding: 16 }}>\n    <ArtSlot id=\"class_ratnik\" width={232} height={300} />\n  </div>\n);"
+            "const Outlined = () => (\n  <div className=\"sb-root\" data-slots=\"on\" style={{ padding: 16 }}>\n    <ArtSlot id=\"class_ratnik\" width={264} height={392} src={HERO_ART.full} />\n  </div>\n);"
           ]
         }
       }

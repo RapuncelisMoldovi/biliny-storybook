@@ -54,6 +54,25 @@
               }
             ]
           },
+          "recommendedName": {
+            "name": "recommendedName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The item the hero sheet highlights after a slot click.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BagGridProps",
+              "fileName": "src/patterns/bag-grid/bag-grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/bag-grid/bag-grid.tsx"
+              }
+            ]
+          },
           "onFilter": {
             "name": "onFilter",
             "required": false,
@@ -107,6 +126,19 @@
             },
             "defaultValue": {
               "summary": "\"all\""
+            }
+          }
+        },
+        "recommendedName": {
+          "name": "recommendedName",
+          "description": "The item the hero sheet highlights after a slot click.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
             }
           }
         },

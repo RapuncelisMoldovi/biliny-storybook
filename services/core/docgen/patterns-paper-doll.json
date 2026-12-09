@@ -4,7 +4,7 @@
       "id": "patterns-paper-doll",
       "path": "./src/patterns/paper-doll/paper-doll.stories.tsx",
       "name": "PaperDoll",
-      "description": "Ten slots around a portrait. The portrait is exactly as tall as the five-slot\ncolumn: 5 × (56 slot + 4 caption gap + 16 caption) + 4 × 12 column gap = 428.\nThe art therefore ends on the same line as «Сапоги» and «Кольцо».",
+      "description": "Ten slots around the painted portrait. Each slot is 76 px (56 square, 4 gap,\n16 caption) on an 84 px step; the 264×392 art is the height of the five slot\nsquares, so it ends level with the last slot. The step matches the mockups.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "PaperDoll",

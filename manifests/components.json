@@ -4,7 +4,7 @@
     "components-art-slot": {
       "id": "components-art-slot",
       "name": "ArtSlot",
-      "description": "A placeholder with the slot id and the real size, so layout is wrong on purpose\nrather than by accident. The toolbar can outline every slot and print its id.",
+      "description": "A named slot with a fixed size. With `src` it shows the real illustration; without\nit the slot prints the id and size so a missing asset is obvious rather than silent.",
       "docgen": {
         "$ref": "../services/core/docgen/components-art-slot.json#/components/components-art-slot"
       },
@@ -26,7 +26,7 @@
     "components-bag-cell": {
       "id": "components-bag-cell",
       "name": "BagCell",
-      "description": "44 px square with an 8 px gutter. The border carries rarity; the corner dot carries category.",
+      "description": "44 px square with an 8 px gutter. A filled cell carries a 2 px rarity frame and a\n32 px item image; an empty cell keeps the 1 px muted frame. Recommended adds the\ngold ring, never a second badge.",
       "docgen": {
         "$ref": "../services/core/docgen/components-bag-cell.json#/components/components-bag-cell"
       },
@@ -69,7 +69,7 @@
     "components-equipment-slot": {
       "id": "components-equipment-slot",
       "name": "EquipmentSlot",
-      "description": "56 px square on an 84 px step with the caption 4 px below. Rarity is the border\ncolour itself — no badge sits inside the slot.",
+      "description": "56 px square on an 84 px step with the caption 4 px below. Rarity is the border\ncolour itself — no badge sits inside the slot. An empty slot shows the same\nsilhouette at 70% opacity, 30% grayscale and 1.15 brightness.",
       "docgen": {
         "$ref": "../services/core/docgen/components-equipment-slot.json#/components/components-equipment-slot"
       },
@@ -168,7 +168,7 @@
     "components-stat-row": {
       "id": "components-stat-row",
       "name": "StatRow",
-      "description": "44 px tall: name 88, description flexible, profile right, value 28, plus 28.",
+      "description": "44 px tall: icon 24, name 88, description flexible, profile right, value 28, plus 28.",
       "docgen": {
         "$ref": "../services/core/docgen/components-stat-row.json#/components/components-stat-row"
       },
@@ -339,7 +339,7 @@
     "patterns-paper-doll": {
       "id": "patterns-paper-doll",
       "name": "PaperDoll",
-      "description": "Ten slots around a portrait. The portrait is exactly as tall as the five-slot\ncolumn: 5 × (56 slot + 4 caption gap + 16 caption) + 4 × 12 column gap = 428.\nThe art therefore ends on the same line as «Сапоги» and «Кольцо».",
+      "description": "Ten slots around the painted portrait. Each slot is 76 px (56 square, 4 gap,\n16 caption) on an 84 px step; the 264×392 art is the height of the five slot\nsquares, so it ends level with the last slot. The step matches the mockups.",
       "docgen": {
         "$ref": "../services/core/docgen/patterns-paper-doll.json#/components/patterns-paper-doll"
       },

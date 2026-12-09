@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/40 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">6/40 infos</a><span class="filter-pill ok" aria-disabled="true">138 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">3/138 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/40 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">6/40 infos</a><span class="filter-pill ok" aria-disabled="true">144 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">3/144 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -736,17 +736,17 @@ import { combatSkills } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ArtSlot</h2>
       <div class="badges">
-        <label for="c-1-components-art-slot-props" class="badge ok as-toggle">7 prop types</label>
+        <label for="c-1-components-art-slot-props" class="badge ok as-toggle">8 prop types</label>
         
-        <label for="c-1-components-art-slot-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-1-components-art-slot-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/components/art-slot/art-slot.stories.tsx">components-art-slot · ./src/components/art-slot/art-slot.stories.tsx</div>
     
-    <div class="hint">A placeholder with the slot id and the real size, so layout is wrong on purpose
-rather than by accident. The toolbar can outline every slot and print its id.</div>
+    <div class="hint">A named slot with a fixed size. With `src` it shows the real illustration; without
+it the slot prints the id and size so a missing asset is obvious rather than silent.</div>
     
   </div>
 
@@ -766,7 +766,7 @@ rather than by accident. The toolbar can outline every slot and print its id.</d
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">7 prop types</span>
+              <span class="badge ok">8 prop types</span>
             </div>
             <pre><code>Component: src\components\art-slot\art-slot.tsx::ArtSlot</code></pre>
             <pre><code>Props:</code></pre>
@@ -786,6 +786,11 @@ id: string
  */
 label?: string
 
+/**
+ * Real illustration. Omit it and the slot shows the id and size placeholder.
+ */
+src?: string
+
 style?: CSSProperties
 
 width: number</code></pre>
@@ -800,7 +805,8 @@ width: number</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { ArtSlot } from './art-slot';</code></pre>
+                <pre><code>import { ArtSlot } from './art-slot';
+import { HERO_ART } from '../../assets/hero';</code></pre>
               </div>
           
           
@@ -812,7 +818,31 @@ width: number</code></pre>
               
               
               <pre><code>const Portrait = () =&gt; (
-  &lt;ArtSlot id=&quot;class_ratnik&quot; width={232} height={300} label=&quot;Портрет героя&quot; /&gt;
+  &lt;ArtSlot
+    id=&quot;class_ratnik&quot;
+    width={264}
+    height={392}
+    label=&quot;Портрет героя&quot;
+    src={HERO_ART.full}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Placeholder</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Placeholder = () =&gt; (
+  &lt;ArtSlot
+    id=&quot;class_ratnik&quot;
+    width={264}
+    height={392}
+    label={undefined}
+    src={undefined}
+  /&gt;
 );</code></pre>
               
             </div>
@@ -825,7 +855,7 @@ width: number</code></pre>
               
               <pre><code>const Sizes = () =&gt; (
   &lt;div className=&quot;sb-row&quot;&gt;
-    &lt;ArtSlot id=&quot;class_ratnik&quot; width={104} height={150} /&gt;
+    &lt;ArtSlot id=&quot;portrait_ratnik&quot; width={104} height={104} src={HERO_ART.portrait} label=&quot;Портрет героя&quot; /&gt;
     &lt;ArtSlot id=&quot;enemy_upyr&quot; width={360} height={300} className=&quot;art-slot--enemy&quot; /&gt;
     &lt;ArtSlot id=&quot;loc_ves&quot; width={320} height={180} /&gt;
   &lt;/div&gt;
@@ -841,7 +871,7 @@ width: number</code></pre>
               
               <pre><code>const Outlined = () =&gt; (
   &lt;div className=&quot;sb-root&quot; data-slots=&quot;on&quot; style={{ padding: 16 }}&gt;
-    &lt;ArtSlot id=&quot;class_ratnik&quot; width={232} height={300} /&gt;
+    &lt;ArtSlot id=&quot;class_ratnik&quot; width={264} height={392} src={HERO_ART.full} /&gt;
   &lt;/div&gt;
 );</code></pre>
               
@@ -1003,16 +1033,18 @@ title?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BagCell</h2>
       <div class="badges">
-        <label for="c-3-components-bag-cell-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-3-components-bag-cell-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-3-components-bag-cell-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-3-components-bag-cell-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/components/bag-cell/bag-cell.stories.tsx">components-bag-cell · ./src/components/bag-cell/bag-cell.stories.tsx</div>
     
-    <div class="hint">44 px square with an 8 px gutter. The border carries rarity; the corner dot carries category.</div>
+    <div class="hint">44 px square with an 8 px gutter. A filled cell carries a 2 px rarity frame and a
+32 px item image; an empty cell keeps the 1 px muted frame. Recommended adds the
+gold ring, never a second badge.</div>
     
   </div>
 
@@ -1032,14 +1064,14 @@ title?: string</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">6 prop types</span>
+              <span class="badge ok">7 prop types</span>
             </div>
             <pre><code>Component: src\components\bag-cell\bag-cell.tsx::BagCell</code></pre>
             <pre><code>Props:</code></pre>
             <pre><code>/**
- * Category dot colour: меч, броня, зелье, прочее.
+ * Which painted item silhouette to show.
  */
-category?: &quot;weapon&quot; | &quot;armor&quot; | &quot;potion&quot; | &quot;misc&quot; = &quot;misc&quot;
+art?: &quot;amulet&quot; | &quot;belt&quot; | &quot;boots&quot; | &quot;charm&quot; | &quot;chest&quot; | &quot;gloves&quot; | &quot;helm&quot; | &quot;legs&quot; | &quot;ring&quot; | &quot;weapon&quot;
 
 filled?: boolean = false
 
@@ -1052,7 +1084,12 @@ label: string
 
 onClick?: () =&gt; void
 
-rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&quot; | &quot;legendary&quot; | &quot;divine&quot; = &quot;common&quot;</code></pre>
+rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&quot; | &quot;legendary&quot; | &quot;divine&quot; = &quot;common&quot;
+
+/**
+ * The gold ring the hero sheet puts on the recommended item.
+ */
+recommended?: boolean = false</code></pre>
           </div>
         </div>
     
@@ -1076,13 +1113,7 @@ rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&
               
               
               <pre><code>const Filled = () =&gt; (
-  &lt;BagCell
-    label=&quot;Меч железный&quot;
-    filled
-    rarity=&quot;common&quot;
-    category=&quot;weapon&quot;
-    glyph=&quot;⚔&quot;
-  /&gt;
+  &lt;BagCell label=&quot;Меч зари&quot; filled rarity=&quot;divine&quot; art=&quot;weapon&quot; /&gt;
 );</code></pre>
               
             </div>
@@ -1094,13 +1125,35 @@ rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&
               
               
               <pre><code>const Empty = () =&gt; (
-  &lt;BagCell
-    label=&quot;Пустая ячейка&quot;
-    filled={false}
-    rarity=&quot;common&quot;
-    category=&quot;weapon&quot;
-    glyph=&quot;⚔&quot;
-  /&gt;
+  &lt;BagCell label=&quot;Пустая ячейка&quot; filled={false} rarity=&quot;divine&quot; art=&quot;weapon&quot; /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Recommended</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Recommended = () =&gt; (
+  &lt;BagCell label=&quot;Меч зари&quot; filled rarity=&quot;divine&quot; art=&quot;weapon&quot; recommended /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Every rarity</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Rarities = () =&gt; (
+  &lt;div className=&quot;sb-row&quot; style={{ gap: 8 }}&gt;
+    {([&quot;common&quot;, &quot;solid&quot;, &quot;rare&quot;, &quot;epic&quot;, &quot;legendary&quot;, &quot;divine&quot;] as Rarity[]).map((rarity) =&gt; (
+      &lt;BagCell key={rarity} label={`Предмет · ${rarity}`} filled rarity={rarity} art=&quot;weapon&quot; /&gt;
+    ))}
+  &lt;/div&gt;
 );</code></pre>
               
             </div>
@@ -1129,9 +1182,14 @@ rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&
               
               <pre><code>const Sparse = () =&gt; (
   &lt;div style={{ display: &quot;grid&quot;, gridTemplateColumns: &quot;repeat(14, 44px)&quot;, gap: 8 }}&gt;
-    {Array.from({ length: 28 }, (_, index) =&gt; (
-      &lt;BagCell key={index} label={index &lt; 5 ? `Предмет ${index + 1}` : &quot;Пустая ячейка&quot;} filled={index &lt; 5} glyph=&quot;◆&quot; /&gt;
-    ))}
+    {Array.from({ length: 42 }, (_, index) =&gt; {
+      const item = ITEMS[index];
+      return item ? (
+        &lt;BagCell key={index} label={item.name} filled rarity={item.rarity} art={item.art} /&gt;
+      ) : (
+        &lt;BagCell key={index} label=&quot;Пустая ячейка&quot; /&gt;
+      );
+    })}
   &lt;/div&gt;
 );</code></pre>
               
@@ -1156,9 +1214,9 @@ rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BagGrid</h2>
       <div class="badges">
-        <label for="c-4-patterns-bag-grid-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-4-patterns-bag-grid-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-4-patterns-bag-grid-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-4-patterns-bag-grid-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -1185,7 +1243,7 @@ rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">3 prop types</span>
+              <span class="badge ok">4 prop types</span>
             </div>
             <pre><code>Component: src\patterns\bag-grid\bag-grid.tsx::BagGrid</code></pre>
             <pre><code>Props:</code></pre>
@@ -1196,7 +1254,12 @@ filter?: string = &quot;all&quot;
 
 items: BagItem[]
 
-onFilter?: (id: string) =&gt; void</code></pre>
+onFilter?: (id: string) =&gt; void
+
+/**
+ * The item the hero sheet highlights after a slot click.
+ */
+recommendedName?: string</code></pre>
           </div>
         </div>
     
@@ -1245,6 +1308,18 @@ import { bagItems } from '../../fixtures';</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Recommended</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">After a weapon slot click the divine sword is highlighted, not opened.</div>
+              <pre><code>const Recommended = () =&gt; (
+  &lt;BagGrid items={bagItems} filter=&quot;all&quot; recommendedName=&quot;Меч зари&quot; /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Divine</span>
                 <span class="badge ok">story ok</span>
               </div>
@@ -1253,8 +1328,8 @@ import { bagItems } from '../../fixtures';</code></pre>
               <pre><code>const Divine = () =&gt; (
   &lt;BagGrid
     items={[
-      { name: &quot;Меч железный&quot;, glyph: &quot;⚔&quot;, rarity: &quot;common&quot;, category: &quot;weapon&quot; },
-      { name: &quot;Оберег Сварога&quot;, glyph: &quot;☀&quot;, rarity: &quot;divine&quot;, category: &quot;misc&quot; },
+      { name: &quot;Меч железный&quot;, art: &quot;weapon&quot;, rarity: &quot;common&quot;, category: &quot;weapon&quot; },
+      { name: &quot;Оберег Сварога&quot;, art: &quot;amulet&quot;, rarity: &quot;divine&quot;, category: &quot;jewel&quot; },
     ]}
     filter=&quot;all&quot;
   /&gt;
@@ -2562,9 +2637,9 @@ import { enemy } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> EquipmentSlot</h2>
       <div class="badges">
-        <label for="c-13-components-equipment-slot-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-13-components-equipment-slot-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-13-components-equipment-slot-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-13-components-equipment-slot-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -2572,7 +2647,8 @@ import { enemy } from '../../fixtures';</code></pre>
     <div class="meta" title="./src/components/equipment-slot/equipment-slot.stories.tsx">components-equipment-slot · ./src/components/equipment-slot/equipment-slot.stories.tsx</div>
     
     <div class="hint">56 px square on an 84 px step with the caption 4 px below. Rarity is the border
-colour itself — no badge sits inside the slot.</div>
+colour itself — no badge sits inside the slot. An empty slot shows the same
+silhouette at 70% opacity, 30% grayscale and 1.15 brightness.</div>
     
   </div>
 
@@ -2592,23 +2668,33 @@ colour itself — no badge sits inside the slot.</div>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">5 prop types</span>
+              <span class="badge ok">7 prop types</span>
             </div>
             <pre><code>Component: src\components\equipment-slot\equipment-slot.tsx::EquipmentSlot</code></pre>
             <pre><code>Props:</code></pre>
             <pre><code>/**
+ * Which painted silhouette to show, filled or dimmed when empty.
+ */
+art?: &quot;amulet&quot; | &quot;belt&quot; | &quot;boots&quot; | &quot;charm&quot; | &quot;chest&quot; | &quot;gloves&quot; | &quot;helm&quot; | &quot;legs&quot; | &quot;ring&quot; | &quot;weapon&quot;
+
+/**
  * Empty slots keep their caption and a dashed border.
  */
 empty?: boolean = false
 
 /**
- * Short glyph standing in for the item icon.
+ * Short glyph standing in for the item icon when no art is passed.
  */
 glyph?: string
 
 itemName?: string
 
 rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&quot; | &quot;legendary&quot; | &quot;divine&quot; = &quot;common&quot;
+
+/**
+ * The player picked this empty slot to see a recommendation.
+ */
+selected?: boolean = false
 
 /**
  * Names the slot: «Оружие», «Перчатки».
@@ -2639,9 +2725,9 @@ slotName: string</code></pre>
               <pre><code>const Filled = () =&gt; (
   &lt;EquipmentSlot
     slotName=&quot;Оружие&quot;
-    itemName=&quot;Меч железный&quot;
-    rarity=&quot;common&quot;
-    glyph=&quot;⚔&quot;
+    itemName=&quot;Меч зари&quot;
+    rarity=&quot;divine&quot;
+    art=&quot;weapon&quot;
   /&gt;
 );</code></pre>
               
@@ -2657,10 +2743,45 @@ slotName: string</code></pre>
   &lt;EquipmentSlot
     slotName=&quot;Оружие&quot;
     itemName={undefined}
-    rarity=&quot;common&quot;
-    glyph=&quot;⚔&quot;
+    rarity=&quot;divine&quot;
+    art=&quot;weapon&quot;
     empty
   /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Selected empty slot</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Selected = () =&gt; (
+  &lt;EquipmentSlot
+    slotName=&quot;Оружие&quot;
+    itemName={undefined}
+    rarity=&quot;divine&quot;
+    art=&quot;weapon&quot;
+    empty
+    selected
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">All ten placeholders</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const PlaceholderArt = () =&gt; (
+  &lt;div className=&quot;sb-row&quot; style={{ gap: 0 }}&gt;
+    {SLOTS.map((slot) =&gt; (
+      &lt;EquipmentSlot key={slot.slotName} slotName={slot.slotName} art={slot.art} empty /&gt;
+    ))}
+  &lt;/div&gt;
 );</code></pre>
               
             </div>
@@ -2674,7 +2795,7 @@ slotName: string</code></pre>
               <pre><code>const Rarities = () =&gt; (
   &lt;div className=&quot;sb-row&quot; style={{ gap: 0 }}&gt;
     {([&quot;common&quot;, &quot;solid&quot;, &quot;rare&quot;, &quot;epic&quot;, &quot;legendary&quot;, &quot;divine&quot;] as Rarity[]).map((rarity) =&gt; (
-      &lt;EquipmentSlot key={rarity} slotName=&quot;Слот&quot; itemName=&quot;Предмет&quot; rarity={rarity} glyph=&quot;◆&quot; /&gt;
+      &lt;EquipmentSlot key={rarity} slotName=&quot;Слот&quot; itemName=&quot;Предмет&quot; rarity={rarity} art=&quot;weapon&quot; /&gt;
     ))}
   &lt;/div&gt;
 );</code></pre>
@@ -2689,11 +2810,11 @@ slotName: string</code></pre>
               
               <pre><code>const PaperDoll = () =&gt; (
   &lt;div className=&quot;sb-row&quot; style={{ gap: 0 }}&gt;
-    &lt;EquipmentSlot slotName=&quot;Шлем&quot; itemName=&quot;Шапка&quot; rarity=&quot;common&quot; glyph=&quot;▲&quot; /&gt;
-    &lt;EquipmentSlot slotName=&quot;Доспех&quot; itemName=&quot;Кольчуга&quot; rarity=&quot;solid&quot; glyph=&quot;▣&quot; /&gt;
-    &lt;EquipmentSlot slotName=&quot;Оружие&quot; itemName=&quot;Меч железный&quot; rarity=&quot;rare&quot; glyph=&quot;⚔&quot; /&gt;
-    &lt;EquipmentSlot slotName=&quot;Щит&quot; empty /&gt;
-    &lt;EquipmentSlot slotName=&quot;Перчатки&quot; itemName=&quot;Рукавицы&quot; rarity=&quot;common&quot; glyph=&quot;✋&quot; /&gt;
+    &lt;EquipmentSlot slotName=&quot;Оружие&quot; itemName=&quot;Меч железный&quot; rarity=&quot;common&quot; art=&quot;weapon&quot; /&gt;
+    &lt;EquipmentSlot slotName=&quot;Нагрудник&quot; itemName=&quot;Кольчуга&quot; rarity=&quot;solid&quot; art=&quot;chest&quot; /&gt;
+    &lt;EquipmentSlot slotName=&quot;Шлем&quot; itemName=&quot;Шапка&quot; rarity=&quot;rare&quot; art=&quot;helm&quot; /&gt;
+    &lt;EquipmentSlot slotName=&quot;Оберег&quot; empty art=&quot;charm&quot; /&gt;
+    &lt;EquipmentSlot slotName=&quot;Перчатки&quot; itemName=&quot;Рукавицы&quot; rarity=&quot;epic&quot; art=&quot;gloves&quot; /&gt;
   &lt;/div&gt;
 );</code></pre>
               
@@ -4408,9 +4529,9 @@ selected?: boolean = false</code></pre>
     </div>
     <div class="meta" title="./src/patterns/paper-doll/paper-doll.stories.tsx">patterns-paper-doll · ./src/patterns/paper-doll/paper-doll.stories.tsx</div>
     
-    <div class="hint">Ten slots around a portrait. The portrait is exactly as tall as the five-slot
-column: 5 × (56 slot + 4 caption gap + 16 caption) + 4 × 12 column gap = 428.
-The art therefore ends on the same line as «Сапоги» and «Кольцо».</div>
+    <div class="hint">Ten slots around the painted portrait. Each slot is 76 px (56 square, 4 gap,
+16 caption) on an 84 px step; the 264×392 art is the height of the five slot
+squares, so it ends level with the last slot. The step matches the mockups.</div>
     
   </div>
 
@@ -4471,18 +4592,18 @@ right: DollSlot[]</code></pre>
     cls=&quot;Ратник&quot;
     level={5}
     left={[
-      { slotName: &quot;Шлем&quot;, itemName: &quot;Шапка&quot;, rarity: &quot;common&quot; as const, glyph: &quot;▲&quot; },
-      { slotName: &quot;Доспех&quot;, itemName: &quot;Кольчуга&quot;, rarity: &quot;solid&quot; as const, glyph: &quot;▣&quot; },
-      { slotName: &quot;Перчатки&quot;, itemName: &quot;Рукавицы&quot;, rarity: &quot;common&quot; as const, glyph: &quot;✋&quot; },
-      { slotName: &quot;Поножи&quot;, itemName: &quot;Ноговицы&quot;, rarity: &quot;common&quot; as const, glyph: &quot;Ⅱ&quot; },
-      { slotName: &quot;Сапоги&quot;, itemName: &quot;Сапоги&quot;, rarity: &quot;rare&quot; as const, glyph: &quot;▽&quot; },
+      { slotName: &quot;Оружие&quot;, itemName: &quot;Меч железный&quot;, rarity: &quot;common&quot;, art: &quot;weapon&quot; },
+      { slotName: &quot;Перчатки&quot;, itemName: &quot;Рукавицы&quot;, rarity: &quot;common&quot;, art: &quot;gloves&quot; },
+      { slotName: &quot;Кольцо&quot;, itemName: &quot;Кольцо&quot;, rarity: &quot;common&quot;, art: &quot;ring&quot; },
+      { slotName: &quot;Пояс&quot;, itemName: &quot;Пояс&quot;, rarity: &quot;common&quot;, art: &quot;belt&quot; },
+      { slotName: &quot;Сапоги&quot;, itemName: &quot;Сапоги&quot;, rarity: &quot;common&quot;, art: &quot;boots&quot; },
     ]}
     right={[
-      { slotName: &quot;Оружие&quot;, itemName: &quot;Меч железный&quot;, rarity: &quot;common&quot; as const, glyph: &quot;⚔&quot; },
-      { slotName: &quot;Щит&quot;, empty: true },
-      { slotName: &quot;Амулет&quot;, itemName: &quot;Оберег&quot;, rarity: &quot;epic&quot; as const, glyph: &quot;◈&quot; },
-      { slotName: &quot;Плащ&quot;, itemName: &quot;Плащ&quot;, rarity: &quot;common&quot; as const, glyph: &quot;◤&quot; },
-      { slotName: &quot;Кольцо&quot;, empty: true },
+      { slotName: &quot;Шлем&quot;, itemName: &quot;Шапка&quot;, rarity: &quot;common&quot;, art: &quot;helm&quot; },
+      { slotName: &quot;Нагрудник&quot;, itemName: &quot;Кольчуга&quot;, rarity: &quot;solid&quot;, art: &quot;chest&quot; },
+      { slotName: &quot;Амулет&quot;, itemName: &quot;Оберег&quot;, rarity: &quot;rare&quot;, art: &quot;amulet&quot; },
+      { slotName: &quot;Поножи&quot;, itemName: &quot;Ноговицы&quot;, rarity: &quot;common&quot;, art: &quot;legs&quot; },
+      { slotName: &quot;Оберег&quot;, itemName: &quot;Оберег-клык&quot;, rarity: &quot;legendary&quot;, art: &quot;charm&quot; },
     ]}
   /&gt;
 );</code></pre>
@@ -4500,21 +4621,19 @@ right: DollSlot[]</code></pre>
     name=&quot;Ведагор&quot;
     cls=&quot;Ратник&quot;
     level={5}
-    left={[
-      { slotName: &quot;Шлем&quot;, itemName: &quot;Шапка&quot;, rarity: &quot;common&quot; as const, glyph: &quot;▲&quot; },
-      { slotName: &quot;Доспех&quot;, itemName: &quot;Кольчуга&quot;, rarity: &quot;solid&quot; as const, glyph: &quot;▣&quot; },
-      { slotName: &quot;Перчатки&quot;, itemName: &quot;Рукавицы&quot;, rarity: &quot;common&quot; as const, glyph: &quot;✋&quot; },
-      { slotName: &quot;Поножи&quot;, itemName: &quot;Ноговицы&quot;, rarity: &quot;common&quot; as const, glyph: &quot;Ⅱ&quot; },
-      { slotName: &quot;Сапоги&quot;, itemName: &quot;Сапоги&quot;, rarity: &quot;rare&quot; as const, glyph: &quot;▽&quot; },
-    ]}
-    right={right.map((slot) =&gt;
-      slot.slotName === &quot;Амулет&quot;
-        ? { ...slot, itemName: &quot;Оберег Сварога&quot;, rarity: &quot;divine&quot; as const }
-        : slot,
+    left={left.map((slot) =&gt;
+      slot.slotName === &quot;Оружие&quot; ? { ...slot, itemName: &quot;Меч зари&quot;, rarity: &quot;divine&quot; as const } : slot,
     )}
+    right={[
+      { slotName: &quot;Шлем&quot;, itemName: &quot;Шапка&quot;, rarity: &quot;common&quot;, art: &quot;helm&quot; },
+      { slotName: &quot;Нагрудник&quot;, itemName: &quot;Кольчуга&quot;, rarity: &quot;solid&quot;, art: &quot;chest&quot; },
+      { slotName: &quot;Амулет&quot;, itemName: &quot;Оберег&quot;, rarity: &quot;rare&quot;, art: &quot;amulet&quot; },
+      { slotName: &quot;Поножи&quot;, itemName: &quot;Ноговицы&quot;, rarity: &quot;common&quot;, art: &quot;legs&quot; },
+      { slotName: &quot;Оберег&quot;, itemName: &quot;Оберег-клык&quot;, rarity: &quot;legendary&quot;, art: &quot;charm&quot; },
+    ]}
   /&gt;
 );</code></pre>
-              <div class="snippet-warning">Incomplete snippet: `right` could not be resolved statically.</div>
+              <div class="snippet-warning">Incomplete snippet: `left` could not be resolved statically.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -4528,8 +4647,8 @@ right: DollSlot[]</code></pre>
     name=&quot;Ведагор&quot;
     cls=&quot;Ратник&quot;
     level={5}
-    left={left.map((slot) =&gt; ({ ...slot, empty: true, itemName: undefined }))}
-    right={right.map((slot) =&gt; ({ ...slot, empty: true, itemName: undefined }))}
+    left={left.map((slot) =&gt; ({ ...slot, empty: true, itemName: undefined, rarity: undefined }))}
+    right={right.map((slot) =&gt; ({ ...slot, empty: true, itemName: undefined, rarity: undefined }))}
   /&gt;
 );</code></pre>
               <div class="snippet-warning">Incomplete snippet: `left`, `right` could not be resolved statically.</div>
@@ -5847,7 +5966,7 @@ import { stats, derived } from '../../fixtures';</code></pre>
               
               
               <pre><code>const WithFreePoints = () =&gt; (
-  &lt;StatBlock stats={stats} derived={derived} freePoints={3} /&gt;
+  &lt;StatBlock stats={stats} derived={derived} freePoints={4} /&gt;
 );</code></pre>
               
             </div>
@@ -5871,7 +5990,7 @@ import { stats, derived } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> StatRow</h2>
       <div class="badges">
-        <label for="c-35-components-stat-row-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-35-components-stat-row-props" class="badge ok as-toggle">9 prop types</label>
         
         <label for="c-35-components-stat-row-stories" class="badge ok as-toggle">4 stories</label>
         
@@ -5880,7 +5999,7 @@ import { stats, derived } from '../../fixtures';</code></pre>
     </div>
     <div class="meta" title="./src/components/stat-row/stat-row.stories.tsx">components-stat-row · ./src/components/stat-row/stat-row.stories.tsx</div>
     
-    <div class="hint">44 px tall: name 88, description flexible, profile right, value 28, plus 28.</div>
+    <div class="hint">44 px tall: icon 24, name 88, description flexible, profile right, value 28, plus 28.</div>
     
   </div>
 
@@ -5900,14 +6019,24 @@ import { stats, derived } from '../../fixtures';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">6 prop types</span>
+              <span class="badge ok">9 prop types</span>
             </div>
             <pre><code>Component: src\components\stat-row\stat-row.tsx::StatRow</code></pre>
             <pre><code>Props:</code></pre>
             <pre><code>/**
+ * Points already spent here, e.g. «+2».
+ */
+allocated?: string
+
+/**
  * One line on what the stat does; it fills the empty middle of the row.
  */
 description: string
+
+/**
+ * Painted icon key, 24 px on screen.
+ */
+icon?: &quot;agi&quot; | &quot;mind&quot; | &quot;str&quot; | &quot;vit&quot; | &quot;will&quot;
 
 /**
  * True when points are exhausted or the stat is capped.
@@ -5928,6 +6057,11 @@ onAdd?: () =&gt; void
  * Class profile the stat belongs to: «Ратник».
  */
 profile?: string
+
+/**
+ * Most rows read «профиль · Ратник»; the shared stats drop the prefix.
+ */
+profilePrefix?: boolean = true
 
 value: number</code></pre>
           </div>
@@ -5955,9 +6089,11 @@ value: number</code></pre>
               <pre><code>const Default = () =&gt; (
   &lt;StatRow
     name=&quot;Сила&quot;
-    description=&quot;+2% к урону оружием&quot;
+    description=&quot;+5% к урону за очко&quot;
     profile=&quot;Ратник&quot;
-    value={8}
+    value={10}
+    icon=&quot;str&quot;
+    allocated=&quot;+2&quot;
   /&gt;
 );</code></pre>
               
@@ -5972,9 +6108,11 @@ value: number</code></pre>
               <pre><code>const WithoutProfile = () =&gt; (
   &lt;StatRow
     name=&quot;Сила&quot;
-    description=&quot;+2% к урону оружием&quot;
+    description=&quot;+5% к урону за очко&quot;
     profile={undefined}
-    value={8}
+    value={10}
+    icon=&quot;str&quot;
+    allocated=&quot;+2&quot;
   /&gt;
 );</code></pre>
               
@@ -5989,9 +6127,11 @@ value: number</code></pre>
               <pre><code>const NoPointsLeft = () =&gt; (
   &lt;StatRow
     name=&quot;Сила&quot;
-    description=&quot;+2% к урону оружием&quot;
+    description=&quot;+5% к урону за очко&quot;
     profile=&quot;Ратник&quot;
-    value={8}
+    value={10}
+    icon=&quot;str&quot;
+    allocated=&quot;+2&quot;
     maxed
   /&gt;
 );</code></pre>
@@ -6006,11 +6146,19 @@ value: number</code></pre>
               
               <pre><code>const AllStats = () =&gt; (
   &lt;div className=&quot;sb-col&quot; style={{ width: 592, gap: 8 }}&gt;
-    &lt;StatRow name=&quot;Сила&quot; description=&quot;+2% к урону оружием&quot; profile=&quot;Ратник&quot; value={8} /&gt;
-    &lt;StatRow name=&quot;Ловкость&quot; description=&quot;+1% к уклонению и криту&quot; profile=&quot;Стрелец&quot; value={5} /&gt;
-    &lt;StatRow name=&quot;Ум&quot; description=&quot;+1 к силе молитв&quot; profile=&quot;Волхв&quot; value={5} /&gt;
-    &lt;StatRow name=&quot;Воля&quot; description=&quot;+1 к запасу духа&quot; profile=&quot;Пластун&quot; value={5} /&gt;
-    &lt;StatRow name=&quot;Живучесть&quot; description=&quot;+3 к здоровью&quot; profile=&quot;Ратник&quot; value={8} /&gt;
+    &lt;StatRow name=&quot;Сила&quot; description=&quot;+5% к урону за очко&quot; profile=&quot;Ратник&quot; value={10} icon=&quot;str&quot; allocated=&quot;+2&quot; /&gt;
+    &lt;StatRow name=&quot;Ловкость&quot; description=&quot;крит и уклонение&quot; profile=&quot;Стрелец, Пластун&quot; profilePrefix={false} value={5} icon=&quot;agi&quot; /&gt;
+    &lt;StatRow name=&quot;Разум&quot; description=&quot;Дух и урон магии&quot; profile=&quot;Волхв&quot; profilePrefix={false} value={5} icon=&quot;mind&quot; /&gt;
+    &lt;StatRow name=&quot;Воля&quot; description=&quot;магрезист, дебаффы&quot; profile=&quot;любому классу&quot; profilePrefix={false} value={5} icon=&quot;will&quot; /&gt;
+    &lt;StatRow
+      name=&quot;Живучесть&quot;
+      description=&quot;+10 здоровья за очко&quot;
+      profile=&quot;любому классу&quot;
+      profilePrefix={false}
+      value={10}
+      icon=&quot;vit&quot;
+      allocated=&quot;+2&quot;
+    /&gt;
   &lt;/div&gt;
 );</code></pre>
               

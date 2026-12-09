@@ -4,7 +4,7 @@
       "id": "components-bag-cell",
       "path": "./src/components/bag-cell/bag-cell.stories.tsx",
       "name": "BagCell",
-      "description": "44 px square with an 8 px gutter. The border carries rarity; the corner dot carries category.",
+      "description": "44 px square with an 8 px gutter. A filled cell carries a 2 px rarity frame and a\n32 px item image; an empty cell keeps the 1 px muted frame. Recommended adds the\ngold ring, never a second badge.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "BagCell",
@@ -93,31 +93,47 @@
               }
             ]
           },
-          "category": {
-            "name": "category",
+          "art": {
+            "name": "art",
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"weapon\" | \"armor\" | \"potion\" | \"misc\"",
+              "raw": "\"amulet\" | \"belt\" | \"boots\" | \"charm\" | \"chest\" | \"gloves\" | \"helm\" | \"legs\" | \"ring\" | \"weapon\"",
               "value": [
                 {
+                  "value": "\"amulet\""
+                },
+                {
+                  "value": "\"belt\""
+                },
+                {
+                  "value": "\"boots\""
+                },
+                {
+                  "value": "\"charm\""
+                },
+                {
+                  "value": "\"chest\""
+                },
+                {
+                  "value": "\"gloves\""
+                },
+                {
+                  "value": "\"helm\""
+                },
+                {
+                  "value": "\"legs\""
+                },
+                {
+                  "value": "\"ring\""
+                },
+                {
                   "value": "\"weapon\""
-                },
-                {
-                  "value": "\"armor\""
-                },
-                {
-                  "value": "\"potion\""
-                },
-                {
-                  "value": "\"misc\""
                 }
               ]
             },
-            "description": "Category dot colour: меч, броня, зелье, прочее.",
-            "defaultValue": {
-              "value": "\"misc\""
-            },
+            "description": "Which painted item silhouette to show.",
+            "defaultValue": null,
             "parent": {
               "name": "BagCellProps",
               "fileName": "src/components/bag-cell/bag-cell.tsx"
@@ -137,6 +153,27 @@
             },
             "description": "",
             "defaultValue": null,
+            "parent": {
+              "name": "BagCellProps",
+              "fileName": "src/components/bag-cell/bag-cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bag-cell/bag-cell.tsx"
+              }
+            ]
+          },
+          "recommended": {
+            "name": "recommended",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The gold ring the hero sheet puts on the recommended item.",
+            "defaultValue": {
+              "value": "false"
+            },
             "parent": {
               "name": "BagCellProps",
               "fileName": "src/components/bag-cell/bag-cell.tsx"
@@ -224,26 +261,29 @@
             }
           }
         },
-        "category": {
-          "name": "category",
-          "description": "Category dot colour: меч, броня, зелье, прочее.",
+        "art": {
+          "name": "art",
+          "description": "Which painted item silhouette to show.",
           "type": {
             "required": false,
-            "raw": "\"weapon\" | \"armor\" | \"potion\" | \"misc\"",
+            "raw": "\"amulet\" | \"belt\" | \"boots\" | \"charm\" | \"chest\" | \"gloves\" | \"helm\" | \"legs\" | \"ring\" | \"weapon\"",
             "name": "enum",
             "value": [
-              "weapon",
-              "armor",
-              "potion",
-              "misc"
+              "amulet",
+              "belt",
+              "boots",
+              "charm",
+              "chest",
+              "gloves",
+              "helm",
+              "legs",
+              "ring",
+              "weapon"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"weapon\" | \"armor\" | \"potion\" | \"misc\""
-            },
-            "defaultValue": {
-              "summary": "\"misc\""
+              "summary": "\"amulet\" | \"belt\" | \"boots\" | \"charm\" | \"chest\" | \"gloves\" | \"helm\" | \"legs\" | \"ring\" | \"weapon\""
             }
           }
         },
@@ -257,6 +297,22 @@
           "table": {
             "type": {
               "summary": "string"
+            }
+          }
+        },
+        "recommended": {
+          "name": "recommended",
+          "description": "The gold ring the hero sheet puts on the recommended item.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
             }
           }
         },

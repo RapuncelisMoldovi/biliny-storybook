@@ -41,7 +41,7 @@
         "patterns-stat-block--with-free-points": {
           "id": "patterns-stat-block--with-free-points",
           "name": "With Free Points",
-          "snippet": "const WithFreePoints = () => (\n  <StatBlock stats={stats} derived={derived} freePoints={3} />\n);",
+          "snippet": "const WithFreePoints = () => (\n  <StatBlock stats={stats} derived={derived} freePoints={4} />\n);",
           "template": [
             "const WithFreePoints = () => (\n  <StatBlock",
             {
@@ -59,7 +59,7 @@
             {
               "kind": "attr",
               "arg": "freePoints",
-              "text": " freePoints={3}",
+              "text": " freePoints={4}",
               "space": " "
             },
             {

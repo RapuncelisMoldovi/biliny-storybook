@@ -9,7 +9,7 @@
         "components-stat-row--default": {
           "id": "components-stat-row--default",
           "name": "Default",
-          "snippet": "const Default = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+2% к урону оружием\"\n    profile=\"Ратник\"\n    value={8}\n  />\n);",
+          "snippet": "const Default = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+5% к урону за очко\"\n    profile=\"Ратник\"\n    value={10}\n    icon=\"str\"\n    allocated=\"+2\"\n  />\n);",
           "template": [
             "const Default = () => (\n  <StatRow",
             {
@@ -21,7 +21,7 @@
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"+2% к урону оружием\"",
+              "text": "\n    description=\"+5% к урону за очко\"",
               "space": "\n    "
             },
             {
@@ -33,7 +33,19 @@
             {
               "kind": "attr",
               "arg": "value",
-              "text": "\n    value={8}",
+              "text": "\n    value={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"str\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "allocated",
+              "text": "\n    allocated=\"+2\"",
               "space": "\n    "
             },
             {
@@ -43,7 +55,9 @@
                 "name",
                 "description",
                 "profile",
-                "value"
+                "value",
+                "icon",
+                "allocated"
               ],
               "separator": "\n    ",
               "text": "",
@@ -55,7 +69,7 @@
         "components-stat-row--without-profile": {
           "id": "components-stat-row--without-profile",
           "name": "Without Profile",
-          "snippet": "const WithoutProfile = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+2% к урону оружием\"\n    profile={undefined}\n    value={8}\n  />\n);",
+          "snippet": "const WithoutProfile = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+5% к урону за очко\"\n    profile={undefined}\n    value={10}\n    icon=\"str\"\n    allocated=\"+2\"\n  />\n);",
           "template": [
             "const WithoutProfile = () => (\n  <StatRow",
             {
@@ -67,7 +81,7 @@
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"+2% к урону оружием\"",
+              "text": "\n    description=\"+5% к урону за очко\"",
               "space": "\n    "
             },
             {
@@ -79,7 +93,19 @@
             {
               "kind": "attr",
               "arg": "value",
-              "text": "\n    value={8}",
+              "text": "\n    value={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"str\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "allocated",
+              "text": "\n    allocated=\"+2\"",
               "space": "\n    "
             },
             {
@@ -89,7 +115,9 @@
                 "name",
                 "description",
                 "profile",
-                "value"
+                "value",
+                "icon",
+                "allocated"
               ],
               "separator": "\n    ",
               "text": "",
@@ -101,7 +129,7 @@
         "components-stat-row--no-points-left": {
           "id": "components-stat-row--no-points-left",
           "name": "No Points Left",
-          "snippet": "const NoPointsLeft = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+2% к урону оружием\"\n    profile=\"Ратник\"\n    value={8}\n    maxed\n  />\n);",
+          "snippet": "const NoPointsLeft = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+5% к урону за очко\"\n    profile=\"Ратник\"\n    value={10}\n    icon=\"str\"\n    allocated=\"+2\"\n    maxed\n  />\n);",
           "template": [
             "const NoPointsLeft = () => (\n  <StatRow",
             {
@@ -113,7 +141,7 @@
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"+2% к урону оружием\"",
+              "text": "\n    description=\"+5% к урону за очко\"",
               "space": "\n    "
             },
             {
@@ -125,7 +153,19 @@
             {
               "kind": "attr",
               "arg": "value",
-              "text": "\n    value={8}",
+              "text": "\n    value={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"str\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "allocated",
+              "text": "\n    allocated=\"+2\"",
               "space": "\n    "
             },
             {
@@ -142,6 +182,8 @@
                 "description",
                 "profile",
                 "value",
+                "icon",
+                "allocated",
                 "maxed"
               ],
               "separator": "\n    ",
@@ -154,9 +196,9 @@
         "components-stat-row--all-stats": {
           "id": "components-stat-row--all-stats",
           "name": "All Stats",
-          "snippet": "const AllStats = () => (\n  <div className=\"sb-col\" style={{ width: 592, gap: 8 }}>\n    <StatRow name=\"Сила\" description=\"+2% к урону оружием\" profile=\"Ратник\" value={8} />\n    <StatRow name=\"Ловкость\" description=\"+1% к уклонению и криту\" profile=\"Стрелец\" value={5} />\n    <StatRow name=\"Ум\" description=\"+1 к силе молитв\" profile=\"Волхв\" value={5} />\n    <StatRow name=\"Воля\" description=\"+1 к запасу духа\" profile=\"Пластун\" value={5} />\n    <StatRow name=\"Живучесть\" description=\"+3 к здоровью\" profile=\"Ратник\" value={8} />\n  </div>\n);",
+          "snippet": "const AllStats = () => (\n  <div className=\"sb-col\" style={{ width: 592, gap: 8 }}>\n    <StatRow name=\"Сила\" description=\"+5% к урону за очко\" profile=\"Ратник\" value={10} icon=\"str\" allocated=\"+2\" />\n    <StatRow name=\"Ловкость\" description=\"крит и уклонение\" profile=\"Стрелец, Пластун\" profilePrefix={false} value={5} icon=\"agi\" />\n    <StatRow name=\"Разум\" description=\"Дух и урон магии\" profile=\"Волхв\" profilePrefix={false} value={5} icon=\"mind\" />\n    <StatRow name=\"Воля\" description=\"магрезист, дебаффы\" profile=\"любому классу\" profilePrefix={false} value={5} icon=\"will\" />\n    <StatRow\n      name=\"Живучесть\"\n      description=\"+10 здоровья за очко\"\n      profile=\"любому классу\"\n      profilePrefix={false}\n      value={10}\n      icon=\"vit\"\n      allocated=\"+2\"\n    />\n  </div>\n);",
           "template": [
-            "const AllStats = () => (\n  <div className=\"sb-col\" style={{ width: 592, gap: 8 }}>\n    <StatRow name=\"Сила\" description=\"+2% к урону оружием\" profile=\"Ратник\" value={8} />\n    <StatRow name=\"Ловкость\" description=\"+1% к уклонению и криту\" profile=\"Стрелец\" value={5} />\n    <StatRow name=\"Ум\" description=\"+1 к силе молитв\" profile=\"Волхв\" value={5} />\n    <StatRow name=\"Воля\" description=\"+1 к запасу духа\" profile=\"Пластун\" value={5} />\n    <StatRow name=\"Живучесть\" description=\"+3 к здоровью\" profile=\"Ратник\" value={8} />\n  </div>\n);"
+            "const AllStats = () => (\n  <div className=\"sb-col\" style={{ width: 592, gap: 8 }}>\n    <StatRow name=\"Сила\" description=\"+5% к урону за очко\" profile=\"Ратник\" value={10} icon=\"str\" allocated=\"+2\" />\n    <StatRow name=\"Ловкость\" description=\"крит и уклонение\" profile=\"Стрелец, Пластун\" profilePrefix={false} value={5} icon=\"agi\" />\n    <StatRow name=\"Разум\" description=\"Дух и урон магии\" profile=\"Волхв\" profilePrefix={false} value={5} icon=\"mind\" />\n    <StatRow name=\"Воля\" description=\"магрезист, дебаффы\" profile=\"любому классу\" profilePrefix={false} value={5} icon=\"will\" />\n    <StatRow\n      name=\"Живучесть\"\n      description=\"+10 здоровья за очко\"\n      profile=\"любому классу\"\n      profilePrefix={false}\n      value={10}\n      icon=\"vit\"\n      allocated=\"+2\"\n    />\n  </div>\n);"
           ]
         }
       }

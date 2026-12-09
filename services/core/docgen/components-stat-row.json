@@ -4,7 +4,7 @@
       "id": "components-stat-row",
       "path": "./src/components/stat-row/stat-row.stories.tsx",
       "name": "StatRow",
-      "description": "44 px tall: name 88, description flexible, profile right, value 28, plus 28.",
+      "description": "44 px tall: icon 24, name 88, description flexible, profile right, value 28, plus 28.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "StatRow",
@@ -68,6 +68,27 @@
               }
             ]
           },
+          "profilePrefix": {
+            "name": "profilePrefix",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Most rows read «профиль · Ратник»; the shared stats drop the prefix.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          },
           "value": {
             "name": "value",
             "required": true,
@@ -75,6 +96,62 @@
               "name": "number"
             },
             "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"agi\" | \"mind\" | \"str\" | \"vit\" | \"will\"",
+              "value": [
+                {
+                  "value": "\"agi\""
+                },
+                {
+                  "value": "\"mind\""
+                },
+                {
+                  "value": "\"str\""
+                },
+                {
+                  "value": "\"vit\""
+                },
+                {
+                  "value": "\"will\""
+                }
+              ]
+            },
+            "description": "Painted icon key, 24 px on screen.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          },
+          "allocated": {
+            "name": "allocated",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Points already spent here, e.g. «+2».",
             "defaultValue": null,
             "parent": {
               "name": "StatRowProps",
@@ -169,6 +246,22 @@
             }
           }
         },
+        "profilePrefix": {
+          "name": "profilePrefix",
+          "description": "Most rows read «профиль · Ратник»; the shared stats drop the prefix.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
         "value": {
           "name": "value",
           "description": "",
@@ -179,6 +272,40 @@
           "table": {
             "type": {
               "summary": "number"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Painted icon key, 24 px on screen.",
+          "type": {
+            "required": false,
+            "raw": "\"agi\" | \"mind\" | \"str\" | \"vit\" | \"will\"",
+            "name": "enum",
+            "value": [
+              "agi",
+              "mind",
+              "str",
+              "vit",
+              "will"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"agi\" | \"mind\" | \"str\" | \"vit\" | \"will\""
+            }
+          }
+        },
+        "allocated": {
+          "name": "allocated",
+          "description": "Points already spent here, e.g. «+2».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
             }
           }
         },
