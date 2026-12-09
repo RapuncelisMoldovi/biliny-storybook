@@ -358,17 +358,6 @@
         "$ref": "../services/core/story-docs/patterns-top-bar.json#/components/patterns-top-bar"
       }
     },
-    "screens-сотворение-героя": {
-      "id": "screens-сотворение-героя",
-      "name": "CharacterCreationScreen",
-      "description": "«Сотворение героя»: four classes, then a name.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-32cf9fcbf6d9ca7e.json#/components/screens-сотворение-героя"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-32cf9fcbf6d9ca7e.json#/components/screens-сотворение-героя"
-      }
-    },
     "screens-бой": {
       "id": "screens-бой",
       "name": "CombatScreen",
@@ -378,17 +367,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-081a1859149d3a5e.json#/components/screens-бой"
-      }
-    },
-    "screens-доска-вылазок": {
-      "id": "screens-доска-вылазок",
-      "name": "ExpeditionBoardScreen",
-      "description": "«Доска вылазок»: where the session actually happens.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-ab85ad6c9e2555fb.json#/components/screens-доска-вылазок"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-ab85ad6c9e2555fb.json#/components/screens-доска-вылазок"
       }
     },
     "screens-герой": {
@@ -411,61 +389,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-54b6237ebf22373f.json#/components/screens-вход"
-      }
-    },
-    "screens-торговец": {
-      "id": "screens-торговец",
-      "name": "MerchantScreen",
-      "description": "«Торговец»: stock, prices, and a button that says why it is blocked.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-95554cdf1b646a3e.json#/components/screens-торговец"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-95554cdf1b646a3e.json#/components/screens-торговец"
-      }
-    },
-    "screens-острог": {
-      "id": "screens-острог",
-      "name": "OstrogScreen",
-      "description": "«Острог»: the only safe screen, and the hub every session starts from.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-3b39b3011824f478.json#/components/screens-острог"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-3b39b3011824f478.json#/components/screens-острог"
-      }
-    },
-    "screens-капище": {
-      "id": "screens-капище",
-      "name": "PantheonScreen",
-      "description": "«Капище»: patrons, their boons and the two prayers each grants.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-bf9f6516f2a4d037.json#/components/screens-капище"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-bf9f6516f2a4d037.json#/components/screens-капище"
-      }
-    },
-    "screens-регистрация": {
-      "id": "screens-регистрация",
-      "name": "RegisterScreen",
-      "description": "«Регистрация»: nickname and password, then character creation.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-3fefbb457114cfe6.json#/components/screens-регистрация"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-3fefbb457114cfe6.json#/components/screens-регистрация"
-      }
-    },
-    "screens-итоги": {
-      "id": "screens-итоги",
-      "name": "ResultsScreen",
-      "description": "«Итоги»: what the expedition paid out, and one way forward.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-1c079084df114c37.json#/components/screens-итоги"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-1c079084df114c37.json#/components/screens-итоги"
       }
     },
     "screens-путешествие": {

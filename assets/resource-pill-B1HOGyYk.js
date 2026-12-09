@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t}from"./iframe-B5s5d5wC.js";function n({label:e,value:t,children:n}){return(0,r.jsxs)(`span`,{className:`resource-pill`,children:[(0,r.jsx)(`span`,{className:`cap`,children:e}),n,t?(0,r.jsx)(`b`,{className:`num`,children:t}):null]})}var r;function i(){return(i=e((()=>{r=t()})))()}export{i as n,n as t};
