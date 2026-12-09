@@ -22,11 +22,11 @@ A red check blocks the change. Do not report work as done with a red check.
 
 ## Story conventions
 
-- Titles: `Foundations/Color`, `Components/Button`, `Patterns/Top bar`, `Screens/Путешествие`.
+- Titles: `Foundations/Color`, `Components/Button`, `Patterns/Top bar`.
 - Story names state the situation: `Disabled — not enough silver`, not `Story2`.
-- `args` over `render`; `render` only for matrices and screens.
+- `args` over `render`; `render` only for matrices and composite stories.
 - No `Math.random()`, no `Date.now()`, no timeouts. Fixtures are deterministic.
-- Screens set `parameters: { layout: "fullscreen", screen: true }`.
+- The gallery has no `Screens/*`; working screens live in the game repository's `mockups/` and client.
 
 ## Copy
 
@@ -41,6 +41,6 @@ No lorem, no «Текст», no English leak. Developer-facing labels (story nam
 
 ## Pull requests
 
-- One component or one screen per pull request.
-- Include a screenshot of the docs page and of the screen at 1440.
+- One component or one pattern per pull request.
+- Include a screenshot of the docs page; screen captures belong to the game repository.
 - Say which design-system rule the change touches, if any.

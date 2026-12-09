@@ -1,5 +1,4 @@
 import type { Decorator } from "@storybook/react-vite";
-import { ScreenFrame } from "./screen-frame";
 
 type GalleryGlobals = {
   motion?: string;
@@ -8,12 +7,12 @@ type GalleryGlobals = {
 };
 
 /**
- * One wrapper for every story: it carries the toolbar switches (motion, art-slot outlines,
- * the 4 px grid) and it is the only place that knows a screen needs a scaled 1440×900 frame.
+ * One wrapper for every story: it carries the toolbar switches (motion, art-slot
+ * outlines, the 4 px grid). The gallery is components and patterns only, so there
+ * is no screen frame to apply.
  */
 export const withGallery: Decorator = (Story, context) => {
   const globals = context.globals as GalleryGlobals;
-  const isScreen = context.parameters.screen === true;
 
   return (
     <div
@@ -22,13 +21,7 @@ export const withGallery: Decorator = (Story, context) => {
       data-slots={globals.slots ?? "off"}
       data-grid={globals.grid ?? "off"}
     >
-      {isScreen ? (
-        <ScreenFrame>
-          <Story />
-        </ScreenFrame>
-      ) : (
-        <Story />
-      )}
+      <Story />
     </div>
   );
 };

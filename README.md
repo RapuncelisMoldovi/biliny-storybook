@@ -1,8 +1,8 @@
 # Былины · Storybook
 
 A standalone React + TypeScript gallery for the visual language of «Былины»: tokens, primitives,
-patterns, the four screens that exist, their states and the real Russian copy. It is the reference a designer,
-a front-end developer and a tester open before they touch the game client.
+patterns, their states and the real Russian copy. It is the reference a designer, a front-end
+developer and a tester open before they touch the game client.
 
 This repository is separate on purpose. It is a design and QA artifact, not application code: it never
 talks to a server, never computes game state and never ships inside the client. The eventual client
@@ -29,13 +29,10 @@ npm run build-storybook
 | Foundations | 7 pages | `src/foundations` |
 | Primitives | 17 components | `src/components/*` |
 | Patterns | 11 compositions | `src/patterns/*` |
-| Screens | 4 screens | `src/screens/*` |
-| Stories | 129 | co-located with their component |
+| Stories | 114 | co-located with their component |
 
-Only the screens that have actually been designed exist here: **Путешествие**, **Бой**, **Герой**
-and **Вход**, built from real components and the numbers from the game docs. The rest of the flow —
-registration, character creation, Острог, merchant, Капище, expedition board, results — is
-deliberately absent until it is designed; no placeholder screens are kept.
+The gallery is components and patterns only. Working screens live in the game repository's `mockups/`
+and client; no screen copy is kept here.
 
 ## Architecture
 
@@ -44,17 +41,16 @@ deliberately absent until it is designed; no placeholder screens are kept.
 src/tokens/        tokens.json → build.mjs → tokens.css + tokens.ts
 src/components/    one folder per primitive: tsx, css, stories, tests
 src/patterns/      compositions; may import components, never the other way round
-src/screens/       1440×900 compositions; may import patterns and fixtures
 src/fixtures/      view models + a hash-locked copy of the game's data/*.json
-src/storybook/     the screen frame and the gallery decorator
+src/storybook/     the gallery decorator
 tools/             zero-dependency checks and the fixture sync
 ```
 
 Rules the layout enforces:
 
-- components import nothing from patterns, screens or fixtures;
-- patterns import components, never screens;
-- screens import patterns and fixtures, and nothing imports a screen;
+- components import nothing from patterns or fixtures;
+- patterns import components, never fixtures;
+- nothing imports the game's screens;
 - a component folder owns its CSS, stories and tests.
 
 ## Tokens
@@ -98,8 +94,8 @@ them needs the `workflow` token scope, which the repository-creating account doe
 
 ## Screenshots
 
-The visual record is in [`docs/screens`](docs/screens/README.md): the three full screens at 1440×900,
-the button variants and the colour palette.
+The visual record is in [`docs/gallery`](docs/gallery/README.md): the primitives, patterns and the
+colour palette. Working screens are captured in the game repository's `mockups/`, not here.
 
 ## Consuming it from `apps/web` (M0)
 

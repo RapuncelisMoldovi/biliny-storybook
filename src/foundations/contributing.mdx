@@ -13,15 +13,17 @@ import { Meta } from "@storybook/addon-docs/blocks";
 
 ## Conventions
 
-- Story titles: `Components/Button`, `Patterns/Top bar`, `Screens/Путешествие`.
+- Story titles: `Components/Button`, `Patterns/Top bar`.
 - Story names state the situation: `Disabled — not enough silver`, not `Story2`.
-- `args` over `render`; `render` only for matrices and screens.
+- `args` over `render`; `render` only for matrices and composite stories.
 - Descriptions and prop docs in English; player-facing copy in Russian.
 - `tags: ["autodocs"]` on every meta.
+- The gallery is components and patterns only. Do not add `Screens/*`; working screens live in the
+  game repository's `mockups/` and client.
 
 ## Definition of done
 
 - Stories cover default, hover, focus, disabled and the edge case that matters.
 - The a11y panel is clean; the keyboard path works without a mouse.
 - The 4 px grid and the palette checks pass.
-- A screen that uses the component renders at 1440×900 without clipping.
+- The component and its pattern stories render at their real size without clipping.

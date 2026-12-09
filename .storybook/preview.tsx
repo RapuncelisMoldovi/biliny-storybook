@@ -55,7 +55,7 @@ const preview: Preview = {
     a11y: { test: "error" },
     options: {
       storySort: {
-        order: ["Foundations", "Components", "Patterns", "Screens", "Contributing"],
+        order: ["Foundations", "Components", "Patterns", "Contributing"],
       },
     },
   },

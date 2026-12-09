@@ -16,11 +16,6 @@ export const hero = {
   dodge: "3%",
 } as const;
 
-/** The same hero mid-fight: the map is out of combat, the fight is not. */
-export const heroCombat = {
-  hp: { value: 149, max: 170 },
-  sp: { value: 23, max: 25 },
-} as const;
 
 export const enemy = {
   name: "Упырь",
@@ -232,10 +227,4 @@ export const bagItems = [
   { name: "Шелом кованый", art: "helm" as const, rarity: "epic" as const, category: "armor" as const },
   { name: "Оберег-клык", art: "charm" as const, rarity: "legendary" as const, category: "jewel" as const },
   { name: "Меч зари", art: "weapon" as const, rarity: "divine" as const, category: "weapon" as const },
-];
-
-export const tasks = [
-  { title: "Упыри у веси", done: 2, total: 3 },
-  { title: "Дойти до мельницы", done: 0, total: 1 },
-  { title: "Травы для знахарки", done: 4, total: 6 },
 ];
