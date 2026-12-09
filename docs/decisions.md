@@ -7,7 +7,7 @@
 | 2026-12-09 | One package, not a workspace | ADR 0001 |
 | 2026-12-09 | Tokens generated from JSON | ADR 0002 |
 | 2026-12-09 | Plain CSS in layers | ADR 0003 |
-| 2026-12-09 | Eight screens are shells | The game design docs define the flow, not the final layout; shells fix the contract without inventing screens |
+| 2026-12-09 | Only designed screens exist | Placeholder shells for registration, character creation, Острог, merchant, Капище, expedition board and results were removed: they read as invented product decisions. Screens return one at a time, with a design note |
 | 2026-12-09 | No Chromatic token | Visual regression runs as a documented manual screenshot pass until a token exists; CI never pretends to run it |
 | 2026-12-09 | No icon package | Twelve glyphs cover the current screens; a real icon set is a later pass |
 | 2026-12-09 | Rarity is the frame colour, not a badge inside the frame | Owner decision: the six tiers read from the border colour of the slot, bag cell, item card and merchant row. The tier name stays in the accessible name and the tooltip. The game mockups and `docs/ui/design-system.md` still describe shape badges and need the same change |
@@ -37,6 +37,6 @@ system is correct and the two comments should be fixed in the game repository.
 ## Assumptions to confirm with the owner
 
 1. The repository is `biliny-storybook`, owned by `RapuncelisMoldovi`.
-2. Screen shells are allowed to be `draft`; the three mockup screens are the only ones judged pixel-close.
+2. Only the four screens in `src/screens` are judged; every other flow screen is out of scope until the owner designs it.
 3. The action bar keeps eleven buttons at 1440 px; labels may shorten (Рассеч., Сокруш.) but never drop a cost.
 4. The gallery is public so GitHub Pages can serve it; if it must be private, deployment needs a paid plan or another host.

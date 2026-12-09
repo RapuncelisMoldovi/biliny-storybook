@@ -1,7 +1,7 @@
 # Былины · Storybook
 
 A standalone React + TypeScript gallery for the visual language of «Былины»: tokens, primitives,
-patterns, all eleven screens, their states and the real Russian copy. It is the reference a designer,
+patterns, the four screens that exist, their states and the real Russian copy. It is the reference a designer,
 a front-end developer and a tester open before they touch the game client.
 
 This repository is separate on purpose. It is a design and QA artifact, not application code: it never
@@ -29,13 +29,13 @@ npm run build-storybook
 | Foundations | 7 pages | `src/foundations` |
 | Primitives | 16 components | `src/components/*` |
 | Patterns | 11 compositions | `src/patterns/*` |
-| Screens | 11 screens, 3 fully built | `src/screens/*` |
-| Stories | 122 | co-located with their component |
+| Screens | 4 screens | `src/screens/*` |
+| Stories | 111 | co-located with their component |
 
-The three screens that exist as full mockups in the game repository are built here from real
-components and real numbers: **Путешествие**, **Бой**, **Герой**. The other eight —
-**Вход**, **Регистрация**, **Сотворение героя**, **Острог**, **Торговец**, **Капище**,
-**Доска вылазок**, **Итоги** — are shells: real layout, real copy, fixture data, marked `draft`.
+Only the screens that have actually been designed exist here: **Путешествие**, **Бой**, **Герой**
+and **Вход**, built from real components and the numbers from the game docs. The rest of the flow —
+registration, character creation, Острог, merchant, Капище, expedition board, results — is
+deliberately absent until it is designed; no placeholder screens are kept.
 
 ## Architecture
 
