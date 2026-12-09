@@ -29,6 +29,14 @@
           "template": [
             "const Labels = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <p>Цвет — визуальный сигнал; имя редкости остаётся текстом:</p>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <div key={rarity} className=\"sb-row\" style={{ gap: 12 }}>\n        <RarityFrame rarity={rarity} size={32} radius={6} label={RARITIES[rarity].name} />\n        <span>\n          {RARITIES[rarity].name} · {RARITIES[rarity].multiplier}\n        </span>\n      </div>\n    ))}\n  </div>\n);"
           ]
+        },
+        "foundations-rarity--divine": {
+          "id": "foundations-rarity--divine",
+          "name": "Divine",
+          "snippet": "const Divine = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <p className=\"muted\" style={{ fontSize: 12, maxWidth: 420 }}>\n      Девять секунд на круг: свет идёт по рамке, три пылинки поднимаются, звезда вспыхивает один раз. При\n      reduced motion остаётся только золотая рамка со свечением.\n    </p>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      <RarityFrame rarity=\"divine\" size={56} />\n      <RarityFrame rarity=\"divine\" size={44} radius={6} />\n      <RarityFrame rarity=\"divine\" size={32} radius={6} />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Divine = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <p className=\"muted\" style={{ fontSize: 12, maxWidth: 420 }}>\n      Девять секунд на круг: свет идёт по рамке, три пылинки поднимаются, звезда вспыхивает один раз. При\n      reduced motion остаётся только золотая рамка со свечением.\n    </p>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      <RarityFrame rarity=\"divine\" size={56} />\n      <RarityFrame rarity=\"divine\" size={44} radius={6} />\n      <RarityFrame rarity=\"divine\" size={32} radius={6} />\n    </div>\n  </div>\n);"
+          ]
         }
       }
     }

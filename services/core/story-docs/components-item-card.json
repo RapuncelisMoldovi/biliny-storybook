@@ -114,6 +114,61 @@
             "\n  </ItemCard>\n);"
           ]
         },
+        "components-item-card--divine": {
+          "id": "components-item-card--divine",
+          "name": "Divine",
+          "snippet": "const Divine = () => (\n  <ItemCard\n    title=\"Оберег Сварога\"\n    rarity=\"divine\"\n    meta=\"Амулет · ур. 10\"\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}\n  >\n    <>+60% к защите. Раз в бой полностью восстанавливает дух.</>\n  </ItemCard>\n);",
+          "template": [
+            "const Divine = () => (\n  <ItemCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Оберег Сварога\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"divine\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Амулет · ур. 10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "rarity",
+                "meta",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>+60% к защите. Раз в бой полностью восстанавливает дух.</>",
+              "space": "\n    "
+            },
+            "\n  </ItemCard>\n);"
+          ],
+          "description": "The sacred frame: the same border light as the slot, at card scale."
+        },
         "components-item-card--without-actions": {
           "id": "components-item-card--without-actions",
           "name": "Without Actions",

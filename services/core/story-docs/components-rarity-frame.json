@@ -45,6 +45,86 @@
             " />;"
           ]
         },
+        "components-rarity-frame--divine": {
+          "id": "components-rarity-frame--divine",
+          "name": "Divine",
+          "snippet": "const Divine = () => <RarityFrame rarity=\"divine\" size={56} radius={8} />;",
+          "template": [
+            "const Divine = () => <RarityFrame",
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": " rarity=\"divine\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={56}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": " radius={8}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rarity",
+                "size",
+                "radius"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "The sacred frame: a 9 s turn of light, dust rising, one star. Watch for a full cycle."
+        },
+        "components-rarity-frame--divine-at-bag-size": {
+          "id": "components-rarity-frame--divine-at-bag-size",
+          "name": "Divine · bag size",
+          "snippet": "const DivineAtBagSize = () => (\n  <RarityFrame rarity=\"divine\" size={44} radius={6} />\n);",
+          "template": [
+            "const DivineAtBagSize = () => (\n  <RarityFrame",
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": " rarity=\"divine\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={44}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": " radius={6}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rarity",
+                "size",
+                "radius"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "At bag size the same effect must stay readable and not turn into a lamp."
+        },
         "components-rarity-frame--all-tiers": {
           "id": "components-rarity-frame--all-tiers",
           "name": "All Tiers",

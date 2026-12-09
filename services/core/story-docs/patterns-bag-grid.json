@@ -101,6 +101,39 @@
             },
             " />;"
           ]
+        },
+        "patterns-bag-grid--divine": {
+          "id": "patterns-bag-grid--divine",
+          "name": "Divine",
+          "snippet": "const Divine = () => (\n  <BagGrid\n    items={[\n      { name: \"Меч железный\", glyph: \"⚔\", rarity: \"common\", category: \"weapon\" },\n      { name: \"Оберег Сварога\", glyph: \"☀\", rarity: \"divine\", category: \"misc\" },\n    ]}\n    filter=\"all\"\n  />\n);",
+          "template": [
+            "const Divine = () => (\n  <BagGrid",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { name: \"Меч железный\", glyph: \"⚔\", rarity: \"common\", category: \"weapon\" },\n      { name: \"Оберег Сварога\", glyph: \"☀\", rarity: \"divine\", category: \"misc\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": "\n    filter=\"all\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "filter"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "One sacred relic among ordinary loot: the frame glows, the cell stays 44 px."
         }
       }
     }

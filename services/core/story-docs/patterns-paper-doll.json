@@ -59,6 +59,60 @@
             "\n  />\n);"
           ]
         },
+        "patterns-paper-doll--divine-relic": {
+          "id": "patterns-paper-doll--divine-relic",
+          "name": "Divine relic",
+          "snippet": "const DivineRelic = () => (\n  <PaperDoll\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    left={[\n      { slotName: \"Шлем\", itemName: \"Шапка\", rarity: \"common\" as const, glyph: \"▲\" },\n      { slotName: \"Доспех\", itemName: \"Кольчуга\", rarity: \"solid\" as const, glyph: \"▣\" },\n      { slotName: \"Перчатки\", itemName: \"Рукавицы\", rarity: \"common\" as const, glyph: \"✋\" },\n      { slotName: \"Поножи\", itemName: \"Ноговицы\", rarity: \"common\" as const, glyph: \"Ⅱ\" },\n      { slotName: \"Сапоги\", itemName: \"Сапоги\", rarity: \"rare\" as const, glyph: \"▽\" },\n    ]}\n    right={right.map((slot) =>\n      slot.slotName === \"Амулет\"\n        ? { ...slot, itemName: \"Оберег Сварога\", rarity: \"divine\" as const }\n        : slot,\n    )}\n  />\n);",
+          "template": [
+            "const DivineRelic = () => (\n  <PaperDoll",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ведагор\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cls",
+              "text": "\n    cls=\"Ратник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={[\n      { slotName: \"Шлем\", itemName: \"Шапка\", rarity: \"common\" as const, glyph: \"▲\" },\n      { slotName: \"Доспех\", itemName: \"Кольчуга\", rarity: \"solid\" as const, glyph: \"▣\" },\n      { slotName: \"Перчатки\", itemName: \"Рукавицы\", rarity: \"common\" as const, glyph: \"✋\" },\n      { slotName: \"Поножи\", itemName: \"Ноговицы\", rarity: \"common\" as const, glyph: \"Ⅱ\" },\n      { slotName: \"Сапоги\", itemName: \"Сапоги\", rarity: \"rare\" as const, glyph: \"▽\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "right",
+              "text": "\n    right={right.map((slot) =>\n      slot.slotName === \"Амулет\"\n        ? { ...slot, itemName: \"Оберег Сварога\", rarity: \"divine\" as const }\n        : slot,\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "cls",
+                "level",
+                "left",
+                "right"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `right` could not be resolved statically."
+        },
         "patterns-paper-doll--empty": {
           "id": "patterns-paper-doll--empty",
           "name": "Empty",

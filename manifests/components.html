@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">6/43 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">7/43 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">4/43 without API description</a><span class="filter-pill ok" aria-disabled="true">124 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">1/124 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">6/43 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">7/43 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">4/43 without API description</a><span class="filter-pill ok" aria-disabled="true">130 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">2/130 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -1172,7 +1172,7 @@ rarity?: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&
       <div class="badges">
         <label for="c-4-patterns-bag-grid-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-4-patterns-bag-grid-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-4-patterns-bag-grid-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -1255,6 +1255,24 @@ import { bagItems } from '../../fixtures';</code></pre>
               
               
               <pre><code>const Empty = () =&gt; &lt;BagGrid items={[]} filter=&quot;all&quot; /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Divine</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">One sacred relic among ordinary loot: the frame glows, the cell stays 44 px.</div>
+              <pre><code>const Divine = () =&gt; (
+  &lt;BagGrid
+    items={[
+      { name: &quot;Меч железный&quot;, glyph: &quot;⚔&quot;, rarity: &quot;common&quot;, category: &quot;weapon&quot; },
+      { name: &quot;Оберег Сварога&quot;, glyph: &quot;☀&quot;, rarity: &quot;divine&quot;, category: &quot;misc&quot; },
+    ]}
+    filter=&quot;all&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -3234,7 +3252,7 @@ export const Set: Story = {
       <div class="badges">
         <label for="c-19-components-item-card-props" class="badge ok as-toggle">5 prop types</label>
         
-        <label for="c-19-components-item-card-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-19-components-item-card-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -3344,6 +3362,32 @@ import { ItemCard } from './item-card';</code></pre>
     &lt;/&gt;}
   &gt;
     &lt;&gt;+45% к урону. При критическом ударе бьёт молнией.&lt;/&gt;
+  &lt;/ItemCard&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Divine</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">The sacred frame: the same border light as the slot, at card scale.</div>
+              <pre><code>const Divine = () =&gt; (
+  &lt;ItemCard
+    title=&quot;Оберег Сварога&quot;
+    rarity=&quot;divine&quot;
+    meta=&quot;Амулет · ур. 10&quot;
+    actions={&lt;&gt;
+      &lt;Button size=&quot;sm&quot; wide variant=&quot;primary&quot;&gt;
+        Надеть
+      &lt;/Button&gt;
+      &lt;Button size=&quot;sm&quot; wide variant=&quot;ghost&quot;&gt;
+        Продать · 40 ср
+      &lt;/Button&gt;
+    &lt;/&gt;}
+  &gt;
+    &lt;&gt;+60% к защите. Раз в бой полностью восстанавливает дух.&lt;/&gt;
   &lt;/ItemCard&gt;
 );</code></pre>
               
@@ -4399,7 +4443,7 @@ selected?: boolean = false</code></pre>
       <div class="badges">
         <label for="c-29-patterns-paper-doll-props" class="badge ok as-toggle">5 prop types</label>
         
-        <label for="c-29-patterns-paper-doll-stories" class="badge ok as-toggle">2 stories · 1 incomplete</label>
+        <label for="c-29-patterns-paper-doll-stories" class="badge ok as-toggle">3 stories · 2 incomplete</label>
         
         
       </div>
@@ -4486,6 +4530,34 @@ right: DollSlot[]</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Divine relic</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const DivineRelic = () =&gt; (
+  &lt;PaperDoll
+    name=&quot;Ведагор&quot;
+    cls=&quot;Ратник&quot;
+    level={5}
+    left={[
+      { slotName: &quot;Шлем&quot;, itemName: &quot;Шапка&quot;, rarity: &quot;common&quot; as const, glyph: &quot;▲&quot; },
+      { slotName: &quot;Доспех&quot;, itemName: &quot;Кольчуга&quot;, rarity: &quot;solid&quot; as const, glyph: &quot;▣&quot; },
+      { slotName: &quot;Перчатки&quot;, itemName: &quot;Рукавицы&quot;, rarity: &quot;common&quot; as const, glyph: &quot;✋&quot; },
+      { slotName: &quot;Поножи&quot;, itemName: &quot;Ноговицы&quot;, rarity: &quot;common&quot; as const, glyph: &quot;Ⅱ&quot; },
+      { slotName: &quot;Сапоги&quot;, itemName: &quot;Сапоги&quot;, rarity: &quot;rare&quot; as const, glyph: &quot;▽&quot; },
+    ]}
+    right={right.map((slot) =&gt;
+      slot.slotName === &quot;Амулет&quot;
+        ? { ...slot, itemName: &quot;Оберег Сварога&quot;, rarity: &quot;divine&quot; as const }
+        : slot,
+    )}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `right` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Empty</span>
                 <span class="badge info">incomplete example</span>
               </div>
@@ -4524,7 +4596,7 @@ right: DollSlot[]</code></pre>
       <div class="badges">
         <label for="c-30-foundations-rarity-err" class="badge err as-toggle">API error</label>
         <label for="c-30-foundations-rarity-info" class="badge info as-toggle">1 info</label>
-        <label for="c-30-foundations-rarity-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-30-foundations-rarity-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -4566,7 +4638,8 @@ const meta = {
         component:
           &quot;Rarity is carried by the colour of the item frame — there is no badge, shape or gem inside it. &quot; +
           &quot;Bronze is ordinary, green is solid, blue is rare, purple is epic, orange is legendary, gold is divine. &quot; +
-          &quot;The tier name stays in the accessible name and the item tooltip, so it is never colour alone.&quot;,
+          &quot;The tier name stays in the accessible name and the item tooltip, so it is never colour alone. &quot; +
+          &quot;The divine frame is the only one that moves: a slow light walks the border, three motes rise and one star blooms.&quot;,
       },
     },
   },
@@ -4627,6 +4700,22 @@ export const Labels: Story = {
           &lt;/span&gt;
         &lt;/div&gt;
       ))}
+    &lt;/div&gt;
+  ),
+};
+
+export const Divine: Story = {
+  render: () =&gt; (
+    &lt;div className=&quot;sb-col&quot; style={{ gap: 16 }}&gt;
+      &lt;p className=&quot;muted&quot; style={{ fontSize: 12, maxWidth: 420 }}&gt;
+        Девять секунд на круг: свет идёт по рамке, три пылинки поднимаются, звезда вспыхивает один раз. При
+        reduced motion остаётся только золотая рамка со свечением.
+      &lt;/p&gt;
+      &lt;div className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
+        &lt;RarityFrame rarity=&quot;divine&quot; size={56} /&gt;
+        &lt;RarityFrame rarity=&quot;divine&quot; size={44} radius={6} /&gt;
+        &lt;RarityFrame rarity=&quot;divine&quot; size={32} radius={6} /&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
   ),
 };
@@ -4728,6 +4817,28 @@ export const Labels: Story = {
 );</code></pre>
               
             </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Divine</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Divine = () =&gt; (
+  &lt;div className=&quot;sb-col&quot; style={{ gap: 16 }}&gt;
+    &lt;p className=&quot;muted&quot; style={{ fontSize: 12, maxWidth: 420 }}&gt;
+      Девять секунд на круг: свет идёт по рамке, три пылинки поднимаются, звезда вспыхивает один раз. При
+      reduced motion остаётся только золотая рамка со свечением.
+    &lt;/p&gt;
+    &lt;div className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
+      &lt;RarityFrame rarity=&quot;divine&quot; size={56} /&gt;
+      &lt;RarityFrame rarity=&quot;divine&quot; size={44} radius={6} /&gt;
+      &lt;RarityFrame rarity=&quot;divine&quot; size={32} radius={6} /&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+);</code></pre>
+              
+            </div>
         </div>
     
     
@@ -4750,16 +4861,16 @@ export const Labels: Story = {
       <div class="badges">
         <label for="c-31-components-rarity-frame-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-31-components-rarity-frame-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-31-components-rarity-frame-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/components/rarity/rarity.stories.tsx">components-rarity-frame · ./src/components/rarity/rarity.stories.tsx</div>
     
-    <div class="hint">Rarity lives in the frame colour, not in a badge inside it. The tier name stays
-available as text — the slot&#39;s accessible name, the tooltip and the docs — so the
-colour is the visual signal, not the only one.</div>
+    <div class="hint">Rarity lives in the frame colour, not in a badge inside it. The divine tier adds
+a slow travelling light on the border, three motes of dust and a single star —
+all CSS, all off under reduced motion.</div>
     
   </div>
 
@@ -4828,6 +4939,28 @@ style?: CSSProperties</code></pre>
               
               
               <pre><code>const Rare = () =&gt; &lt;RarityFrame rarity=&quot;rare&quot; size={56} radius={8} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Divine</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">The sacred frame: a 9 s turn of light, dust rising, one star. Watch for a full cycle.</div>
+              <pre><code>const Divine = () =&gt; &lt;RarityFrame rarity=&quot;divine&quot; size={56} radius={8} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Divine · bag size</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">At bag size the same effect must stay readable and not turn into a lamp.</div>
+              <pre><code>const DivineAtBagSize = () =&gt; (
+  &lt;RarityFrame rarity=&quot;divine&quot; size={44} radius={6} /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -6949,7 +7082,7 @@ export const ReducedMotion: Story = {
       <div class="badges">
         <label for="c-error-3-foundations-rarity-err" class="badge err as-toggle">API error</label>
         <label for="c-error-3-foundations-rarity-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-3-foundations-rarity-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-error-3-foundations-rarity-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -6991,7 +7124,8 @@ const meta = {
         component:
           &quot;Rarity is carried by the colour of the item frame — there is no badge, shape or gem inside it. &quot; +
           &quot;Bronze is ordinary, green is solid, blue is rare, purple is epic, orange is legendary, gold is divine. &quot; +
-          &quot;The tier name stays in the accessible name and the item tooltip, so it is never colour alone.&quot;,
+          &quot;The tier name stays in the accessible name and the item tooltip, so it is never colour alone. &quot; +
+          &quot;The divine frame is the only one that moves: a slow light walks the border, three motes rise and one star blooms.&quot;,
       },
     },
   },
@@ -7052,6 +7186,22 @@ export const Labels: Story = {
           &lt;/span&gt;
         &lt;/div&gt;
       ))}
+    &lt;/div&gt;
+  ),
+};
+
+export const Divine: Story = {
+  render: () =&gt; (
+    &lt;div className=&quot;sb-col&quot; style={{ gap: 16 }}&gt;
+      &lt;p className=&quot;muted&quot; style={{ fontSize: 12, maxWidth: 420 }}&gt;
+        Девять секунд на круг: свет идёт по рамке, три пылинки поднимаются, звезда вспыхивает один раз. При
+        reduced motion остаётся только золотая рамка со свечением.
+      &lt;/p&gt;
+      &lt;div className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
+        &lt;RarityFrame rarity=&quot;divine&quot; size={56} /&gt;
+        &lt;RarityFrame rarity=&quot;divine&quot; size={44} radius={6} /&gt;
+        &lt;RarityFrame rarity=&quot;divine&quot; size={32} radius={6} /&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
   ),
 };
@@ -7149,6 +7299,28 @@ export const Labels: Story = {
         &lt;/span&gt;
       &lt;/div&gt;
     ))}
+  &lt;/div&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Divine</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Divine = () =&gt; (
+  &lt;div className=&quot;sb-col&quot; style={{ gap: 16 }}&gt;
+    &lt;p className=&quot;muted&quot; style={{ fontSize: 12, maxWidth: 420 }}&gt;
+      Девять секунд на круг: свет идёт по рамке, три пылинки поднимаются, звезда вспыхивает один раз. При
+      reduced motion остаётся только золотая рамка со свечением.
+    &lt;/p&gt;
+    &lt;div className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
+      &lt;RarityFrame rarity=&quot;divine&quot; size={56} /&gt;
+      &lt;RarityFrame rarity=&quot;divine&quot; size={44} radius={6} /&gt;
+      &lt;RarityFrame rarity=&quot;divine&quot; size={32} radius={6} /&gt;
+    &lt;/div&gt;
   &lt;/div&gt;
 );</code></pre>
               
