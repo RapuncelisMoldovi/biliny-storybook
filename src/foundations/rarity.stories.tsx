@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { RARITIES, RarityBadge, type Rarity } from "../components/rarity/rarity";
+import { RARITIES, RarityFrame, type Rarity } from "../components/rarity/rarity";
 
 const meta = {
   title: "Foundations/Rarity",
@@ -7,8 +7,9 @@ const meta = {
     docs: {
       description: {
         component:
-          "Six tiers, each with a colour, a shape and a multiplier. The shape is the accessible signal: a greyscale screenshot " +
-          "must still show which tier a slot is. The multiplier is data, used by the server.",
+          "Rarity is carried by the colour of the item frame — there is no badge, shape or gem inside it. " +
+          "Bronze is ordinary, green is solid, blue is rare, purple is epic, orange is legendary, gold is divine. " +
+          "The tier name stays in the accessible name and the item tooltip, so it is never colour alone.",
       },
     },
   },
@@ -18,12 +19,12 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Tiers: Story = {
+export const Frames: Story = {
   render: () => (
     <div className="sb-col" style={{ gap: 12 }}>
       {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (
         <div key={rarity} className="sb-row" style={{ gap: 16 }}>
-          <RarityBadge rarity={rarity} size="md" />
+          <RarityFrame rarity={rarity} size={56} />
           <span style={{ width: 120 }}>{RARITIES[rarity].name}</span>
           <span className="muted num" style={{ width: 64 }}>
             {RARITIES[rarity].multiplier}
@@ -37,17 +38,38 @@ export const Tiers: Story = {
   ),
 };
 
-export const Greyscale: Story = {
+export const InContext: Story = {
   render: () => (
-    <div style={{ filter: "grayscale(1)" }}>
-      <div className="sb-row" style={{ gap: 24 }}>
+    <div className="sb-col" style={{ gap: 12 }}>
+      <p className="muted" style={{ fontSize: 12 }}>
+        Одна и та же рамка в трёх размерах: слот 56, ячейка мешка 44, строка торговца — рамка строки.
+      </p>
+      <div className="sb-row" style={{ gap: 12 }}>
         {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (
-          <div key={rarity} className="sb-col" style={{ alignItems: "center", gap: 4 }}>
-            <RarityBadge rarity={rarity} size="md" />
-            <span style={{ fontSize: 12 }}>{RARITIES[rarity].name}</span>
-          </div>
+          <RarityFrame key={rarity} rarity={rarity} size={56} />
         ))}
       </div>
+      <div className="sb-row" style={{ gap: 12 }}>
+        {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (
+          <RarityFrame key={rarity} rarity={rarity} size={44} radius={6} />
+        ))}
+      </div>
+    </div>
+  ),
+};
+
+export const Labels: Story = {
+  render: () => (
+    <div className="sb-col" style={{ gap: 8 }}>
+      <p>Цвет — визуальный сигнал; имя редкости остаётся текстом:</p>
+      {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (
+        <div key={rarity} className="sb-row" style={{ gap: 12 }}>
+          <RarityFrame rarity={rarity} size={32} radius={6} label={RARITIES[rarity].name} />
+          <span>
+            {RARITIES[rarity].name} · {RARITIES[rarity].multiplier}
+          </span>
+        </div>
+      ))}
     </div>
   ),
 };

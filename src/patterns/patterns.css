@@ -416,3 +416,22 @@
   font-size: var(--fs-12);
   font-weight: 400;
 }
+.merchant-offer--solid {
+  border-color: var(--green-fill);
+}
+
+.merchant-offer--rare {
+  border-color: var(--blue-fill);
+}
+
+.merchant-offer--epic {
+  border-color: var(--purple);
+}
+
+.merchant-offer--legendary {
+  border-color: var(--orange);
+}
+
+.merchant-offer--divine {
+  border-color: var(--gold-bright);
+}

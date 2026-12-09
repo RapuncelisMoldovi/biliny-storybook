@@ -1,4 +1,4 @@
-import { RarityBadge, type Rarity } from "../rarity/rarity";
+import type { Rarity } from "../rarity/rarity";
 import "./bag-cell.css";
 
 export type BagCellProps = {
@@ -12,7 +12,7 @@ export type BagCellProps = {
   onClick?: () => void;
 };
 
-/** 44 px square with an 8 px gutter. Filled cells carry a category dot and a rarity tint. */
+/** 44 px square with an 8 px gutter. The border carries rarity; the corner dot carries category. */
 export function BagCell({ label, filled = false, rarity = "common", category = "misc", glyph, onClick }: BagCellProps) {
   return (
     <button
@@ -27,7 +27,6 @@ export function BagCell({ label, filled = false, rarity = "common", category = "
           <span className="bag-cell__glyph" aria-hidden="true">
             {glyph ?? "◆"}
           </span>
-          <RarityBadge rarity={rarity} size="sm" />
         </>
       ) : null}
     </button>

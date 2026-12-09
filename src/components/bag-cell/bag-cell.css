@@ -29,6 +29,10 @@
   background: var(--hover);
 }
 
+.bag-cell--solid {
+  border-color: var(--green-fill);
+}
+
 .bag-cell--rare {
   border-color: var(--blue-fill);
 }
@@ -71,8 +75,4 @@
   font-size: var(--fs-14);
 }
 
-.bag-cell .rarity {
-  position: absolute;
-  bottom: 4px;
-  left: 4px;
-}
+

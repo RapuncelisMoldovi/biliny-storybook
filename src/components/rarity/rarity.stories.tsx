@@ -1,26 +1,27 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { RARITIES, RarityBadge, type Rarity } from "./rarity";
+import { RARITIES, RarityFrame, type Rarity } from "./rarity";
 
 const meta = {
-  title: "Components/Rarity badge",
-  component: RarityBadge,
+  title: "Components/Rarity frame",
+  component: RarityFrame,
   tags: ["autodocs"],
   parameters: {
     docs: {
       description: {
         component:
-          "Six tiers. The shape changes with the tier, so the badge still reads in greyscale: outline square, filled square, " +
-          "diamond, ringed diamond, glowing diamond, diamond with an inner dot. Multipliers are data, not styling.",
+          "Rarity is the colour of the item frame: bronze, green, blue, purple, orange, gold. There is no badge, " +
+          "diamond or dot inside the frame — the border does the whole job. The tier name stays in the slot's " +
+          "accessible name and in the item tooltip.",
       },
     },
   },
-  args: { rarity: "rare", withLabel: true, size: "md" },
+  args: { rarity: "rare", size: 56, radius: 8 },
   argTypes: {
     rarity: { control: "select", options: Object.keys(RARITIES) },
-    withLabel: { control: "boolean" },
-    size: { control: "inline-radio", options: ["sm", "md"] },
+    size: { control: { type: "range", min: 24, max: 96, step: 4 } },
+    radius: { control: { type: "range", min: 0, max: 12, step: 2 } },
   },
-} satisfies Meta<typeof RarityBadge>;
+} satisfies Meta<typeof RarityFrame>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
@@ -31,21 +32,26 @@ export const AllTiers: Story = {
   render: () => (
     <div className="sb-col" style={{ gap: 12 }}>
       {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (
-        <div className="sb-row" key={rarity} style={{ gap: 12 }}>
-          <RarityBadge rarity={rarity} size="md" />
+        <div className="sb-row" key={rarity} style={{ gap: 16 }}>
+          <RarityFrame rarity={rarity} size={56} />
           <span style={{ width: 120 }}>{RARITIES[rarity].name}</span>
-          <span className="muted num">{RARITIES[rarity].multiplier}</span>
+          <span className="muted num" style={{ width: 64 }}>
+            {RARITIES[rarity].multiplier}
+          </span>
+          <span className="dim" style={{ fontSize: 12 }}>
+            {rarity}
+          </span>
         </div>
       ))}
     </div>
   ),
 };
 
-export const SmallMarkers: Story = {
+export const BagSized: Story = {
   render: () => (
     <div className="sb-row" style={{ gap: 12 }}>
       {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (
-        <RarityBadge key={rarity} rarity={rarity} size="sm" />
+        <RarityFrame key={rarity} rarity={rarity} size={44} radius={6} />
       ))}
     </div>
   ),

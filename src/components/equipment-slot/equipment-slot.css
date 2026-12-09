@@ -16,7 +16,7 @@
   border: 2px solid var(--border);
   border-radius: var(--r-panel);
   background: var(--slot-bg);
-  color: var(--gold-bright);
+  color: var(--muted);
   font-family: var(--serif);
   font-size: var(--fs-18);
   transition:
@@ -61,11 +61,7 @@
   box-shadow: 0 0 12px var(--glow-gold);
 }
 
-.equip__slot .rarity {
-  position: absolute;
-  top: 4px;
-  left: 4px;
-}
+
 
 .equip__caption {
   color: var(--dim);

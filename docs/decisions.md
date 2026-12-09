@@ -10,6 +10,7 @@
 | 2026-12-09 | Eight screens are shells | The game design docs define the flow, not the final layout; shells fix the contract without inventing screens |
 | 2026-12-09 | No Chromatic token | Visual regression runs as a documented manual screenshot pass until a token exists; CI never pretends to run it |
 | 2026-12-09 | No icon package | Twelve glyphs cover the current screens; a real icon set is a later pass |
+| 2026-12-09 | Rarity is the frame colour, not a badge inside the frame | Owner decision: the six tiers read from the border colour of the slot, bag cell, item card and merchant row. The tier name stays in the accessible name and the tooltip. The game mockups and `docs/ui/design-system.md` still describe shape badges and need the same change |
 
 ## Measured contrast
 
