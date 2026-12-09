@@ -390,50 +390,6 @@
       "stories": {
         "$ref": "../services/core/story-docs/patterns-top-bar.json#/components/patterns-top-bar"
       }
-    },
-    "screens-бой": {
-      "id": "screens-бой",
-      "name": "CombatScreen",
-      "description": "«Бой»: art band, rail, enemy card, log, eleven actions.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-081a1859149d3a5e.json#/components/screens-бой"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-081a1859149d3a5e.json#/components/screens-бой"
-      }
-    },
-    "screens-герой": {
-      "id": "screens-герой",
-      "name": "HeroScreen",
-      "description": "«Герой»: paper doll and bag on the left, stats and the item card on the right.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-a0ca44a2f7b3e8e9.json#/components/screens-герой"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-a0ca44a2f7b3e8e9.json#/components/screens-герой"
-      }
-    },
-    "screens-вход": {
-      "id": "screens-вход",
-      "name": "LoginScreen",
-      "description": "«Вход»: one form, one action, one link to registration.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-54b6237ebf22373f.json#/components/screens-вход"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-54b6237ebf22373f.json#/components/screens-вход"
-      }
-    },
-    "screens-путешествие": {
-      "id": "screens-путешествие",
-      "name": "TravelScreen",
-      "description": "«Путешествие»: the root screen. Rail with the section list, the free map, the destination card.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-13c518b3a17fc5c0.json#/components/screens-путешествие"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-13c518b3a17fc5c0.json#/components/screens-путешествие"
-      }
     }
   },
   "meta": {

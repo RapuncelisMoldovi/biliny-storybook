@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-CBAxYM10.js";function n(){return(0,r.jsxs)(`span`,{className:`divine-sparkles`,"aria-hidden":`true`,children:[(0,r.jsx)(`i`,{}),(0,r.jsx)(`i`,{}),(0,r.jsx)(`i`,{})]})}var r;function i(){return(i=e((()=>{r=t()})))()}export{i as n,n as t};
