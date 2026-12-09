@@ -1,0 +1,535 @@
+{
+  "components": {
+    "components-skill-button": {
+      "id": "components-skill-button",
+      "path": "./src/components/skill-button/skill-button.stories.tsx",
+      "name": "SkillButton",
+      "description": "A 64 px ability square. The art is a PNG when it exists and a labelled placeholder\nuntil then; the name and the description live in a tooltip on hover and on focus.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SkillButton",
+        "exportName": "SkillButton",
+        "filePath": "src/components/skill-button/skill-button.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Stable skill id; also the future art slot name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "One sentence for the tooltip: what the skill does, in plain Russian.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"attack\" | \"skill\" | \"ultimate\" | \"prayer\" | \"guard\" | \"item\" | \"flee\"",
+              "value": [
+                {
+                  "value": "\"attack\""
+                },
+                {
+                  "value": "\"skill\""
+                },
+                {
+                  "value": "\"ultimate\""
+                },
+                {
+                  "value": "\"prayer\""
+                },
+                {
+                  "value": "\"guard\""
+                },
+                {
+                  "value": "\"item\""
+                },
+                {
+                  "value": "\"flee\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"skill\""
+            },
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "cost": {
+            "name": "cost",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Badge in the corner: spirit cost, cooldown or charges. Omit for a free action.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "meta": {
+            "name": "meta",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Small line under the description: «8 духа · кд 2», «1 заряд».",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "PNG dropped in later; while absent the square shows a placeholder.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "glyph": {
+            "name": "glyph",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Placeholder mark, replaced by the painted PNG.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "group": {
+            "name": "group",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"attack\" | \"prayer\" | \"utility\" | \"flee\"",
+              "value": [
+                {
+                  "value": "\"attack\""
+                },
+                {
+                  "value": "\"prayer\""
+                },
+                {
+                  "value": "\"utility\""
+                },
+                {
+                  "value": "\"flee\""
+                }
+              ]
+            },
+            "description": "Bar layout group; a new group gets extra space, the flee action sits on the right.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "groupStart": {
+            "name": "groupStart",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "First item of a new group; the bar adds space before it.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Keeps the tooltip open in docs; real use is hover and focus.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
+          "edge": {
+            "name": "edge",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "Tooltip alignment at the edges of the bar.",
+            "defaultValue": {
+              "value": "\"center\""
+            },
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "Stable skill id; also the future art slot name.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "One sentence for the tooltip: what the skill does, in plain Russian.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"attack\" | \"skill\" | \"ultimate\" | \"prayer\" | \"guard\" | \"item\" | \"flee\"",
+            "name": "enum",
+            "value": [
+              "attack",
+              "skill",
+              "ultimate",
+              "prayer",
+              "guard",
+              "item",
+              "flee"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"attack\" | \"skill\" | \"ultimate\" | \"prayer\" | \"guard\" | \"item\" | \"flee\""
+            },
+            "defaultValue": {
+              "summary": "\"skill\""
+            }
+          }
+        },
+        "cost": {
+          "name": "cost",
+          "description": "Badge in the corner: spirit cost, cooldown or charges. Omit for a free action.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "description": "Small line under the description: «8 духа · кд 2», «1 заряд».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "PNG dropped in later; while absent the square shows a placeholder.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "glyph": {
+          "name": "glyph",
+          "description": "Placeholder mark, replaced by the painted PNG.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "group": {
+          "name": "group",
+          "description": "Bar layout group; a new group gets extra space, the flee action sits on the right.",
+          "type": {
+            "required": false,
+            "raw": "\"attack\" | \"prayer\" | \"utility\" | \"flee\"",
+            "name": "enum",
+            "value": [
+              "attack",
+              "prayer",
+              "utility",
+              "flee"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"attack\" | \"prayer\" | \"utility\" | \"flee\""
+            }
+          }
+        },
+        "groupStart": {
+          "name": "groupStart",
+          "description": "First item of a new group; the bar adds space before it.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Keeps the tooltip open in docs; real use is hover and focus.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "edge": {
+          "name": "edge",
+          "description": "Tooltip alignment at the edges of the bar.",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "\"center\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

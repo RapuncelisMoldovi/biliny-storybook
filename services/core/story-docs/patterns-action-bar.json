@@ -4,25 +4,25 @@
       "id": "patterns-action-bar",
       "name": "ActionBar",
       "path": "./src/patterns/action-bar/action-bar.stories.tsx",
-      "import": "import { ActionBar } from './action-bar';\nimport { combatActions } from '../../fixtures';",
+      "import": "import { ActionBar } from './action-bar';\nimport { combatSkills } from '../../fixtures';",
       "stories": {
         "patterns-action-bar--combat": {
           "id": "patterns-action-bar--combat",
           "name": "Combat",
-          "snippet": "const Combat = () => <ActionBar actions={combatActions} />;",
+          "snippet": "const Combat = () => <ActionBar skills={combatSkills} />;",
           "template": [
             "const Combat = () => <ActionBar",
             {
               "kind": "attr",
-              "arg": "actions",
-              "text": " actions={combatActions}",
+              "arg": "skills",
+              "text": " skills={combatSkills}",
               "space": " "
             },
             {
               "kind": "attrs",
               "spread": true,
               "except": [
-                "actions"
+                "skills"
               ],
               "separator": " ",
               "text": "",

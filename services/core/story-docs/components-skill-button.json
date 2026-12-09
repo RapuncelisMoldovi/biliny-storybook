@@ -1,0 +1,452 @@
+{
+  "components": {
+    "components-skill-button": {
+      "id": "components-skill-button",
+      "name": "SkillButton",
+      "path": "./src/components/skill-button/skill-button.stories.tsx",
+      "import": "import { SkillButton } from './skill-button';\nimport goldIcon from '../../assets/icons/gold.png';",
+      "stories": {
+        "components-skill-button--default": {
+          "id": "components-skill-button--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"8 духа · кд 2\"\n    glyph=\"➜\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <SkillButton",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"lunge\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Выпад\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"skill\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cost",
+              "text": "\n    cost=\"8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"8 духа · кд 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"➜\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "description",
+                "tone",
+                "cost",
+                "meta",
+                "glyph"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-skill-button--tooltip-open": {
+          "id": "components-skill-button--tooltip-open",
+          "name": "Tooltip open",
+          "snippet": "const TooltipOpen = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"8 духа · кд 2\"\n    glyph=\"➜\"\n    open\n    edge=\"center\"\n  />\n);",
+          "template": [
+            "const TooltipOpen = () => (\n  <SkillButton",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"lunge\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Выпад\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"skill\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cost",
+              "text": "\n    cost=\"8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"8 духа · кд 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"➜\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "edge",
+              "text": "\n    edge=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "description",
+                "tone",
+                "cost",
+                "meta",
+                "glyph",
+                "open",
+                "edge"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The tooltip is what a player reads before spending spirit."
+        },
+        "components-skill-button--ultimate": {
+          "id": "components-skill-button--ultimate",
+          "name": "Ultimate",
+          "snippet": "const Ultimate = () => (\n  <SkillButton\n    id=\"crush\"\n    name=\"Сокруш.\"\n    description=\"Обрушивает оружие на врага и оглушает его.\"\n    tone=\"ultimate\"\n    cost=\"20\"\n    meta=\"20 духа · кд 6\"\n    glyph=\"⚡\"\n  />\n);",
+          "template": [
+            "const Ultimate = () => (\n  <SkillButton",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"crush\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Сокруш.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Обрушивает оружие на врага и оглушает его.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"ultimate\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cost",
+              "text": "\n    cost=\"20\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"20 духа · кд 6\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"⚡\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "description",
+                "tone",
+                "cost",
+                "meta",
+                "glyph"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-skill-button--prayer": {
+          "id": "components-skill-button--prayer",
+          "name": "Prayer",
+          "snippet": "const Prayer = () => (\n  <SkillButton\n    id=\"prayer1\"\n    name=\"Пряжа\"\n    description=\"Молитва Мокоши: путает удар врага.\"\n    tone=\"prayer\"\n    cost=\"10\"\n    meta=\"10 духа · кд 3\"\n    glyph=\"☾\"\n  />\n);",
+          "template": [
+            "const Prayer = () => (\n  <SkillButton",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"prayer1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Пряжа\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Молитва Мокоши: путает удар врага.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"prayer\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cost",
+              "text": "\n    cost=\"10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"10 духа · кд 3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"☾\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "description",
+                "tone",
+                "cost",
+                "meta",
+                "glyph"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-skill-button--disabled": {
+          "id": "components-skill-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <SkillButton\n    id=\"stance\"\n    name=\"Стойка\"\n    description=\"Глухая защита до конца раунда: входящий урон ниже.\"\n    tone=\"skill\"\n    cost=\"кд 2\"\n    meta=\"6 духа · кд 3\"\n    glyph=\"◆\"\n    disabled\n    open\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <SkillButton",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"stance\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Стойка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Глухая защита до конца раунда: входящий урон ниже.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"skill\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cost",
+              "text": "\n    cost=\"кд 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"6 духа · кд 3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"◆\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "description",
+                "tone",
+                "cost",
+                "meta",
+                "glyph",
+                "disabled",
+                "open"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-skill-button--with-image": {
+          "id": "components-skill-button--with-image",
+          "name": "With Image",
+          "snippet": "const WithImage = () => (\n  <SkillButton\n    id=\"demo\"\n    name=\"Пример PNG\"\n    description=\"Так выглядит настоящая картинка умения.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"8 духа · кд 2\"\n    glyph=\"➜\"\n    icon={goldIcon}\n  />\n);",
+          "template": [
+            "const WithImage = () => (\n  <SkillButton",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"demo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Пример PNG\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Так выглядит настоящая картинка умения.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"skill\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cost",
+              "text": "\n    cost=\"8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"8 духа · кд 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"➜\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={goldIcon}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "description",
+                "tone",
+                "cost",
+                "meta",
+                "glyph",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The slot is already a picture slot: drop a PNG into `icon` and the placeholder goes away."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

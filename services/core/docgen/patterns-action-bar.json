@@ -4,23 +4,23 @@
       "id": "patterns-action-bar",
       "path": "./src/patterns/action-bar/action-bar.stories.tsx",
       "name": "ActionBar",
-      "description": "The 88 px footer. Combat carries eleven actions; travel carries a hint and one action.",
+      "description": "The 88 px footer. Combat carries square abilities with hover tooltips; travel carries\na hint and one action. The retreat sits on the far right, away from the rotation.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "ActionBar",
         "exportName": "ActionBar",
         "filePath": "src/patterns/action-bar/action-bar.tsx",
         "props": {
-          "actions": {
-            "name": "actions",
+          "skills": {
+            "name": "skills",
             "required": false,
             "type": {
-              "name": "ActionItem[]",
+              "name": "SkillButtonProps[]",
               "element": {
-                "name": "ActionItem"
+                "name": "SkillButtonProps"
               }
             },
-            "description": "",
+            "description": "Combat: eleven 64 px squares.",
             "defaultValue": null,
             "parent": {
               "name": "ActionBarProps",
@@ -39,7 +39,7 @@
             "type": {
               "name": "ReactNode"
             },
-            "description": "Travel mode shows a hint and a single primary action instead of a toolbar.",
+            "description": "Travel: a hint and a single primary action.",
             "defaultValue": null,
             "parent": {
               "name": "ActionBarProps",
@@ -74,27 +74,27 @@
         }
       },
       "argTypes": {
-        "actions": {
-          "name": "actions",
-          "description": "",
+        "skills": {
+          "name": "skills",
+          "description": "Combat: eleven 64 px squares.",
           "type": {
             "required": false,
-            "raw": "ActionItem[]",
+            "raw": "SkillButtonProps[]",
             "name": "array",
             "value": {
               "name": "other",
-              "value": "ActionItem"
+              "value": "SkillButtonProps"
             }
           },
           "table": {
             "type": {
-              "summary": "ActionItem[]"
+              "summary": "SkillButtonProps[]"
             }
           }
         },
         "hint": {
           "name": "hint",
-          "description": "Travel mode shows a hint and a single primary action instead of a toolbar.",
+          "description": "Travel: a hint and a single primary action.",
           "type": {
             "required": false,
             "name": "other",

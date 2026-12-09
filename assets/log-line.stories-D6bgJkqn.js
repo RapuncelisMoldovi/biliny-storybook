@@ -1,0 +1,16 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t}from"./iframe-DTZa2pmK.js";import{n,t as r}from"./log-line-DWS-d9ZH.js";var i,a,o,s,c,l,u,d;function f(){return(f=e((()=>{n(),i=t(),a={title:`Components/Log line`,component:r,tags:[`autodocs`],parameters:{docs:{description:{component:`A combat log line. The log explains every number that moved, so damage and healing are bold inside the line and the tone only reinforces the meaning the words already carry.`}}},decorators:[e=>(0,i.jsx)(`div`,{style:{width:320},children:(0,i.jsx)(e,{})})],args:{round:1,children:(0,i.jsxs)(i.Fragment,{children:[`Упырь укусил — `,(0,i.jsx)(`b`,{className:`num`,children:`6`}),`. У тебя `,(0,i.jsx)(`span`,{className:`num`,children:`104`}),`.`]})}},o={},s={args:{round:3,tone:`bad`,children:(0,i.jsx)(i.Fragment,{children:`Упырь вцепился — кровотечение.`})}},c={args:{round:2,tone:`prayer`,children:(0,i.jsx)(i.Fragment,{children:`Пряжа спутала удар. Упырь промахнулся.`})}},l={args:{round:void 0,tone:`neutral`,children:(0,i.jsx)(i.Fragment,{children:`После Вцепиться враг отдыхает раунд — бей уязвимым умением.`})}},u={render:()=>(0,i.jsxs)(`div`,{className:`sb-col`,style:{gap:8},children:[(0,i.jsxs)(r,{round:1,children:[`Упырь укусил — `,(0,i.jsx)(`b`,{className:`num`,children:`6`}),`. У тебя `,(0,i.jsx)(`span`,{className:`num`,children:`104`}),`.`]}),(0,i.jsxs)(r,{round:2,children:[`Ты бьёшь Выпадом — `,(0,i.jsx)(`b`,{className:`num`,children:`18`}),`. Упырь `,(0,i.jsx)(`span`,{className:`num`,children:`62`}),`.`]}),(0,i.jsx)(r,{round:3,tone:`bad`,children:`Упырь вцепился — кровотечение.`}),(0,i.jsxs)(r,{round:4,children:[`Ты бьёшь Выпадом — `,(0,i.jsx)(`b`,{className:`num`,children:`24`}),`. Упырь `,(0,i.jsx)(`span`,{className:`num`,children:`38`}),`.`]})]})},d=[`Neutral`,`DamageTaken`,`Prayer`,`Advice`,`Log`],o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{}`,...o.parameters?.docs?.source}}},s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  args: { round: 3, tone: "bad", children: <>Упырь вцепился — кровотечение.</> },
+}`,...s.parameters?.docs?.source}}},c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{
+  args: { round: 2, tone: "prayer", children: <>Пряжа спутала удар. Упырь промахнулся.</> },
+}`,...c.parameters?.docs?.source}}},l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{
+  args: { round: undefined, tone: "neutral", children: <>После Вцепиться враг отдыхает раунд — бей уязвимым умением.</> },
+}`,...l.parameters?.docs?.source}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  render: () => (
+    <div className="sb-col" style={{ gap: 8 }}>
+      <LogLine round={1}>Упырь укусил — <b className="num">6</b>. У тебя <span className="num">104</span>.</LogLine>
+      <LogLine round={2}>Ты бьёшь Выпадом — <b className="num">18</b>. Упырь <span className="num">62</span>.</LogLine>
+      <LogLine round={3} tone="bad">Упырь вцепился — кровотечение.</LogLine>
+      <LogLine round={4}>Ты бьёшь Выпадом — <b className="num">24</b>. Упырь <span className="num">38</span>.</LogLine>
+    </div>
+  ),
+}`,...u.parameters?.docs?.source}}}})))()}f();export{l as Advice,s as DamageTaken,u as Log,o as Neutral,c as Prayer,d as __namedExportsOrder,a as default};
