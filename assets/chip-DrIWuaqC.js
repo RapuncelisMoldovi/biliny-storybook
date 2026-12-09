@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-BfKf7s5v.js";function n({children:e,tone:t=`neutral`,dot:n=!1}){return(0,r.jsxs)(`span`,{className:`chip chip--${t}`,children:[n?(0,r.jsx)(`i`,{className:`chip__dot`,"aria-hidden":`true`}):null,e]})}var r;function i(){return(i=e((()=>{r=t()})))()}export{i as n,n as t};
