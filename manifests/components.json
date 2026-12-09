@@ -88,6 +88,17 @@
         "$ref": "../services/core/story-docs/components-filter-chip.json#/components/components-filter-chip"
       }
     },
+    "components-icon": {
+      "id": "components-icon",
+      "name": "Icon",
+      "description": "Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is\ndecorative by default so a screen reader hears the number once, not the noun twice.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-icon.json#/components/components-icon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-icon.json#/components/components-icon"
+      }
+    },
     "components-item-card": {
       "id": "components-item-card",
       "name": "ItemCard",
@@ -178,6 +189,7 @@
     "foundations-icons": {
       "id": "foundations-icons",
       "name": "Icons",
+      "description": "Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is\ndecorative by default so a screen reader hears the number once, not the noun twice.",
       "docgen": {
         "$ref": "../services/core/docgen/foundations-icons.json#/components/foundations-icons"
       },
@@ -338,7 +350,7 @@
     "patterns-top-bar": {
       "id": "patterns-top-bar",
       "name": "TopBar",
-      "description": "The 56 px header: region, place, then forces, silver and level, right-aligned.",
+      "description": "The 56 px header: region, place, then forces, the purse and the level, right-aligned.",
       "docgen": {
         "$ref": "../services/core/docgen/patterns-top-bar.json#/components/patterns-top-bar"
       },

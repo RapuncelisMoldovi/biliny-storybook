@@ -1,0 +1,161 @@
+{
+  "components": {
+    "components-icon": {
+      "id": "components-icon",
+      "path": "./src/components/icon/icon.stories.tsx",
+      "name": "Icon",
+      "description": "Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is\ndecorative by default so a screen reader hears the number once, not the noun twice.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Icon",
+        "exportName": "Icon",
+        "filePath": "src/components/icon/icon.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"gold\" | \"silver\" | \"heart\"",
+              "value": [
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"silver\""
+                },
+                {
+                  "value": "\"heart\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "16 | 20 | 24 | 32",
+              "value": [
+                {
+                  "value": "16"
+                },
+                {
+                  "value": "20"
+                },
+                {
+                  "value": "24"
+                },
+                {
+                  "value": "32"
+                }
+              ]
+            },
+            "description": "Height and width; the source is 64 px and always downscaled, never stretched.",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name. Omit when the icon repeats a label that is already on screen.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"gold\" | \"silver\" | \"heart\"",
+            "name": "enum",
+            "value": [
+              "gold",
+              "silver",
+              "heart"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"gold\" | \"silver\" | \"heart\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Height and width; the source is 64 px and always downscaled, never stretched.",
+          "type": {
+            "required": false,
+            "raw": "16 | 20 | 24 | 32",
+            "name": "enum",
+            "value": [
+              16,
+              20,
+              24,
+              32
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "16 | 20 | 24 | 32"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible name. Omit when the icon repeats a label that is already on screen.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

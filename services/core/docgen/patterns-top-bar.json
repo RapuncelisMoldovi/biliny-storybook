@@ -4,7 +4,7 @@
       "id": "patterns-top-bar",
       "path": "./src/patterns/top-bar/top-bar.stories.tsx",
       "name": "TopBar",
-      "description": "The 56 px header: region, place, then forces, silver and level, right-aligned.",
+      "description": "The 56 px header: region, place, then forces, the purse and the level, right-aligned.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "TopBar",
@@ -68,13 +68,32 @@
               }
             ]
           },
+          "gold": {
+            "name": "gold",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Gold pieces, shown with the coin icon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBarProps",
+              "fileName": "src/patterns/top-bar/top-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/top-bar/top-bar.tsx"
+              }
+            ]
+          },
           "silver": {
             "name": "silver",
             "required": true,
             "type": {
-              "name": "string"
+              "name": "number"
             },
-            "description": "",
+            "description": "Silver pieces, shown with the coin icon.",
             "defaultValue": null,
             "parent": {
               "name": "TopBarProps",
@@ -168,16 +187,29 @@
             }
           }
         },
-        "silver": {
-          "name": "silver",
-          "description": "",
+        "gold": {
+          "name": "gold",
+          "description": "Gold pieces, shown with the coin icon.",
           "type": {
             "required": true,
-            "name": "string"
+            "name": "number"
           },
           "table": {
             "type": {
-              "summary": "string"
+              "summary": "number"
+            }
+          }
+        },
+        "silver": {
+          "name": "silver",
+          "description": "Silver pieces, shown with the coin icon.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
             }
           }
         },

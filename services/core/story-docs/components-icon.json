@@ -1,0 +1,164 @@
+{
+  "components": {
+    "components-icon": {
+      "id": "components-icon",
+      "name": "Icon",
+      "path": "./src/components/icon/icon.stories.tsx",
+      "import": "import { Icon } from './icon';",
+      "stories": {
+        "components-icon--gold": {
+          "id": "components-icon--gold",
+          "name": "Gold",
+          "snippet": "const Gold = () => <Icon name=\"gold\" size={32} />;",
+          "template": [
+            "const Gold = () => <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"gold\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-icon--silver": {
+          "id": "components-icon--silver",
+          "name": "Silver",
+          "snippet": "const Silver = () => <Icon name=\"silver\" size={32} />;",
+          "template": [
+            "const Silver = () => <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"silver\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-icon--heart": {
+          "id": "components-icon--heart",
+          "name": "Heart",
+          "snippet": "const Heart = () => <Icon name=\"heart\" size={32} />;",
+          "template": [
+            "const Heart = () => <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"heart\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-icon--set": {
+          "id": "components-icon--set",
+          "name": "Set",
+          "snippet": "const Set = () => (\n  <div className=\"sb-row\" style={{ gap: 24 }}>\n    {(Object.keys(ICON_NAMES) as IconName[]).map((name) => (\n      <div key={name} className=\"sb-col\" style={{ alignItems: \"center\", gap: 8 }}>\n        <Icon name={name} size={32} />\n        <span className=\"muted\" style={{ fontSize: 12 }}>\n          {ICON_NAMES[name]}\n        </span>\n        <code className=\"dim\" style={{ fontSize: 12 }}>\n          {name}\n        </code>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Set = () => (\n  <div className=\"sb-row\" style={{ gap: 24 }}>\n    {(Object.keys(ICON_NAMES) as IconName[]).map((name) => (\n      <div key={name} className=\"sb-col\" style={{ alignItems: \"center\", gap: 8 }}>\n        <Icon name={name} size={32} />\n        <span className=\"muted\" style={{ fontSize: 12 }}>\n          {ICON_NAMES[name]}\n        </span>\n        <code className=\"dim\" style={{ fontSize: 12 }}>\n          {name}\n        </code>\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-icon--sizes": {
+          "id": "components-icon--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {[16, 20, 24, 32].map((size) => (\n        <Icon key={`gold-${size}`} name=\"gold\" size={size as 16 | 20 | 24 | 32} />\n      ))}\n    </div>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {[16, 20, 24, 32].map((size) => (\n        <Icon key={`heart-${size}`} name=\"heart\" size={size as 16 | 20 | 24 | 32} />\n      ))}\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {[16, 20, 24, 32].map((size) => (\n        <Icon key={`gold-${size}`} name=\"gold\" size={size as 16 | 20 | 24 | 32} />\n      ))}\n    </div>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {[16, 20, 24, 32].map((size) => (\n        <Icon key={`heart-${size}`} name=\"heart\" size={size as 16 | 20 | 24 | 32} />\n      ))}\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-icon--labelled": {
+          "id": "components-icon--labelled",
+          "name": "Labelled",
+          "snippet": "const Labelled = () => <Icon name=\"heart\" size={24} label=\"Здоровье\" />;",
+          "template": [
+            "const Labelled = () => <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"heart\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={24}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Здоровье\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

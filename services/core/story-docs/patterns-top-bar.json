@@ -9,7 +9,7 @@
         "patterns-top-bar--travel": {
           "id": "patterns-top-bar--travel",
           "name": "Travel",
-          "snippet": "const Travel = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"у Острога\"\n    forces={hero.forces}\n    silver={hero.silver}\n    level={hero.level}\n  />\n);",
+          "snippet": "const Travel = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"у Острога\"\n    forces={hero.forces}\n    gold={hero.gold}\n    silver={hero.silver}\n    level={hero.level}\n  />\n);",
           "template": [
             "const Travel = () => (\n  <TopBar",
             {
@@ -32,6 +32,12 @@
             },
             {
               "kind": "attr",
+              "arg": "gold",
+              "text": "\n    gold={hero.gold}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
               "arg": "silver",
               "text": "\n    silver={hero.silver}",
               "space": "\n    "
@@ -49,6 +55,7 @@
                 "region",
                 "place",
                 "forces",
+                "gold",
                 "silver",
                 "level"
               ],
@@ -62,7 +69,7 @@
         "patterns-top-bar--pushed-screen": {
           "id": "patterns-top-bar--pushed-screen",
           "name": "Pushed Screen",
-          "snippet": "const PushedScreen = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"у Острога\"\n    forces={hero.forces}\n    silver={hero.silver}\n    level={hero.level}\n    back={{ href: \"#map\", label: \"Вернуться на карту\" }}\n  />\n);",
+          "snippet": "const PushedScreen = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"у Острога\"\n    forces={hero.forces}\n    gold={hero.gold}\n    silver={hero.silver}\n    level={hero.level}\n    back={{ href: \"#map\", label: \"Вернуться на карту\" }}\n  />\n);",
           "template": [
             "const PushedScreen = () => (\n  <TopBar",
             {
@@ -81,6 +88,12 @@
               "kind": "attr",
               "arg": "forces",
               "text": "\n    forces={hero.forces}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": "\n    gold={hero.gold}",
               "space": "\n    "
             },
             {
@@ -108,6 +121,7 @@
                 "region",
                 "place",
                 "forces",
+                "gold",
                 "silver",
                 "level",
                 "back"
@@ -122,7 +136,7 @@
         "patterns-top-bar--combat": {
           "id": "patterns-top-bar--combat",
           "name": "Combat",
-          "snippet": "const Combat = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"Заброшенная весь\"\n    forces={hero.forces}\n    silver={hero.silver}\n    level={hero.level}\n    back={{ href: \"#map\", label: \"Покинуть бой и вернуться на карту\", retreat: true }}\n  />\n);",
+          "snippet": "const Combat = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"Заброшенная весь\"\n    forces={hero.forces}\n    gold={hero.gold}\n    silver={hero.silver}\n    level={hero.level}\n    back={{ href: \"#map\", label: \"Покинуть бой и вернуться на карту\", retreat: true }}\n  />\n);",
           "template": [
             "const Combat = () => (\n  <TopBar",
             {
@@ -141,6 +155,12 @@
               "kind": "attr",
               "arg": "forces",
               "text": "\n    forces={hero.forces}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": "\n    gold={hero.gold}",
               "space": "\n    "
             },
             {
@@ -168,6 +188,7 @@
                 "region",
                 "place",
                 "forces",
+                "gold",
                 "silver",
                 "level",
                 "back"
