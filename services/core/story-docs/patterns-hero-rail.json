@@ -9,7 +9,7 @@
         "patterns-hero-rail--combat": {
           "id": "patterns-hero-rail--combat",
           "name": "Combat",
-          "snippet": "const Combat = () => (\n  <HeroRail\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    hp={{ value: 96, max: 130 }}\n    sp={{ value: 22, max: 30 }}\n    gold={2}\n    silver={50}\n    forces={{ value: 14, max: 20 }}\n    damage={14}\n    armor=\"7 (26%)\"\n    crit=\"7.5%\"\n    dodge=\"3%\"\n    statuses={statuses}\n    prayers={prayers}\n    footnotes={[\"Покровители: Перун · Мокошь\", \"Ранги: Выпад 2 · Стойка 1 · Клич 1\"]}\n  />\n);",
+          "snippet": "const Combat = () => (\n  <HeroRail\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    hp={{ value: 170, max: 170 }}\n    sp={{ value: 25, max: 25 }}\n    gold={2}\n    silver={50}\n    forces={{ value: 14, max: 20 }}\n    damage={14}\n    armor=\"7 (26%)\"\n    crit=\"7.5%\"\n    dodge=\"3%\"\n    statuses={statuses}\n    prayers={prayers}\n    footnotes={[\"Покровители: Перун · Мокошь\", \"Ранги: Выпад 2 · Стойка 1 · Клич 1\"]}\n  />\n);",
           "template": [
             "const Combat = () => (\n  <HeroRail",
             {
@@ -33,13 +33,13 @@
             {
               "kind": "attr",
               "arg": "hp",
-              "text": "\n    hp={{ value: 96, max: 130 }}",
+              "text": "\n    hp={{ value: 170, max: 170 }}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "sp",
-              "text": "\n    sp={{ value: 22, max: 30 }}",
+              "text": "\n    sp={{ value: 25, max: 25 }}",
               "space": "\n    "
             },
             {
@@ -132,7 +132,7 @@
         "patterns-hero-rail--travel": {
           "id": "patterns-hero-rail--travel",
           "name": "Travel",
-          "snippet": "const Travel = () => (\n  <HeroRail\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    hp={{ value: 96, max: 130 }}\n    sp={{ value: 22, max: 30 }}\n    gold={2}\n    silver={50}\n    forces={{ value: 14, max: 20 }}\n    damage={14}\n    armor=\"7 (26%)\"\n    crit=\"7.5%\"\n    dodge=\"3%\"\n    statuses={[]}\n    prayers={[]}\n    footnotes={[\"Урон 14 · Броня 7 (26%)\", \"Крит 7.5% · Уклонение 3%\"]}\n  />\n);",
+          "snippet": "const Travel = () => (\n  <HeroRail\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    hp={{ value: 170, max: 170 }}\n    sp={{ value: 25, max: 25 }}\n    gold={2}\n    silver={50}\n    forces={{ value: 14, max: 20 }}\n    damage={14}\n    armor=\"7 (26%)\"\n    crit=\"7.5%\"\n    dodge=\"3%\"\n    statuses={[]}\n    prayers={[]}\n    footnotes={[\"Урон 14 · Броня 7 (26%)\", \"Крит 7.5% · Уклонение 3%\"]}\n  />\n);",
           "template": [
             "const Travel = () => (\n  <HeroRail",
             {
@@ -156,13 +156,13 @@
             {
               "kind": "attr",
               "arg": "hp",
-              "text": "\n    hp={{ value: 96, max: 130 }}",
+              "text": "\n    hp={{ value: 170, max: 170 }}",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "sp",
-              "text": "\n    sp={{ value: 22, max: 30 }}",
+              "text": "\n    sp={{ value: 25, max: 25 }}",
               "space": "\n    "
             },
             {

@@ -251,7 +251,7 @@
     "patterns-action-bar": {
       "id": "patterns-action-bar",
       "name": "ActionBar",
-      "description": "The 88 px footer. Combat carries square abilities with hover tooltips; travel carries\na hint and one action. The retreat sits on the far right, away from the rotation.",
+      "description": "The 88 px footer of combat: square abilities with hover tooltips, grouped by kind and\nretreat pushed to the far edge. The map's confirmation lives in the destination card,\nnot here.",
       "docgen": {
         "$ref": "../services/core/docgen/patterns-action-bar.json#/components/patterns-action-bar"
       },
@@ -279,6 +279,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/patterns-combat-log.json#/components/patterns-combat-log"
+      }
+    },
+    "patterns-destination-card": {
+      "id": "patterns-destination-card",
+      "name": "DestinationCard",
+      "description": "The 280 px right column of the free map: what the selected destination is, what the\nconfirmation costs and the one action that confirms it. Selection alone never moves\nthe character — the action is the only control that does.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-destination-card.json#/components/patterns-destination-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-destination-card.json#/components/patterns-destination-card"
       }
     },
     "patterns-enemy-card": {
@@ -334,6 +345,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/patterns-paper-doll.json#/components/patterns-paper-doll"
+      }
+    },
+    "patterns-rail-nav": {
+      "id": "patterns-rail-nav",
+      "name": "RailNav",
+      "description": "The section list inside the map's rail. One list, no second menu: the current row is a\nlink that leads back, a section without a screen is `aria-disabled` with its reason on\nthe right, never a dead link.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-rail-nav.json#/components/patterns-rail-nav"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-rail-nav.json#/components/patterns-rail-nav"
       }
     },
     "patterns-results-summary": {
@@ -405,7 +427,7 @@
     "screens-путешествие": {
       "id": "screens-путешествие",
       "name": "TravelScreen",
-      "description": "«Путешествие»: the root screen. Rail, map, one action.",
+      "description": "«Путешествие»: the root screen. Rail with the section list, the free map, the destination card.",
       "docgen": {
         "$ref": "../services/core/docgen/id-13c518b3a17fc5c0.json#/components/screens-путешествие"
       },

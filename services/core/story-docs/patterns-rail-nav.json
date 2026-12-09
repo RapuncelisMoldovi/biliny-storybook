@@ -1,0 +1,64 @@
+{
+  "components": {
+    "patterns-rail-nav": {
+      "id": "patterns-rail-nav",
+      "name": "RailNav",
+      "path": "./src/patterns/rail-nav/rail-nav.stories.tsx",
+      "import": "import { RailNav } from './rail-nav';",
+      "stories": {
+        "patterns-rail-nav--map-current": {
+          "id": "patterns-rail-nav--map-current",
+          "name": "Map Current",
+          "snippet": "const MapCurrent = () => (\n  <RailNav\n    items={[\n      { key: \"map\", label: \"Карта\", current: true },\n      { key: \"hero\", label: \"Герой\" },\n      { key: \"journal\", label: \"Журнал\", note: \"экран позже\" },\n      { key: \"merchant\", label: \"Торговец\" },\n      { key: \"shrine\", label: \"Капище\" },\n    ]}\n  />\n);",
+          "template": [
+            "const MapCurrent = () => (\n  <RailNav",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { key: \"map\", label: \"Карта\", current: true },\n      { key: \"hero\", label: \"Герой\" },\n      { key: \"journal\", label: \"Журнал\", note: \"экран позже\" },\n      { key: \"merchant\", label: \"Торговец\" },\n      { key: \"shrine\", label: \"Капище\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-rail-nav--hero-current": {
+          "id": "patterns-rail-nav--hero-current",
+          "name": "Hero Current",
+          "snippet": "const HeroCurrent = () => (\n  <RailNav items={items.map((item) => ({ ...item, current: item.key === \"hero\" }))} />\n);",
+          "template": [
+            "const HeroCurrent = () => (\n  <RailNav",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={items.map((item) => ({ ...item, current: item.key === \"hero\" }))}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `items` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

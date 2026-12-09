@@ -1,0 +1,246 @@
+{
+  "components": {
+    "patterns-destination-card": {
+      "id": "patterns-destination-card",
+      "name": "DestinationCard",
+      "path": "./src/patterns/destination-card/destination-card.stories.tsx",
+      "import": "import { DestinationCard } from './destination-card';",
+      "stories": {
+        "patterns-destination-card--available": {
+          "id": "patterns-destination-card--available",
+          "name": "Available",
+          "snippet": "const Available = () => (\n  <DestinationCard\n    name=\"Заброшенная весь\"\n    summary=\"Локация 1–3-го уровня. Три боя; начало вылазки стоит 5 Сил.\"\n    facts={[\n      { label: \"Переход\", value: \"0 Сил\" },\n      { label: \"Вылазка\", value: \"3 боя · 5 Сил\" },\n    ]}\n    action={{ label: \"К вылазке\", href: \"#expedition\" }}\n    hint=\"Выбор не перемещает героя. Подтверди действие, когда будешь готов.\"\n  />\n);",
+          "template": [
+            "const Available = () => (\n  <DestinationCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Заброшенная весь\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n    summary=\"Локация 1–3-го уровня. Три боя; начало вылазки стоит 5 Сил.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[\n      { label: \"Переход\", value: \"0 Сил\" },\n      { label: \"Вылазка\", value: \"3 боя · 5 Сил\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={{ label: \"К вылазке\", href: \"#expedition\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Выбор не перемещает героя. Подтверди действие, когда будешь готов.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "summary",
+                "facts",
+                "action",
+                "hint"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-destination-card--current": {
+          "id": "patterns-destination-card--current",
+          "name": "Current",
+          "snippet": "const Current = () => (\n  <DestinationCard\n    name=\"Острог\"\n    summary=\"Безопасный город: бесплатное полное лечение, торговец, Капище и лист героя.\"\n    facts={[\n      { label: \"Переход\", value: \"0 Сил\" },\n      { label: \"Лечение\", value: \"Бесплатно\" },\n    ]}\n    action={{ label: \"Войти в Острог\", href: \"#ostrog\" }}\n    hint=\"Выбор не перемещает героя. Подтверди действие, когда будешь готов.\"\n    status={{ text: \"◎ Текущая точка\" }}\n  />\n);",
+          "template": [
+            "const Current = () => (\n  <DestinationCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Острог\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n    summary=\"Безопасный город: бесплатное полное лечение, торговец, Капище и лист героя.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[\n      { label: \"Переход\", value: \"0 Сил\" },\n      { label: \"Лечение\", value: \"Бесплатно\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={{ label: \"Войти в Острог\", href: \"#ostrog\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Выбор не перемещает героя. Подтверди действие, когда будешь готов.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ text: \"◎ Текущая точка\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "summary",
+                "facts",
+                "action",
+                "hint",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-destination-card--locked": {
+          "id": "patterns-destination-card--locked",
+          "name": "Locked",
+          "snippet": "const Locked = () => (\n  <DestinationCard\n    name=\"Курган\"\n    summary=\"Локация 6–10-го уровня.\"\n    facts={[]}\n    action={{ label: \"Нужен 6-й уровень\", disabled: true }}\n    hint=\"Выбор не перемещает героя. Подтверди действие, когда будешь готов.\"\n    status={{ text: \"Нужен 6-й уровень. Выбрать другую точку можно без потери Сил.\", tone: \"muted\" }}\n  />\n);",
+          "template": [
+            "const Locked = () => (\n  <DestinationCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Курган\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n    summary=\"Локация 6–10-го уровня.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={{ label: \"Нужен 6-й уровень\", disabled: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Выбор не перемещает героя. Подтверди действие, когда будешь готов.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ text: \"Нужен 6-й уровень. Выбрать другую точку можно без потери Сил.\", tone: \"muted\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "summary",
+                "facts",
+                "action",
+                "hint",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-destination-card--future-landmark": {
+          "id": "patterns-destination-card--future-landmark",
+          "name": "Future Landmark",
+          "snippet": "const FutureLandmark = () => (\n  <DestinationCard\n    name=\"Поле\"\n    summary=\"Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.\"\n    facts={[]}\n    action={{ label: \"Экран позже\", disabled: true }}\n    hint=\"Выбор не перемещает героя. Подтверди действие, когда будешь готов.\"\n    status={{ text: \"Экран позже. Выбрать другую точку можно без потери Сил.\", tone: \"muted\" }}\n  />\n);",
+          "template": [
+            "const FutureLandmark = () => (\n  <DestinationCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Поле\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n    summary=\"Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={{ label: \"Экран позже\", disabled: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Выбор не перемещает героя. Подтверди действие, когда будешь готов.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ text: \"Экран позже. Выбрать другую точку можно без потери Сил.\", tone: \"muted\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "summary",
+                "facts",
+                "action",
+                "hint",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

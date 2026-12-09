@@ -177,6 +177,25 @@
                 "fileName": "src/patterns/hero-rail/hero-rail.tsx"
               }
             ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The map adds its section list under the hero; combat passes nothing.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
           }
         }
       },
@@ -307,6 +326,20 @@
             },
             "defaultValue": {
               "summary": "[]"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The map adds its section list under the hero; combat passes nothing.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
             }
           }
         }

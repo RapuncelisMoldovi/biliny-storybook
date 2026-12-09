@@ -9,41 +9,9 @@
         "screens-путешествие--full": {
           "id": "screens-путешествие--full",
           "name": "Full",
-          "snippet": "const Full = () => <TravelScreen state=\"full\" selected=\"ostrog\" />;",
+          "snippet": "const Full = () => (\n  <TravelScreen state=\"full\" selected=\"ves\" current=\"ostrog\" />\n);",
           "template": [
-            "const Full = () => <TravelScreen",
-            {
-              "kind": "attr",
-              "arg": "state",
-              "text": " state=\"full\"",
-              "space": " "
-            },
-            {
-              "kind": "attr",
-              "arg": "selected",
-              "text": " selected=\"ostrog\"",
-              "space": " "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "state",
-                "selected"
-              ],
-              "separator": " ",
-              "text": "",
-              "space": " "
-            },
-            " />;"
-          ]
-        },
-        "screens-путешествие--other-node": {
-          "id": "screens-путешествие--other-node",
-          "name": "Other Node",
-          "snippet": "const OtherNode = () => <TravelScreen state=\"full\" selected=\"ves\" />;",
-          "template": [
-            "const OtherNode = () => <TravelScreen",
+            "const Full = () => (\n  <TravelScreen",
             {
               "kind": "attr",
               "arg": "state",
@@ -57,25 +25,110 @@
               "space": " "
             },
             {
+              "kind": "attr",
+              "arg": "current",
+              "text": " current=\"ostrog\"",
+              "space": " "
+            },
+            {
               "kind": "attrs",
               "spread": true,
               "except": [
                 "state",
-                "selected"
+                "selected",
+                "current"
               ],
               "separator": " ",
               "text": "",
               "space": " "
             },
-            " />;"
+            " />\n);"
+          ]
+        },
+        "screens-путешествие--other-node": {
+          "id": "screens-путешествие--other-node",
+          "name": "Other Node",
+          "snippet": "const OtherNode = () => (\n  <TravelScreen state=\"full\" selected=\"ostrog\" current=\"ostrog\" />\n);",
+          "template": [
+            "const OtherNode = () => (\n  <TravelScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"ostrog\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": " current=\"ostrog\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "selected",
+                "current"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "screens-путешествие--locked": {
+          "id": "screens-путешествие--locked",
+          "name": "Locked",
+          "snippet": "const Locked = () => (\n  <TravelScreen state=\"full\" selected=\"kurgan\" current=\"ostrog\" />\n);",
+          "template": [
+            "const Locked = () => (\n  <TravelScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"kurgan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": " current=\"ostrog\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "selected",
+                "current"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
           ]
         },
         "screens-путешествие--loading": {
           "id": "screens-путешествие--loading",
           "name": "Loading",
-          "snippet": "const Loading = () => <TravelScreen state=\"loading\" selected=\"ostrog\" />;",
+          "snippet": "const Loading = () => (\n  <TravelScreen state=\"loading\" selected=\"ves\" current=\"ostrog\" />\n);",
           "template": [
-            "const Loading = () => <TravelScreen",
+            "const Loading = () => (\n  <TravelScreen",
             {
               "kind": "attr",
               "arg": "state",
@@ -85,7 +138,13 @@
             {
               "kind": "attr",
               "arg": "selected",
-              "text": " selected=\"ostrog\"",
+              "text": " selected=\"ves\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": " current=\"ostrog\"",
               "space": " "
             },
             {
@@ -93,21 +152,22 @@
               "spread": true,
               "except": [
                 "state",
-                "selected"
+                "selected",
+                "current"
               ],
               "separator": " ",
               "text": "",
               "space": " "
             },
-            " />;"
+            " />\n);"
           ]
         },
         "screens-путешествие--error": {
           "id": "screens-путешествие--error",
           "name": "Error",
-          "snippet": "const Error = () => <TravelScreen state=\"error\" selected=\"ostrog\" />;",
+          "snippet": "const Error = () => (\n  <TravelScreen state=\"error\" selected=\"ves\" current=\"ostrog\" />\n);",
           "template": [
-            "const Error = () => <TravelScreen",
+            "const Error = () => (\n  <TravelScreen",
             {
               "kind": "attr",
               "arg": "state",
@@ -117,7 +177,13 @@
             {
               "kind": "attr",
               "arg": "selected",
-              "text": " selected=\"ostrog\"",
+              "text": " selected=\"ves\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": " current=\"ostrog\"",
               "space": " "
             },
             {
@@ -125,13 +191,14 @@
               "spread": true,
               "except": [
                 "state",
-                "selected"
+                "selected",
+                "current"
               ],
               "separator": " ",
               "text": "",
               "space": " "
             },
-            " />;"
+            " />\n);"
           ]
         }
       }

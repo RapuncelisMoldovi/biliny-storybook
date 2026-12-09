@@ -1,0 +1,97 @@
+{
+  "components": {
+    "patterns-rail-nav": {
+      "id": "patterns-rail-nav",
+      "path": "./src/patterns/rail-nav/rail-nav.stories.tsx",
+      "name": "RailNav",
+      "description": "The section list inside the map's rail. One list, no second menu: the current row is a\nlink that leads back, a section without a screen is `aria-disabled` with its reason on\nthe right, never a dead link.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RailNav",
+        "exportName": "RailNav",
+        "filePath": "src/patterns/rail-nav/rail-nav.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "RailNavItem[]",
+              "element": {
+                "name": "RailNavItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RailNavProps",
+              "fileName": "src/patterns/rail-nav/rail-nav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/rail-nav/rail-nav.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"Разделы игры\""
+            },
+            "parent": {
+              "name": "RailNavProps",
+              "fileName": "src/patterns/rail-nav/rail-nav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/rail-nav/rail-nav.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "RailNavItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "RailNavItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "RailNavItem[]"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Разделы игры\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

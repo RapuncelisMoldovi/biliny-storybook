@@ -30,38 +30,6 @@
             },
             " />;"
           ]
-        },
-        "patterns-action-bar--travel": {
-          "id": "patterns-action-bar--travel",
-          "name": "Travel",
-          "snippet": "const Travel = () => (\n  <ActionBar\n    hint={<>\n      До веси — <b>2 перехода</b>. Сил хватит на 7.\n    </>}\n    action={{ label: \"Идти · 1 сила\" }}\n  />\n);",
-          "template": [
-            "const Travel = () => (\n  <ActionBar",
-            {
-              "kind": "attr",
-              "arg": "hint",
-              "text": "\n    hint={<>\n      До веси — <b>2 перехода</b>. Сил хватит на 7.\n    </>}",
-              "space": "\n    "
-            },
-            {
-              "kind": "attr",
-              "arg": "action",
-              "text": "\n    action={{ label: \"Идти · 1 сила\" }}",
-              "space": "\n    "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "hint",
-                "action"
-              ],
-              "separator": "\n    ",
-              "text": "",
-              "space": "\n    "
-            },
-            "\n  />\n);"
-          ]
         }
       }
     }

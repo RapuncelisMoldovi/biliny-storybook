@@ -1,0 +1,228 @@
+{
+  "components": {
+    "patterns-destination-card": {
+      "id": "patterns-destination-card",
+      "path": "./src/patterns/destination-card/destination-card.stories.tsx",
+      "name": "DestinationCard",
+      "description": "The 280 px right column of the free map: what the selected destination is, what the\nconfirmation costs and the one action that confirms it. Selection alone never moves\nthe character — the action is the only control that does.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DestinationCard",
+        "exportName": "DestinationCard",
+        "filePath": "src/patterns/destination-card/destination-card.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DestinationCardProps",
+              "fileName": "src/patterns/destination-card/destination-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/destination-card/destination-card.tsx"
+              }
+            ]
+          },
+          "summary": {
+            "name": "summary",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DestinationCardProps",
+              "fileName": "src/patterns/destination-card/destination-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/destination-card/destination-card.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "{ text: string; tone?: \"current\" | \"muted\" | undefined; }"
+            },
+            "description": "The state line: current location, a locked destination or a future landmark.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DestinationCardProps",
+              "fileName": "src/patterns/destination-card/destination-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/destination-card/destination-card.tsx"
+              }
+            ]
+          },
+          "facts": {
+            "name": "facts",
+            "required": false,
+            "type": {
+              "name": "DestinationFact[]",
+              "element": {
+                "name": "DestinationFact"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "DestinationCardProps",
+              "fileName": "src/patterns/destination-card/destination-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/destination-card/destination-card.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": true,
+            "type": {
+              "name": "DestinationAction"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DestinationCardProps",
+              "fileName": "src/patterns/destination-card/destination-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/destination-card/destination-card.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The steady sentence under the action; it never repeats the summary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DestinationCardProps",
+              "fileName": "src/patterns/destination-card/destination-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/destination-card/destination-card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "summary": {
+          "name": "summary",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "The state line: current location, a locked destination or a future landmark.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ text: string; tone?: \"current\" | \"muted\" | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ text: string; tone?: \"current\" | \"muted\" | undefined; }"
+            }
+          }
+        },
+        "facts": {
+          "name": "facts",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "DestinationFact[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DestinationFact"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "DestinationFact[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "DestinationAction"
+          },
+          "table": {
+            "type": {
+              "summary": "DestinationAction"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "The steady sentence under the action; it never repeats the summary.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}
