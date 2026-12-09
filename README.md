@@ -27,10 +27,10 @@ npm run build-storybook
 | Area | Count | Where |
 |---|---|---|
 | Foundations | 7 pages | `src/foundations` |
-| Primitives | 16 components | `src/components/*` |
+| Primitives | 17 components | `src/components/*` |
 | Patterns | 11 compositions | `src/patterns/*` |
 | Screens | 4 screens | `src/screens/*` |
-| Stories | 111 | co-located with their component |
+| Stories | 117 | co-located with their component |
 
 Only the screens that have actually been designed exist here: **Путешествие**, **Бой**, **Герой**
 and **Вход**, built from real components and the numbers from the game docs. The rest of the flow —

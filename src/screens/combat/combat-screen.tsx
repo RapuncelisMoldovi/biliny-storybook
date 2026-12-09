@@ -4,7 +4,7 @@ import { HeroRail } from "../../patterns/hero-rail/hero-rail";
 import { EnemyCard } from "../../patterns/enemy-card/enemy-card";
 import { CombatLog } from "../../patterns/combat-log/combat-log";
 import { ActionBar } from "../../patterns/action-bar/action-bar";
-import { combatActions, enemy, hero, logLines, prayers, statuses } from "../../fixtures";
+import { combatSkills, enemy, hero, logLines, prayers, statuses } from "../../fixtures";
 import { ScreenState, type ScreenStateKind } from "../screen-state";
 import "../screens.css";
 
@@ -72,7 +72,7 @@ export function CombatScreen({ state = "full", enemyHp = enemy.hp.value, playerH
             </div>
             <CombatLog lines={logLines} advice="После Вцепиться враг отдыхает раунд — бей уязвимым умением." />
           </main>
-          <ActionBar actions={combatActions} />
+          <ActionBar skills={combatSkills} />
         </>
       ) : (
         <ScreenState kind={state} title="Бой" />

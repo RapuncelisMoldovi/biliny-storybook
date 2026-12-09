@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { combatActions } from "../../fixtures";
+import { combatSkills } from "../../fixtures";
 import { ActionBar } from "./action-bar";
 
 const meta = {
@@ -11,8 +11,9 @@ const meta = {
     docs: {
       description: {
         component:
-          "The 88 px footer. Combat shows eleven actions, each with its spirit cost under the label; travel shows one " +
-          "primary action and a hint. Colour marks the ultimate (gold) and prayers (blue), never the position alone.",
+          "The 88 px footer. Combat carries eleven 64 px squares: the art sits inside, the cost on a corner badge, and " +
+          "the name with its description opens on hover or keyboard focus. The retreat sits on the far right. Travel " +
+          "keeps one primary action and a hint.",
       },
     },
   },
@@ -28,7 +29,7 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Combat: Story = { args: { actions: combatActions } };
+export const Combat: Story = { args: { skills: combatSkills } };
 
 export const Travel: Story = {
   args: {

@@ -1,0 +1,229 @@
+.skill {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.skill__button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-panel);
+  background: var(--panel-2);
+  color: var(--text);
+  cursor: pointer;
+  transition:
+    border-color 120ms var(--ease),
+    background-color 120ms var(--ease),
+    transform 80ms var(--ease);
+}
+
+.skill__button:hover {
+  border-color: var(--hover-border);
+  background: var(--hover);
+}
+
+.skill__button:active {
+  transform: translateY(1px);
+}
+
+.skill__button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.skill__button:disabled {
+  border-color: var(--line);
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.skill__button:disabled:hover {
+  border-color: var(--line);
+  background: var(--panel-2);
+}
+
+.skill[data-tone="ultimate"] .skill__button {
+  border-color: var(--gold);
+}
+
+.skill[data-tone="prayer"] .skill__button {
+  border-color: var(--blue-fill);
+}
+
+.skill[data-tone="flee"] .skill__button {
+  border-color: transparent;
+  background: transparent;
+  color: var(--muted);
+}
+
+.skill[data-tone="flee"] .skill__button:hover {
+  border-color: var(--border);
+  background: var(--hover);
+  color: var(--text);
+}
+
+.skill__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-control);
+  background: linear-gradient(160deg, var(--art-a), var(--art-b));
+  color: var(--dim);
+}
+
+.skill__glyph {
+  font-size: 20px;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+.skill[data-tone="ultimate"] .skill__glyph {
+  color: var(--gold-bright);
+}
+
+.skill[data-tone="prayer"] .skill__glyph {
+  color: var(--blue);
+}
+
+.skill__image {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-control);
+  object-fit: cover;
+}
+
+.skill__cost {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  padding: 0 4px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-badge);
+  background: var(--badge-bg);
+  color: var(--dim);
+  font-size: var(--fs-12);
+  line-height: 16px;
+}
+
+.skill[data-tone="ultimate"] .skill__cost {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}
+
+.skill[data-tone="prayer"] .skill__cost {
+  border-color: var(--blue-fill);
+  color: var(--blue);
+}
+
+.skill__button:disabled .skill__cost {
+  color: var(--disabled-text);
+}
+
+/* Tooltip: the name and the description, available on hover and on keyboard focus. */
+.skill__tooltip {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 260px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-panel);
+  background: var(--panel-2);
+  box-shadow: 0 12px 28px var(--shadow);
+  transform: translate(-50%, 4px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 120ms var(--ease),
+    transform 120ms var(--ease),
+    visibility 120ms var(--ease);
+}
+
+.skill__tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--panel-2);
+  transform: translate(-50%, -4px) rotate(45deg);
+}
+
+.skill:hover .skill__tooltip,
+.skill__button:focus-visible + .skill__tooltip,
+.skill[data-open] .skill__tooltip {
+  transform: translate(-50%, 0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.skill[data-edge="start"] .skill__tooltip {
+  right: auto;
+  left: 0;
+  transform: translate(0, 4px);
+}
+
+.skill[data-edge="start"]:hover .skill__tooltip,
+.skill[data-edge="start"] .skill__button:focus-visible + .skill__tooltip,
+.skill[data-edge="start"][data-open] .skill__tooltip {
+  transform: translate(0, 0);
+}
+
+.skill[data-edge="start"] .skill__tooltip::after {
+  left: 24px;
+  transform: translate(0, -4px) rotate(45deg);
+}
+
+.skill[data-edge="end"] .skill__tooltip {
+  right: 0;
+  left: auto;
+  transform: translate(0, 4px);
+}
+
+.skill[data-edge="end"]:hover .skill__tooltip,
+.skill[data-edge="end"] .skill__button:focus-visible + .skill__tooltip,
+.skill[data-edge="end"][data-open] .skill__tooltip {
+  transform: translate(0, 0);
+}
+
+.skill[data-edge="end"] .skill__tooltip::after {
+  right: 24px;
+  left: auto;
+  transform: translate(0, -4px) rotate(45deg);
+}
+
+.skill__name {
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: var(--fs-14);
+  font-weight: 700;
+}
+
+.skill__desc {
+  color: var(--muted);
+  font-size: var(--fs-12);
+  line-height: 1.5;
+}
+
+.skill__meta {
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  color: var(--dim);
+  font-size: var(--fs-12);
+}

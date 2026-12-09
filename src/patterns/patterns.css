@@ -452,3 +452,17 @@
   align-items: center;
   gap: 4px;
 }
+.action-bar--skills {
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 0 24px;
+}
+
+.action-bar--skills .skill[data-group-start] {
+  margin-left: 16px;
+}
+
+.action-bar--skills .skill[data-group="flee"] {
+  margin-left: auto;
+  margin-right: 8px;
+}

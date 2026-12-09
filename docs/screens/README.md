@@ -6,6 +6,7 @@ Captured from the running gallery at 1440×900 canvas scale, dark manager theme.
 |---|---|
 | `travel-1440.png` | `Screens/Путешествие · Full` |
 | `combat-1440.png` | `Screens/Бой · Full` |
+| `action-bar.png` | Combat action bar with the «Сокруш.» tooltip open |
 | `hero-1440.png` | `Screens/Герой · Full` |
 | `button.png` | `Components/Button · Variants` with the docs page |
 | `color.png` | `Foundations/Color · Palette` |
