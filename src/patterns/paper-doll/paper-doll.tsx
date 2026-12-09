@@ -18,7 +18,11 @@ export type PaperDollProps = {
   right: DollSlot[];
 };
 
-/** Ten slots around a 232×300 portrait. The caption sits 4 px under each slot. */
+/**
+ * Ten slots around a portrait. The portrait is exactly as tall as the five-slot
+ * column: 5 × (56 slot + 4 caption gap + 16 caption) + 4 × 12 column gap = 428.
+ * The art therefore ends on the same line as «Сапоги» and «Кольцо».
+ */
 export function PaperDoll({ name, cls, level, left, right }: PaperDollProps) {
   return (
     <div className="doll">
@@ -28,7 +32,7 @@ export function PaperDoll({ name, cls, level, left, right }: PaperDollProps) {
         ))}
       </div>
       <div className="doll__center">
-        <ArtSlot id="class_ratnik" width={232} height={300} label={`Портрет: ${name}`} />
+        <ArtSlot id="class_ratnik" width={232} height={428} label={`Портрет: ${name}`} />
         <span className="doll__name">
           {name} · {cls} · ур. {level}
         </span>
