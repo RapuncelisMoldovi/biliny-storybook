@@ -11,6 +11,7 @@ Captured from the running gallery at 1440×900 canvas scale, dark manager theme.
 | `color.png` | `Foundations/Color · Palette` |
 | `rarity-frames.png` | `Foundations/Rarity · Frames` — six frame colours, no inner badges |
 | `equipment-slots.png` | `Components/Equipment slot · Rarities` |
+| `divine-frame.png` | The sacred frame at 4×: border light, dust, halo |
 | `live-page.png` | The deployed gallery at 1920 px, screen frame at 1:1 |
 
 ## Refreshing them

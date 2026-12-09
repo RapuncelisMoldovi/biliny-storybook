@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
+import { DivineSparkles } from "./divine-sparkles";
 import "./rarity.css";
 
 export type Rarity = "common" | "solid" | "rare" | "epic" | "legendary" | "divine";
@@ -26,9 +27,9 @@ export type RarityFrameProps = {
 };
 
 /**
- * Rarity lives in the frame colour, not in a badge inside it. The tier name stays
- * available as text — the slot's accessible name, the tooltip and the docs — so the
- * colour is the visual signal, not the only one.
+ * Rarity lives in the frame colour, not in a badge inside it. The divine tier adds
+ * a slow travelling light on the border, three motes of dust and a single star —
+ * all CSS, all off under reduced motion.
  */
 export function RarityFrame({ rarity, size = 56, radius = 8, label, className, style, children }: RarityFrameProps) {
   return (
@@ -39,6 +40,7 @@ export function RarityFrame({ rarity, size = 56, radius = 8, label, className, s
       aria-label={label}
       aria-hidden={label ? undefined : true}
     >
+      {rarity === "divine" ? <DivineSparkles /> : null}
       {children}
     </span>
   );

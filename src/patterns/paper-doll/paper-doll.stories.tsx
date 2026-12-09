@@ -38,6 +38,17 @@ type Story = StoryObj<typeof meta>;
 
 export const Geared: Story = {};
 
+export const DivineRelic: Story = {
+  name: "Divine relic",
+  args: {
+    right: right.map((slot) =>
+      slot.slotName === "Амулет"
+        ? { ...slot, itemName: "Оберег Сварога", rarity: "divine" as const }
+        : slot,
+    ),
+  },
+};
+
 export const Empty: Story = {
   args: {
     left: left.map((slot) => ({ ...slot, empty: true, itemName: undefined })),

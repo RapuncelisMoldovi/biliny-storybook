@@ -33,3 +33,13 @@ export const Full: Story = {};
 export const Filtered: Story = { args: { filter: "weapon" } };
 
 export const Empty: Story = { args: { items: [] } };
+
+/** One sacred relic among ordinary loot: the frame glows, the cell stays 44 px. */
+export const Divine: Story = {
+  args: {
+    items: [
+      { name: "Меч железный", glyph: "⚔", rarity: "common", category: "weapon" },
+      { name: "Оберег Сварога", glyph: "☀", rarity: "divine", category: "misc" },
+    ],
+  },
+};

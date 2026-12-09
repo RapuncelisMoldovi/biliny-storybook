@@ -1,3 +1,4 @@
+import { DivineSparkles } from "../rarity/divine-sparkles";
 import type { Rarity } from "../rarity/rarity";
 import "./bag-cell.css";
 
@@ -21,6 +22,7 @@ export function BagCell({ label, filled = false, rarity = "common", category = "
       aria-label={label}
       onClick={onClick}
     >
+      {filled && rarity === "divine" ? <DivineSparkles /> : null}
       {filled ? (
         <>
           <span className={`bag-cell__dot bag-cell__dot--${category}`} aria-hidden="true" />

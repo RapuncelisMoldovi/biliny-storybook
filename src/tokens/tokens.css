@@ -60,6 +60,13 @@
   --glow-gold-ring:rgb(201 162 39 / 35%);
   --glow-map:rgb(240 217 138 / 16%);
   --glow-map-ring:rgb(240 217 138 / 55%);
+  --divine-sheen:rgba(255, 240, 180, 0.95);
+  --divine-sheen-soft:rgba(255, 228, 150, 0.26);
+  --divine-spark:#fff6d0;
+  --divine-spark-glow:rgba(255, 240, 180, 0.85);
+  --divine-glow-soft:rgba(240, 217, 138, 0.18);
+  --divine-glow-strong:rgba(240, 217, 138, 0.34);
+  --mask:#000;
   --sp-4:4px;
   --sp-8:8px;
   --sp-12:12px;
@@ -85,5 +92,6 @@
   --fs-26:26px;
   --fs-28:28px;
   --ease:cubic-bezier(.2, 0, 0, 1);
+  --border-width:2px;
   --fs-body: var(--fs-14);
 }

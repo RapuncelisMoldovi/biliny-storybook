@@ -152,3 +152,10 @@ ol {
 .sb-col--320 {
   width: 320px;
 }
+.sb-root[data-motion="reduced"] .divine-sparkles,
+.sb-root[data-motion="reduced"] .rarity-frame--divine::after,
+.sb-root[data-motion="reduced"] .equip__slot--divine::after,
+.sb-root[data-motion="reduced"] .bag-cell--divine::after,
+.sb-root[data-motion="reduced"] .item-card--divine::after {
+  display: none;
+}

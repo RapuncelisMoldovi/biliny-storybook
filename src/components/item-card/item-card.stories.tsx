@@ -47,4 +47,14 @@ export const Legendary: Story = {
   },
 };
 
+/** The sacred frame: the same border light as the slot, at card scale. */
+export const Divine: Story = {
+  args: {
+    title: "Оберег Сварога",
+    rarity: "divine",
+    meta: "Амулет · ур. 10",
+    children: <>+60% к защите. Раз в бой полностью восстанавливает дух.</>,
+  },
+};
+
 export const WithoutActions: Story = { args: { actions: undefined, rarity: "rare", title: "Пряжа Мокоши" } };

@@ -14,6 +14,7 @@ const VARIABLE = (group, key) => {
   if (group === "font") return "--" + key;
   if (group === "size") return "--fs-" + key;
   if (group === "ease") return key === "standard" ? "--ease" : "--ease-" + key;
+  if (group === "border") return "--border-" + key;
   throw new Error("unknown token group: " + group);
 };
 

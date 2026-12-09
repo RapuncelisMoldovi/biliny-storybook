@@ -15,4 +15,12 @@ describe("EquipmentSlot", () => {
     render(<EquipmentSlot slotName="Щит" empty />);
     expect(screen.getByRole("button", { name: "Щит: пусто" })).toBeInTheDocument();
   });
+
+  it("puts three motes of dust inside a divine frame, and nowhere else", () => {
+    const { rerender } = render(<EquipmentSlot slotName="Амулет" itemName="Оберег Сварога" rarity="divine" />);
+    expect(document.querySelectorAll(".divine-sparkles i")).toHaveLength(3);
+
+    rerender(<EquipmentSlot slotName="Амулет" itemName="Оберег" rarity="epic" />);
+    expect(document.querySelector(".divine-sparkles")).toBeNull();
+  });
 });

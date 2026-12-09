@@ -27,6 +27,14 @@ const defined = new Set();
 const defineSource = readFileSync(join(src, "tokens/tokens.css"), "utf8");
 for (const match of defineSource.matchAll(/(--[a-z0-9-]+)\s*:/g)) defined.add(match[1]);
 
+// Houdini registered properties are defined where they are declared, not in tokens.css.
+for (const file of walk(src)) {
+  if (!file.endsWith(".css")) continue;
+  for (const match of readFileSync(file, "utf8").matchAll(/@property\s+(--[a-z0-9-]+)/g)) {
+    defined.add(match[1]);
+  }
+}
+
 const problems = [];
 let scanned = 0;
 

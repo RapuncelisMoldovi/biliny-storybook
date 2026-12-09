@@ -76,3 +76,8 @@
 }
 
 
+
+.bag-cell__glyph,
+.bag-cell__dot {
+  z-index: 4;
+}

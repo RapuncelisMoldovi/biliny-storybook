@@ -1,3 +1,4 @@
+import { DivineSparkles } from "../rarity/divine-sparkles";
 import type { Rarity } from "../rarity/rarity";
 import "./equipment-slot.css";
 
@@ -25,6 +26,7 @@ export function EquipmentSlot({ slotName, empty = false, itemName, rarity = "com
         aria-label={empty ? `${slotName}: пусто` : `${slotName}: ${itemName ?? "предмет"}`}
         data-rarity={empty ? undefined : rarity}
       >
+        {!empty && rarity === "divine" ? <DivineSparkles /> : null}
         {!empty ? (
           <span className="equip__glyph" aria-hidden="true">
             {glyph ?? "◆"}

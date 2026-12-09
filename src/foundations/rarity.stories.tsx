@@ -9,7 +9,8 @@ const meta = {
         component:
           "Rarity is carried by the colour of the item frame — there is no badge, shape or gem inside it. " +
           "Bronze is ordinary, green is solid, blue is rare, purple is epic, orange is legendary, gold is divine. " +
-          "The tier name stays in the accessible name and the item tooltip, so it is never colour alone.",
+          "The tier name stays in the accessible name and the item tooltip, so it is never colour alone. " +
+          "The divine frame is the only one that moves: a slow light walks the border, three motes rise and one star blooms.",
       },
     },
   },
@@ -70,6 +71,22 @@ export const Labels: Story = {
           </span>
         </div>
       ))}
+    </div>
+  ),
+};
+
+export const Divine: Story = {
+  render: () => (
+    <div className="sb-col" style={{ gap: 16 }}>
+      <p className="muted" style={{ fontSize: 12, maxWidth: 420 }}>
+        Девять секунд на круг: свет идёт по рамке, три пылинки поднимаются, звезда вспыхивает один раз. При
+        reduced motion остаётся только золотая рамка со свечением.
+      </p>
+      <div className="sb-row" style={{ gap: 16 }}>
+        <RarityFrame rarity="divine" size={56} />
+        <RarityFrame rarity="divine" size={44} radius={6} />
+        <RarityFrame rarity="divine" size={32} radius={6} />
+      </div>
     </div>
   ),
 };

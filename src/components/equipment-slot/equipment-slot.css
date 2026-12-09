@@ -70,3 +70,8 @@
   text-align: center;
   white-space: nowrap;
 }
+
+.equip__glyph {
+  position: relative;
+  z-index: 4;
+}

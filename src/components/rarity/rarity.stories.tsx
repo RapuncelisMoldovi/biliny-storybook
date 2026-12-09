@@ -11,7 +11,8 @@ const meta = {
         component:
           "Rarity is the colour of the item frame: bronze, green, blue, purple, orange, gold. There is no badge, " +
           "diamond or dot inside the frame — the border does the whole job. The tier name stays in the slot's " +
-          "accessible name and in the item tooltip.",
+          "accessible name and in the item tooltip. The divine frame carries a slow travelling light, three motes " +
+          "of dust and one small star; all three stop under reduced motion.",
       },
     },
   },
@@ -27,6 +28,17 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Rare: Story = {};
+
+/** The sacred frame: a 9 s turn of light, dust rising, one star. Watch for a full cycle. */
+export const Divine: Story = {
+  args: { rarity: "divine", size: 56 },
+};
+
+/** At bag size the same effect must stay readable and not turn into a lamp. */
+export const DivineAtBagSize: Story = {
+  name: "Divine · bag size",
+  args: { rarity: "divine", size: 44, radius: 6 },
+};
 
 export const AllTiers: Story = {
   render: () => (

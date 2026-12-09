@@ -1,4 +1,5 @@
 .rarity-frame {
+  position: relative;
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
@@ -28,4 +29,212 @@
 .rarity-frame--divine {
   border-color: var(--gold-bright);
   box-shadow: 0 0 12px var(--glow-gold);
+}
+
+/* ---------------------------------------------------------------------------
+   Divine equipment: a lamp-light walks the frame, three motes of dust rise,
+   and one small star blooms once per turn. All CSS, all cheap.
+   --------------------------------------------------------------------------- */
+
+@property --divine-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.rarity-frame--divine,
+.equip__slot--divine,
+.bag-cell--divine,
+.item-card--divine,
+.merchant-offer--divine {
+  position: relative;
+  isolation: isolate;
+}
+
+/* The travelling light: only the 2 px border, never the item itself. */
+.rarity-frame--divine::before,
+.equip__slot--divine::before,
+.bag-cell--divine::before,
+.item-card--divine::before,
+.merchant-offer--divine::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  box-sizing: border-box;
+  padding: var(--border-width);
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--divine-angle),
+    transparent 0deg 286deg,
+    var(--divine-sheen-soft) 310deg,
+    var(--divine-sheen) 338deg,
+    var(--divine-sheen-soft) 354deg,
+    transparent 360deg
+  );
+  -webkit-mask:
+    linear-gradient(var(--mask) 0 0) content-box,
+    linear-gradient(var(--mask) 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(var(--mask) 0 0) content-box,
+    linear-gradient(var(--mask) 0 0);
+  mask-composite: exclude;
+  animation: divine-turn 9s linear infinite;
+  pointer-events: none;
+}
+
+/* One four-pointed star, near the top-right corner, once per turn. */
+.rarity-frame--divine::after,
+.equip__slot--divine::after,
+.bag-cell--divine::after,
+.item-card--divine::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  z-index: 4;
+  width: 6px;
+  height: 6px;
+  background: var(--divine-spark);
+  clip-path: polygon(50% 0%, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0% 50%, 39% 39%);
+  filter: drop-shadow(0 0 3px var(--divine-spark-glow));
+  opacity: 0;
+  animation: divine-star 9s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* The halo breathes, but barely: 8 → 14 px, never a lamp. */
+.rarity-frame--divine,
+.equip__slot--divine,
+.bag-cell--divine,
+.item-card--divine {
+  animation: divine-breathe 5.6s ease-in-out infinite;
+}
+
+/* Dust: three motes with their own delays, so they never blink in unison. */
+.divine-sparkles {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.divine-sparkles i {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: var(--divine-spark);
+  box-shadow: 0 0 6px 1px var(--divine-spark-glow);
+  opacity: 0;
+  animation: divine-mote 6.4s var(--ease) infinite;
+}
+
+.divine-sparkles i:nth-child(1) {
+  left: 24%;
+  bottom: 16%;
+  animation-delay: 0.2s;
+}
+
+.divine-sparkles i:nth-child(2) {
+  left: 62%;
+  bottom: 26%;
+  animation-delay: 2.3s;
+}
+
+.divine-sparkles i:nth-child(3) {
+  left: 44%;
+  bottom: 12%;
+  animation-delay: 4.1s;
+}
+
+@keyframes divine-turn {
+  to {
+    --divine-angle: 360deg;
+  }
+}
+
+@keyframes divine-breathe {
+  0%,
+  100% {
+    box-shadow:
+      0 0 8px var(--divine-glow-soft),
+      inset 0 0 6px var(--divine-glow-soft);
+  }
+
+  50% {
+    box-shadow:
+      0 0 14px var(--divine-glow-strong),
+      inset 0 0 8px var(--divine-glow-soft);
+  }
+}
+
+@keyframes divine-star {
+  0%,
+  58% {
+    opacity: 0;
+    transform: scale(0.4) rotate(0deg);
+  }
+
+  66% {
+    opacity: 0.95;
+    transform: scale(1) rotate(45deg);
+  }
+
+  74% {
+    opacity: 0.15;
+    transform: scale(0.7) rotate(70deg);
+  }
+
+  82%,
+  100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(90deg);
+  }
+}
+
+@keyframes divine-mote {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 4px, 0) scale(0.6);
+  }
+
+  18% {
+    opacity: 0.9;
+  }
+
+  55% {
+    opacity: 0.45;
+    transform: translate3d(2px, -4px, 0) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(3px, -12px, 0) scale(0.5);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rarity-frame--divine::before,
+  .equip__slot--divine::before,
+  .bag-cell--divine::before,
+  .item-card--divine::before,
+  .merchant-offer--divine::before,
+  .rarity-frame--divine,
+  .equip__slot--divine,
+  .bag-cell--divine,
+  .item-card--divine {
+    animation: none;
+  }
+
+  .rarity-frame--divine::after,
+  .equip__slot--divine::after,
+  .bag-cell--divine::after,
+  .item-card--divine::after,
+  .divine-sparkles {
+    display: none;
+  }
 }
