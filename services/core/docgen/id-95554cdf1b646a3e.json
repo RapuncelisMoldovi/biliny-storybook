@@ -1,0 +1,18 @@
+{
+  "components": {
+    "screens-торговец": {
+      "id": "screens-торговец",
+      "path": "./src/screens/merchant/merchant-screen.stories.tsx",
+      "name": "MerchantScreen",
+      "description": "«Торговец»: stock, prices, and a button that says why it is blocked.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MerchantScreen",
+        "exportName": "MerchantScreen",
+        "filePath": "src/screens/merchant/merchant-screen.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

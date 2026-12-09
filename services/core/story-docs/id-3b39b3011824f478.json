@@ -1,0 +1,30 @@
+{
+  "components": {
+    "screens-острог": {
+      "id": "screens-острог",
+      "name": "OstrogScreen",
+      "path": "./src/screens/ostrog/ostrog-screen.stories.tsx",
+      "import": "import { OstrogScreen } from './ostrog-screen';",
+      "stories": {
+        "screens-острог--full": {
+          "id": "screens-острог--full",
+          "name": "Full",
+          "snippet": "const Full = () => <OstrogScreen />;",
+          "template": [
+            "const Full = () => <OstrogScreen",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

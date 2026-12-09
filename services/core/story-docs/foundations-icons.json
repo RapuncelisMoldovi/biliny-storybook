@@ -1,0 +1,20 @@
+{
+  "components": {
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "name": "Icons",
+      "path": "./src/foundations/icons.stories.tsx",
+      "stories": {
+        "foundations-icons--set": {
+          "id": "foundations-icons--set",
+          "name": "Set",
+          "snippet": "const Set = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {GLYPHS.map((glyph) => (\n        <span\n          key={glyph}\n          style={{\n            display: \"inline-flex\",\n            alignItems: \"center\",\n            justifyContent: \"center\",\n            width: 48,\n            height: 48,\n            border: \"1px solid var(--line)\",\n            borderRadius: 8,\n            fontSize: 18,\n            color: \"var(--gold-bright)\",\n          }}\n        >\n          {glyph}\n        </span>\n      ))}\n    </div>\n    <p className=\"muted\" style={{ fontSize: 12 }}>\n      Глифы — временная замена набору иконок. Постоянный набор рисуется на сетке 16×16, штрих 1.5, цвет currentColor.\n    </p>\n  </div>\n);",
+          "template": [
+            "const Set = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {GLYPHS.map((glyph) => (\n        <span\n          key={glyph}\n          style={{\n            display: \"inline-flex\",\n            alignItems: \"center\",\n            justifyContent: \"center\",\n            width: 48,\n            height: 48,\n            border: \"1px solid var(--line)\",\n            borderRadius: 8,\n            fontSize: 18,\n            color: \"var(--gold-bright)\",\n          }}\n        >\n          {glyph}\n        </span>\n      ))}\n    </div>\n    <p className=\"muted\" style={{ fontSize: 12 }}>\n      Глифы — временная замена набору иконок. Постоянный набор рисуется на сетке 16×16, штрих 1.5, цвет currentColor.\n    </p>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,230 @@
+{
+  "components": {
+    "patterns-pantheon-card": {
+      "id": "patterns-pantheon-card",
+      "path": "./src/patterns/pantheon-card/pantheon-card.stories.tsx",
+      "name": "PantheonCard",
+      "description": "One patron on the Капище screen: name, boon, the two prayers and the state.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PantheonCard",
+        "exportName": "PantheonCard",
+        "filePath": "src/patterns/pantheon-card/pantheon-card.tsx",
+        "props": {
+          "god": {
+            "name": "god",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PantheonCardProps",
+              "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+              }
+            ]
+          },
+          "boon": {
+            "name": "boon",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PantheonCardProps",
+              "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+              }
+            ]
+          },
+          "prayers": {
+            "name": "prayers",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PantheonCardProps",
+              "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PantheonCardProps",
+              "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+              }
+            ]
+          },
+          "locked": {
+            "name": "locked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PantheonCardProps",
+              "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PantheonCardProps",
+              "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/pantheon-card/pantheon-card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "god": {
+          "name": "god",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "boon": {
+          "name": "boon",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "prayers": {
+          "name": "prayers",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "locked": {
+          "name": "locked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

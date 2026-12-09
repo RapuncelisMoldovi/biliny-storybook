@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-motion": {
+      "id": "foundations-motion",
+      "path": "./src/foundations/motion.stories.tsx",
+      "name": "Motion",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/foundations/motion.stories.tsx: (3:0)\n> 3 | const meta = {\n    | ^\n\n./src/foundations/motion.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/react-vite\";\n\nconst meta = {\n  title: \"Foundations/Motion\",\n  parameters: {\n    docs: {\n      description: {\n        component:\n          \"Motion serves mood, never gameplay. Hover is 120 ms, press is 80 ms, both on cubic-bezier(.2,0,0,1). \" +\n          \"Every transition has a reduced-motion path; the toolbar switch proves it without a reboot.\",\n      },\n    },\n  },\n  tags: [\"autodocs\"],\n} satisfies Meta;\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nconst box = (label: string, duration: number) => (\n  <div key={label} className=\"sb-row\" style={{ gap: 16 }}>\n    <span className=\"muted\" style={{ width: 160, fontSize: 12 }}>\n      {label} · {duration} ms\n    </span>\n    <span\n      className=\"motion-demo\"\n      style={{ transitionDuration: `${duration}ms`, transitionTimingFunction: \"var(--ease)\" }}\n    >\n      Наведи\n    </span>\n  </div>\n);\n\nexport const Durations: Story = {\n  render: () => (\n    <div className=\"sb-col\" style={{ gap: 12 }}>\n      {box(\"Наведение\", 120)}\n      {box(\"Нажатие\", 80)}\n      <style>{`\n        .motion-demo {\n          display: inline-flex;\n          align-items: center;\n          justify-content: center;\n          width: 160px;\n          height: 44px;\n          border: 1px solid var(--border);\n          border-radius: 6px;\n          background: var(--panel-2);\n          transition-property: background-color, border-color;\n        }\n        .motion-demo:hover { background: var(--hover); border-color: var(--hover-border); }\n      `}</style>\n    </div>\n  ),\n};\n\nexport const ReducedMotion: Story = {\n  render: () => (\n    <div className=\"sb-root\" data-motion=\"reduced\">\n      <div className=\"sb-col\" style={{ gap: 8 }}>\n        <p>В этом режиме все переходы и анимации выключены.</p>\n        <p className=\"dim\" style={{ fontSize: 12 }}>\n          Проверь переключателем «Motion» в панели инструментов: кнопки, тултипы и журнал должны остаться читаемыми.\n        </p>\n      </div>\n    </div>\n  ),\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "components": {
+    "screens-герой": {
+      "id": "screens-герой",
+      "name": "HeroScreen",
+      "path": "./src/screens/hero/hero-screen.stories.tsx",
+      "import": "import { HeroScreen } from './hero-screen';",
+      "stories": {
+        "screens-герой--full": {
+          "id": "screens-герой--full",
+          "name": "Full",
+          "snippet": "const Full = () => <HeroScreen state=\"full\" tooltip={false} filter=\"all\" />;",
+          "template": [
+            "const Full = () => <HeroScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltip",
+              "text": " tooltip={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"all\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "tooltip",
+                "filter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-герой--with-item-card": {
+          "id": "screens-герой--with-item-card",
+          "name": "With Item Card",
+          "snippet": "const WithItemCard = () => <HeroScreen state=\"full\" tooltip filter=\"all\" />;",
+          "template": [
+            "const WithItemCard = () => <HeroScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltip",
+              "text": " tooltip",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"all\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "tooltip",
+                "filter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-герой--filtered-bag": {
+          "id": "screens-герой--filtered-bag",
+          "name": "Filtered Bag",
+          "snippet": "const FilteredBag = () => (\n  <HeroScreen state=\"full\" tooltip={false} filter=\"weapon\" />\n);",
+          "template": [
+            "const FilteredBag = () => (\n  <HeroScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltip",
+              "text": " tooltip={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"weapon\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "tooltip",
+                "filter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

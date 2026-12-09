@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-color": {
+      "id": "foundations-color",
+      "path": "./src/foundations/color.stories.tsx",
+      "name": "Color",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/foundations/color.stories.tsx: (4:0)\n> 4 | const meta = {\n    | ^\n\n./src/foundations/color.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/react-vite\";\nimport tokens from \"../tokens/tokens.json\";\n\nconst meta = {\n  title: \"Foundations/Color\",\n  parameters: {\n    docs: {\n      description: {\n        component:\n          \"Every colour in the game comes from this table. Text is at least 4.5:1 on its surface, control borders at least 3:1, \" +\n          \"dividers may be decorative. Nothing here is a suggestion: a new colour is a new token and a docs change.\",\n      },\n    },\n  },\n  tags: [\"autodocs\"],\n} satisfies Meta;\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nconst entries = Object.entries(tokens.color) as [string, { value: string; use: string; contrast: string }][];\n\nexport const Palette: Story = {\n  render: () => (\n    <div className=\"sb-col\" style={{ width: \"100%\", gap: 4 }}>\n      {entries.map(([name, token]) => (\n        <div key={name} className=\"sb-row\" style={{ flexWrap: \"nowrap\", gap: 16, padding: \"4px 0\" }}>\n          <span\n            style={{\n              width: 48,\n              height: 48,\n              flex: \"0 0 48px\",\n              borderRadius: 6,\n              border: \"1px solid var(--line)\",\n              background: `var(--${name})`,\n            }}\n          />\n          <code style={{ width: 160 }}>--{name}</code>\n          <code className=\"dim\" style={{ width: 96 }}>\n            {token.value}\n          </code>\n          <span className=\"muted\" style={{ width: 120 }}>\n            {token.contrast}\n          </span>\n          <span className=\"dim\" style={{ fontSize: 12 }}>\n            {token.use}\n          </span>\n        </div>\n      ))}\n    </div>\n  ),\n};\n\nexport const TextOnSurfaces: Story = {\n  name: \"Text on surfaces\",\n  render: () => (\n    <div className=\"sb-col\" style={{ gap: 8 }}>\n      {[\"text\", \"muted\", \"dim\", \"gold\", \"gold-bright\", \"blood-text\", \"green\", \"blue\"].map((name) => (\n        <div key={name} style={{ padding: 16, background: \"var(--bg)\", border: \"1px solid var(--line)\", borderRadius: 8 }}>\n          <span style={{ color: `var(--${name})` }}>\n            Съешь же ещё этих мягких французских булок — {name}\n          </span>\n        </div>\n      ))}\n    </div>\n  ),\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "components": {
+    "patterns-results-summary": {
+      "id": "patterns-results-summary",
+      "name": "ResultsSummary",
+      "path": "./src/patterns/results-summary/results-summary.stories.tsx",
+      "import": "import { ResultsSummary } from './results-summary';",
+      "stories": {
+        "patterns-results-summary--win": {
+          "id": "patterns-results-summary--win",
+          "name": "Win",
+          "snippet": "const Win = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+80\" },\n      { label: \"Убито\", value: \"3\" },\n    ]}\n    loot={[\"Меч железный\", \"Зелье крови · 2\"]}\n  />\n);",
+          "template": [
+            "const Win = () => (\n  <ResultsSummary",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": "\n    outcome=\"win\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+80\" },\n      { label: \"Убито\", value: \"3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loot",
+              "text": "\n    loot={[\"Меч железный\", \"Зелье крови · 2\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "rows",
+                "loot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-results-summary--level-up": {
+          "id": "patterns-results-summary--level-up",
+          "name": "Level Up",
+          "snippet": "const LevelUp = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+80\" },\n      { label: \"Убито\", value: \"3\" },\n    ]}\n    loot={[\"Меч железный\", \"Зелье крови · 2\"]}\n    levelUp\n  />\n);",
+          "template": [
+            "const LevelUp = () => (\n  <ResultsSummary",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": "\n    outcome=\"win\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+80\" },\n      { label: \"Убито\", value: \"3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loot",
+              "text": "\n    loot={[\"Меч железный\", \"Зелье крови · 2\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "levelUp",
+              "text": "\n    levelUp",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "rows",
+                "loot",
+                "levelUp"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-results-summary--loss": {
+          "id": "patterns-results-summary--loss",
+          "name": "Loss",
+          "snippet": "const Loss = () => (\n  <ResultsSummary\n    outcome=\"loss\"\n    rows={[{ label: \"Опыт\", value: \"+30\" }, { label: \"Сребреники\", value: \"0\" }]}\n    loot={[]}\n  />\n);",
+          "template": [
+            "const Loss = () => (\n  <ResultsSummary",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": "\n    outcome=\"loss\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[{ label: \"Опыт\", value: \"+30\" }, { label: \"Сребреники\", value: \"0\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loot",
+              "text": "\n    loot={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "rows",
+                "loot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

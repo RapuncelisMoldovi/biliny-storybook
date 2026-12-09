@@ -1,0 +1,75 @@
+{
+  "components": {
+    "components-art-slot": {
+      "id": "components-art-slot",
+      "name": "ArtSlot",
+      "path": "./src/components/art-slot/art-slot.stories.tsx",
+      "import": "import { ArtSlot } from './art-slot';",
+      "stories": {
+        "components-art-slot--portrait": {
+          "id": "components-art-slot--portrait",
+          "name": "Portrait",
+          "snippet": "const Portrait = () => (\n  <ArtSlot id=\"class_ratnik\" width={232} height={300} label=\"Портрет героя\" />\n);",
+          "template": [
+            "const Portrait = () => (\n  <ArtSlot",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"class_ratnik\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={232}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={300}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Портрет героя\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "width",
+                "height",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-art-slot--sizes": {
+          "id": "components-art-slot--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"sb-row\">\n    <ArtSlot id=\"class_ratnik\" width={104} height={150} />\n    <ArtSlot id=\"enemy_upyr\" width={360} height={300} className=\"art-slot--enemy\" />\n    <ArtSlot id=\"loc_ves\" width={320} height={180} />\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"sb-row\">\n    <ArtSlot id=\"class_ratnik\" width={104} height={150} />\n    <ArtSlot id=\"enemy_upyr\" width={360} height={300} className=\"art-slot--enemy\" />\n    <ArtSlot id=\"loc_ves\" width={320} height={180} />\n  </div>\n);"
+          ]
+        },
+        "components-art-slot--outlined": {
+          "id": "components-art-slot--outlined",
+          "name": "Outlined",
+          "snippet": "const Outlined = () => (\n  <div className=\"sb-root\" data-slots=\"on\" style={{ padding: 16 }}>\n    <ArtSlot id=\"class_ratnik\" width={232} height={300} />\n  </div>\n);",
+          "template": [
+            "const Outlined = () => (\n  <div className=\"sb-root\" data-slots=\"on\" style={{ padding: 16 }}>\n    <ArtSlot id=\"class_ratnik\" width={232} height={300} />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

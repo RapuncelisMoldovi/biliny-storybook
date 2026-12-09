@@ -1,0 +1,68 @@
+{
+  "components": {
+    "components-rarity-badge": {
+      "id": "components-rarity-badge",
+      "name": "RarityBadge",
+      "path": "./src/components/rarity/rarity.stories.tsx",
+      "import": "import { RarityBadge } from './rarity';",
+      "stories": {
+        "components-rarity-badge--rare": {
+          "id": "components-rarity-badge--rare",
+          "name": "Rare",
+          "snippet": "const Rare = () => <RarityBadge rarity=\"rare\" withLabel size=\"md\" />;",
+          "template": [
+            "const Rare = () => <RarityBadge",
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": " rarity=\"rare\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "withLabel",
+              "text": " withLabel",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rarity",
+                "withLabel",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-rarity-badge--all-tiers": {
+          "id": "components-rarity-badge--all-tiers",
+          "name": "All Tiers",
+          "snippet": "const AllTiers = () => (\n  <div className=\"sb-col\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <div className=\"sb-row\" key={rarity} style={{ gap: 12 }}>\n        <RarityBadge rarity={rarity} size=\"md\" />\n        <span style={{ width: 120 }}>{RARITIES[rarity].name}</span>\n        <span className=\"muted num\">{RARITIES[rarity].multiplier}</span>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllTiers = () => (\n  <div className=\"sb-col\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <div className=\"sb-row\" key={rarity} style={{ gap: 12 }}>\n        <RarityBadge rarity={rarity} size=\"md\" />\n        <span style={{ width: 120 }}>{RARITIES[rarity].name}</span>\n        <span className=\"muted num\">{RARITIES[rarity].multiplier}</span>\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-rarity-badge--small-markers": {
+          "id": "components-rarity-badge--small-markers",
+          "name": "Small Markers",
+          "snippet": "const SmallMarkers = () => (\n  <div className=\"sb-row\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <RarityBadge key={rarity} rarity={rarity} size=\"sm\" />\n    ))}\n  </div>\n);",
+          "template": [
+            "const SmallMarkers = () => (\n  <div className=\"sb-row\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <RarityBadge key={rarity} rarity={rarity} size=\"sm\" />\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

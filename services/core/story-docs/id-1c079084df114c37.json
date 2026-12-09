@@ -1,0 +1,109 @@
+{
+  "components": {
+    "screens-итоги": {
+      "id": "screens-итоги",
+      "name": "ResultsScreen",
+      "path": "./src/screens/results/results-screen.stories.tsx",
+      "import": "import { ResultsScreen } from './results-screen';",
+      "stories": {
+        "screens-итоги--win": {
+          "id": "screens-итоги--win",
+          "name": "Win",
+          "snippet": "const Win = () => <ResultsScreen outcome=\"win\" levelUp={false} />;",
+          "template": [
+            "const Win = () => <ResultsScreen",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": " outcome=\"win\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "levelUp",
+              "text": " levelUp={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "levelUp"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-итоги--level-up": {
+          "id": "screens-итоги--level-up",
+          "name": "Level Up",
+          "snippet": "const LevelUp = () => <ResultsScreen outcome=\"win\" levelUp />;",
+          "template": [
+            "const LevelUp = () => <ResultsScreen",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": " outcome=\"win\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "levelUp",
+              "text": " levelUp",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "levelUp"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-итоги--loss": {
+          "id": "screens-итоги--loss",
+          "name": "Loss",
+          "snippet": "const Loss = () => <ResultsScreen outcome=\"loss\" levelUp={false} />;",
+          "template": [
+            "const Loss = () => <ResultsScreen",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": " outcome=\"loss\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "levelUp",
+              "text": " levelUp={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "levelUp"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

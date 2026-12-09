@@ -1,0 +1,196 @@
+{
+  "components": {
+    "patterns-paper-doll": {
+      "id": "patterns-paper-doll",
+      "path": "./src/patterns/paper-doll/paper-doll.stories.tsx",
+      "name": "PaperDoll",
+      "description": "Ten slots around a 232×300 portrait. The caption sits 4 px under each slot.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PaperDoll",
+        "exportName": "PaperDoll",
+        "filePath": "src/patterns/paper-doll/paper-doll.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaperDollProps",
+              "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+              }
+            ]
+          },
+          "cls": {
+            "name": "cls",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaperDollProps",
+              "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaperDollProps",
+              "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": true,
+            "type": {
+              "name": "DollSlot[]",
+              "element": {
+                "name": "DollSlot"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaperDollProps",
+              "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+              }
+            ]
+          },
+          "right": {
+            "name": "right",
+            "required": true,
+            "type": {
+              "name": "DollSlot[]",
+              "element": {
+                "name": "DollSlot"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaperDollProps",
+              "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/paper-doll/paper-doll.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cls": {
+          "name": "cls",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "DollSlot[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DollSlot"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "DollSlot[]"
+            }
+          }
+        },
+        "right": {
+          "name": "right",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "DollSlot[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DollSlot"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "DollSlot[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "components": {
+    "screens-вход": {
+      "id": "screens-вход",
+      "name": "LoginScreen",
+      "path": "./src/screens/login/login-screen.stories.tsx",
+      "import": "import { LoginScreen } from './login-screen';",
+      "stories": {
+        "screens-вход--full": {
+          "id": "screens-вход--full",
+          "name": "Full",
+          "snippet": "const Full = () => <LoginScreen />;",
+          "template": [
+            "const Full = () => <LoginScreen",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-вход--wrong-password": {
+          "id": "screens-вход--wrong-password",
+          "name": "Wrong Password",
+          "snippet": "const WrongPassword = () => <LoginScreen error=\"Неверное имя или пароль.\" />;",
+          "template": [
+            "const WrongPassword = () => <LoginScreen",
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": " error=\"Неверное имя или пароль.\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "error"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-вход--pending": {
+          "id": "screens-вход--pending",
+          "name": "Pending",
+          "snippet": "const Pending = () => <LoginScreen pending />;",
+          "template": [
+            "const Pending = () => <LoginScreen",
+            {
+              "kind": "attr",
+              "arg": "pending",
+              "text": " pending",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pending"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

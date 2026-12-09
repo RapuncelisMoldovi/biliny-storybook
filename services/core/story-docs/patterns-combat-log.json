@@ -1,0 +1,77 @@
+{
+  "components": {
+    "patterns-combat-log": {
+      "id": "patterns-combat-log",
+      "name": "CombatLog",
+      "path": "./src/patterns/combat-log/combat-log.stories.tsx",
+      "import": "import { CombatLog } from './combat-log';\nimport { logLines } from '../../fixtures';",
+      "stories": {
+        "patterns-combat-log--default": {
+          "id": "patterns-combat-log--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <CombatLog\n    lines={logLines}\n    advice=\"После Вцепиться враг отдыхает раунд — бей уязвимым умением.\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <CombatLog",
+            {
+              "kind": "attr",
+              "arg": "lines",
+              "text": "\n    lines={logLines}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "advice",
+              "text": "\n    advice=\"После Вцепиться враг отдыхает раунд — бей уязвимым умением.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lines",
+                "advice"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-combat-log--empty": {
+          "id": "patterns-combat-log--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <CombatLog\n    lines={[]}\n    advice=\"После Вцепиться враг отдыхает раунд — бей уязвимым умением.\"\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <CombatLog",
+            {
+              "kind": "attr",
+              "arg": "lines",
+              "text": "\n    lines={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "advice",
+              "text": "\n    advice=\"После Вцепиться враг отдыхает раунд — бей уязвимым умением.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lines",
+                "advice"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

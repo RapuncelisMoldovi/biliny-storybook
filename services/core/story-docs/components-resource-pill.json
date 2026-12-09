@@ -1,0 +1,85 @@
+{
+  "components": {
+    "components-resource-pill": {
+      "id": "components-resource-pill",
+      "name": "ResourcePill",
+      "path": "./src/components/resource-pill/resource-pill.stories.tsx",
+      "import": "import { Bar } from '../bar/bar';\nimport { ResourcePill } from './resource-pill';",
+      "stories": {
+        "components-resource-pill--silver": {
+          "id": "components-resource-pill--silver",
+          "name": "Silver",
+          "snippet": "const Silver = () => <ResourcePill label=\"Сребро\" value=\"2 зл 50 ср\" />;",
+          "template": [
+            "const Silver = () => <ResourcePill",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Сребро\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"2 зл 50 ср\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-resource-pill--forces": {
+          "id": "components-resource-pill--forces",
+          "name": "Forces",
+          "snippet": "const Forces = () => (\n  <ResourcePill label=\"Силы\" value=\"14/20\">\n    <span style={{ width: 110 }}>\n      <Bar kind=\"forces\" value={14} max={20} label=\"Силы 14 из 20\" />\n    </span>\n  </ResourcePill>\n);",
+          "template": [
+            "const Forces = () => (\n  <ResourcePill label=\"Силы\" value=\"14/20\">\n    <span style={{ width: 110 }}>\n      <Bar kind=\"forces\" value={14} max={20} label=\"Силы 14 из 20\" />\n    </span>\n  </ResourcePill>\n);"
+          ]
+        },
+        "components-resource-pill--level": {
+          "id": "components-resource-pill--level",
+          "name": "Level",
+          "snippet": "const Level = () => <ResourcePill label=\"ур.\" value=\"5\" />;",
+          "template": [
+            "const Level = () => <ResourcePill",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"ур.\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"5\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

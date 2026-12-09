@@ -1,0 +1,109 @@
+{
+  "components": {
+    "patterns-bag-grid": {
+      "id": "patterns-bag-grid",
+      "name": "BagGrid",
+      "path": "./src/patterns/bag-grid/bag-grid.stories.tsx",
+      "import": "import { BagGrid } from './bag-grid';\nimport { bagItems } from '../../fixtures';",
+      "stories": {
+        "patterns-bag-grid--full": {
+          "id": "patterns-bag-grid--full",
+          "name": "Full",
+          "snippet": "const Full = () => <BagGrid items={bagItems} filter=\"all\" />;",
+          "template": [
+            "const Full = () => <BagGrid",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={bagItems}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"all\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "filter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-bag-grid--filtered": {
+          "id": "patterns-bag-grid--filtered",
+          "name": "Filtered",
+          "snippet": "const Filtered = () => <BagGrid items={bagItems} filter=\"weapon\" />;",
+          "template": [
+            "const Filtered = () => <BagGrid",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={bagItems}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"weapon\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "filter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-bag-grid--empty": {
+          "id": "patterns-bag-grid--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <BagGrid items={[]} filter=\"all\" />;",
+          "template": [
+            "const Empty = () => <BagGrid",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"all\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "filter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,124 @@
+{
+  "components": {
+    "components-stepper": {
+      "id": "components-stepper",
+      "name": "Stepper",
+      "path": "./src/components/stepper/stepper.stories.tsx",
+      "import": "import { Stepper } from './stepper';",
+      "stories": {
+        "components-stepper--add": {
+          "id": "components-stepper--add",
+          "name": "Add",
+          "snippet": "const Add = () => <Stepper sign=\"+\" label=\"Добавить Силу\" />;",
+          "template": [
+            "const Add = () => <Stepper",
+            {
+              "kind": "attr",
+              "arg": "sign",
+              "text": " sign=\"+\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Добавить Силу\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sign",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-stepper--remove": {
+          "id": "components-stepper--remove",
+          "name": "Remove",
+          "snippet": "const Remove = () => <Stepper sign=\"−\" label=\"Убрать Силу\" />;",
+          "template": [
+            "const Remove = () => <Stepper",
+            {
+              "kind": "attr",
+              "arg": "sign",
+              "text": " sign=\"−\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Убрать Силу\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sign",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-stepper--at-limit": {
+          "id": "components-stepper--at-limit",
+          "name": "At Limit",
+          "snippet": "const AtLimit = () => (\n  <Stepper sign=\"+\" label=\"Добавить Силу — достигнут предел\" disabled />\n);",
+          "template": [
+            "const AtLimit = () => (\n  <Stepper",
+            {
+              "kind": "attr",
+              "arg": "sign",
+              "text": " sign=\"+\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Добавить Силу — достигнут предел\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sign",
+                "label",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-stepper--pair": {
+          "id": "components-stepper--pair",
+          "name": "Pair",
+          "snippet": "const Pair = () => (\n  <div className=\"sb-row\" style={{ gap: 8 }}>\n    <Stepper sign=\"−\" label=\"Убрать Силу\" />\n    <Stepper sign=\"+\" label=\"Добавить Силу\" />\n    <Stepper sign=\"+\" label=\"Добавить Силу — достигнут предел\" disabled />\n  </div>\n);",
+          "template": [
+            "const Pair = () => (\n  <div className=\"sb-row\" style={{ gap: 8 }}>\n    <Stepper sign=\"−\" label=\"Убрать Силу\" />\n    <Stepper sign=\"+\" label=\"Добавить Силу\" />\n    <Stepper sign=\"+\" label=\"Добавить Силу — достигнут предел\" disabled />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

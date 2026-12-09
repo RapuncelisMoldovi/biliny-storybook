@@ -1,0 +1,18 @@
+{
+  "components": {
+    "screens-доска-вылазок": {
+      "id": "screens-доска-вылазок",
+      "path": "./src/screens/expedition-board/expedition-board-screen.stories.tsx",
+      "name": "ExpeditionBoardScreen",
+      "description": "«Доска вылазок»: where the session actually happens.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ExpeditionBoardScreen",
+        "exportName": "ExpeditionBoardScreen",
+        "filePath": "src/screens/expedition-board/expedition-board-screen.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

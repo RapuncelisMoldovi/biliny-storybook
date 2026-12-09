@@ -1,0 +1,36 @@
+{
+  "components": {
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "Typography",
+      "path": "./src/foundations/typography.stories.tsx",
+      "stories": {
+        "foundations-typography--scale": {
+          "id": "foundations-typography--scale",
+          "name": "Scale",
+          "snippet": "const Scale = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <div>\n      <p className=\"cap\">Имя экрана · Georgia 26–28 / 700</p>\n      <p style={{ fontFamily: \"var(--serif)\", fontSize: 28, fontWeight: 700 }}>Заброшенная весь</p>\n    </div>\n    <div>\n      <p className=\"cap\">Заголовок блока · Georgia 14 / 700</p>\n      <p style={{ fontFamily: \"var(--serif)\", fontSize: 14, fontWeight: 700, letterSpacing: \"0.06em\", color: \"var(--gold-bright)\" }}>\n        ХАРАКТЕРИСТИКИ\n      </p>\n    </div>\n    <div>\n      <p className=\"cap\">Основной текст · Arial 14 / 400</p>\n      <p>Упырь вцепился — кровотечение. Следующий раунд он отдыхает.</p>\n    </div>\n    <div>\n      <p className=\"cap\">Значение · Georgia 16 / 700</p>\n      <p style={{ fontFamily: \"var(--serif)\", fontSize: 16, fontWeight: 700 }}>38 / 80</p>\n    </div>\n    <div>\n      <p className=\"cap\">Второстепенное · Arial 12 / 400</p>\n      <p className=\"muted\">ур. 2 · нежить · привычка: вцепиться</p>\n    </div>\n    <div>\n      <p className=\"cap\">Журнал · Consolas 12 / 400</p>\n      <p style={{ fontFamily: \"var(--mono)\", fontSize: 12, color: \"var(--muted)\" }}>Р3 · Упырь вцепился — кровотечение.</p>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Scale = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <div>\n      <p className=\"cap\">Имя экрана · Georgia 26–28 / 700</p>\n      <p style={{ fontFamily: \"var(--serif)\", fontSize: 28, fontWeight: 700 }}>Заброшенная весь</p>\n    </div>\n    <div>\n      <p className=\"cap\">Заголовок блока · Georgia 14 / 700</p>\n      <p style={{ fontFamily: \"var(--serif)\", fontSize: 14, fontWeight: 700, letterSpacing: \"0.06em\", color: \"var(--gold-bright)\" }}>\n        ХАРАКТЕРИСТИКИ\n      </p>\n    </div>\n    <div>\n      <p className=\"cap\">Основной текст · Arial 14 / 400</p>\n      <p>Упырь вцепился — кровотечение. Следующий раунд он отдыхает.</p>\n    </div>\n    <div>\n      <p className=\"cap\">Значение · Georgia 16 / 700</p>\n      <p style={{ fontFamily: \"var(--serif)\", fontSize: 16, fontWeight: 700 }}>38 / 80</p>\n    </div>\n    <div>\n      <p className=\"cap\">Второстепенное · Arial 12 / 400</p>\n      <p className=\"muted\">ур. 2 · нежить · привычка: вцепиться</p>\n    </div>\n    <div>\n      <p className=\"cap\">Журнал · Consolas 12 / 400</p>\n      <p style={{ fontFamily: \"var(--mono)\", fontSize: 12, color: \"var(--muted)\" }}>Р3 · Упырь вцепился — кровотечение.</p>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "foundations-typography--numbers": {
+          "id": "foundations-typography--numbers",
+          "name": "Numbers",
+          "snippet": "const Numbers = () => (\n  <div className=\"sb-col\" style={{ gap: 4 }}>\n    <p className=\"muted\">Табличные цифры не дёргаются, когда значение меняется:</p>\n    <div className=\"sb-row\" style={{ gap: 24 }}>\n      <span className=\"num\" style={{ fontFamily: \"var(--serif)\", fontSize: 16 }}>\n        1 111 / 1 130\n      </span>\n      <span style={{ fontFamily: \"var(--serif)\", fontSize: 16 }}>1 111 / 1 130</span>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Numbers = () => (\n  <div className=\"sb-col\" style={{ gap: 4 }}>\n    <p className=\"muted\">Табличные цифры не дёргаются, когда значение меняется:</p>\n    <div className=\"sb-row\" style={{ gap: 24 }}>\n      <span className=\"num\" style={{ fontFamily: \"var(--serif)\", fontSize: 16 }}>\n        1 111 / 1 130\n      </span>\n      <span style={{ fontFamily: \"var(--serif)\", fontSize: 16 }}>1 111 / 1 130</span>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "foundations-typography--case-rules": {
+          "id": "foundations-typography--case-rules",
+          "name": "Case Rules",
+          "snippet": "const CaseRules = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <p>Подписи и кнопки — строчными: «Меч железный», «Идти · 1 сила».</p>\n    <p className=\"cap\">Капс — только для рубрик: «МЕШОК», «ХАРАКТЕРИСТИКИ», «ПРОИЗВОДНЫЕ».</p>\n    <p className=\"dim\">Трекинг 0 для строчных; до .06em только на капсе.</p>\n  </div>\n);",
+          "template": [
+            "const CaseRules = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <p>Подписи и кнопки — строчными: «Меч железный», «Идти · 1 сила».</p>\n    <p className=\"cap\">Капс — только для рубрик: «МЕШОК», «ХАРАКТЕРИСТИКИ», «ПРОИЗВОДНЫЕ».</p>\n    <p className=\"dim\">Трекинг 0 для строчных; до .06em только на капсе.</p>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

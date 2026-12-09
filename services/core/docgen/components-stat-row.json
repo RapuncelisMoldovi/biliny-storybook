@@ -1,0 +1,218 @@
+{
+  "components": {
+    "components-stat-row": {
+      "id": "components-stat-row",
+      "path": "./src/components/stat-row/stat-row.stories.tsx",
+      "name": "StatRow",
+      "description": "44 px tall: name 88, description flexible, profile right, value 28, plus 28.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatRow",
+        "exportName": "StatRow",
+        "filePath": "src/components/stat-row/stat-row.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "«Сила», «Ловкость» — sentence case.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "One line on what the stat does; it fills the empty middle of the row.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          },
+          "profile": {
+            "name": "profile",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class profile the stat belongs to: «Ратник».",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          },
+          "onAdd": {
+            "name": "onAdd",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called with no arguments; the server decides the result.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          },
+          "maxed": {
+            "name": "maxed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "True when points are exhausted or the stat is capped.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "StatRowProps",
+              "fileName": "src/components/stat-row/stat-row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stat-row/stat-row.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "«Сила», «Ловкость» — sentence case.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "One line on what the stat does; it fills the empty middle of the row.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "profile": {
+          "name": "profile",
+          "description": "Class profile the stat belongs to: «Ратник».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onAdd": {
+          "name": "onAdd",
+          "description": "Called with no arguments; the server decides the result.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "maxed": {
+          "name": "maxed",
+          "description": "True when points are exhausted or the stat is capped.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

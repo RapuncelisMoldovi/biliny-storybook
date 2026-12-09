@@ -1,0 +1,475 @@
+{
+  "v": 1,
+  "components": {
+    "components-art-slot": {
+      "id": "components-art-slot",
+      "name": "ArtSlot",
+      "description": "A placeholder with the slot id and the real size, so layout is wrong on purpose\nrather than by accident. The toolbar can outline every slot and print its id.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-art-slot.json#/components/components-art-slot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-art-slot.json#/components/components-art-slot"
+      }
+    },
+    "components-back-link": {
+      "id": "components-back-link",
+      "name": "BackLink",
+      "description": "Back is a link, not a button: Ctrl-click and middle-click keep working.\nIt lives in the top bar, leading edge, 36×36, and returns exactly one level.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-back-link.json#/components/components-back-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-back-link.json#/components/components-back-link"
+      }
+    },
+    "components-bag-cell": {
+      "id": "components-bag-cell",
+      "name": "BagCell",
+      "description": "44 px square with an 8 px gutter. Filled cells carry a category dot and a rarity tint.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-bag-cell.json#/components/components-bag-cell"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-bag-cell.json#/components/components-bag-cell"
+      }
+    },
+    "components-bar": {
+      "id": "components-bar",
+      "name": "Bar",
+      "description": "A 10 px track with a 5 px radius. Presentational: the caller owns the numbers.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-bar.json#/components/components-bar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-bar.json#/components/components-bar"
+      }
+    },
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-button.json#/components/components-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-button.json#/components/components-button"
+      }
+    },
+    "components-chip": {
+      "id": "components-chip",
+      "name": "Chip",
+      "description": "A pill of status text: radius 999, padding 4 12, 12 px.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-chip.json#/components/components-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-chip.json#/components/components-chip"
+      }
+    },
+    "components-equipment-slot": {
+      "id": "components-equipment-slot",
+      "name": "EquipmentSlot",
+      "description": "56 px square on an 84 px step with the caption 4 px below. Rarity changes the border\ncolour and the 8 px shape badge; the item's name lives in the accessible name.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-equipment-slot.json#/components/components-equipment-slot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-equipment-slot.json#/components/components-equipment-slot"
+      }
+    },
+    "components-filter-chip": {
+      "id": "components-filter-chip",
+      "name": "FilterChip",
+      "description": "A bag category filter: 12 px text, radius 999, gold when active.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-filter-chip.json#/components/components-filter-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-filter-chip.json#/components/components-filter-chip"
+      }
+    },
+    "components-item-card": {
+      "id": "components-item-card",
+      "name": "ItemCard",
+      "description": "The item tooltip: 216 px wide, 2 px rarity border, anchored and clamped by its host.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-item-card.json#/components/components-item-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-item-card.json#/components/components-item-card"
+      }
+    },
+    "components-log-line": {
+      "id": "components-log-line",
+      "name": "LogLine",
+      "description": "One combat log line: 12 px mono, numbers bold, the tone changes the colour.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-log-line.json#/components/components-log-line"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-log-line.json#/components/components-log-line"
+      }
+    },
+    "components-panel": {
+      "id": "components-panel",
+      "name": "Panel",
+      "description": "The base surface: `--panel` fill, 1 px `--line`, radius 8. No padding by default.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-panel.json#/components/components-panel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-panel.json#/components/components-panel"
+      }
+    },
+    "components-rarity-badge": {
+      "id": "components-rarity-badge",
+      "name": "RarityBadge",
+      "description": "Shape carries the tier: outline square, filled square, diamond, ringed diamond,\nglowing diamond, diamond with an inner dot. Colour alone is never the signal.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-rarity-badge.json#/components/components-rarity-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-rarity-badge.json#/components/components-rarity-badge"
+      }
+    },
+    "components-resource-pill": {
+      "id": "components-resource-pill",
+      "name": "ResourcePill",
+      "description": "A compact header readout: label, optional bar, value.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-resource-pill.json#/components/components-resource-pill"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-resource-pill.json#/components/components-resource-pill"
+      }
+    },
+    "components-stat-row": {
+      "id": "components-stat-row",
+      "name": "StatRow",
+      "description": "44 px tall: name 88, description flexible, profile right, value 28, plus 28.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-stat-row.json#/components/components-stat-row"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-stat-row.json#/components/components-stat-row"
+      }
+    },
+    "components-stepper": {
+      "id": "components-stepper",
+      "name": "Stepper",
+      "description": "A 28 px square. One click, one point; disabled at the bounds.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-stepper.json#/components/components-stepper"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-stepper.json#/components/components-stepper"
+      }
+    },
+    "foundations-color": {
+      "id": "foundations-color",
+      "name": "Color",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-color.json#/components/foundations-color"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-color.json#/components/foundations-color"
+      }
+    },
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "name": "Icons",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-icons.json#/components/foundations-icons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-icons.json#/components/foundations-icons"
+      }
+    },
+    "foundations-motion": {
+      "id": "foundations-motion",
+      "name": "Motion",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-motion.json#/components/foundations-motion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-motion.json#/components/foundations-motion"
+      }
+    },
+    "foundations-rarity": {
+      "id": "foundations-rarity",
+      "name": "Rarity",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-rarity.json#/components/foundations-rarity"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-rarity.json#/components/foundations-rarity"
+      }
+    },
+    "foundations-spacing": {
+      "id": "foundations-spacing",
+      "name": "Spacing",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-spacing.json#/components/foundations-spacing"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-spacing.json#/components/foundations-spacing"
+      }
+    },
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-typography.json#/components/foundations-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-typography.json#/components/foundations-typography"
+      }
+    },
+    "patterns-action-bar": {
+      "id": "patterns-action-bar",
+      "name": "ActionBar",
+      "description": "The 88 px footer. Combat carries eleven actions; travel carries a hint and one action.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-action-bar.json#/components/patterns-action-bar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-action-bar.json#/components/patterns-action-bar"
+      }
+    },
+    "patterns-bag-grid": {
+      "id": "patterns-bag-grid",
+      "name": "BagGrid",
+      "description": "42 cells, 14 per row, 44 px with an 8 px gutter, and the category filters above.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-bag-grid.json#/components/patterns-bag-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-bag-grid.json#/components/patterns-bag-grid"
+      }
+    },
+    "patterns-combat-log": {
+      "id": "patterns-combat-log",
+      "name": "CombatLog",
+      "description": "The right rail: the last three rounds, then one line of advice.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-combat-log.json#/components/patterns-combat-log"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-combat-log.json#/components/patterns-combat-log"
+      }
+    },
+    "patterns-enemy-card": {
+      "id": "patterns-enemy-card",
+      "name": "EnemyCard",
+      "description": "Enemy identity, health, the round counter and the habit cycle.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-enemy-card.json#/components/patterns-enemy-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-enemy-card.json#/components/patterns-enemy-card"
+      }
+    },
+    "patterns-hero-rail": {
+      "id": "patterns-hero-rail",
+      "name": "HeroRail",
+      "description": "The left rail: portrait, name, two bars, statuses, prayers. 320 px, never wider.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-hero-rail.json#/components/patterns-hero-rail"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-hero-rail.json#/components/patterns-hero-rail"
+      }
+    },
+    "patterns-merchant-offer": {
+      "id": "patterns-merchant-offer",
+      "name": "MerchantOffer",
+      "description": "One row of the merchant's stock. The price is silver; the button says what is missing.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-merchant-offer.json#/components/patterns-merchant-offer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-merchant-offer.json#/components/patterns-merchant-offer"
+      }
+    },
+    "patterns-pantheon-card": {
+      "id": "patterns-pantheon-card",
+      "name": "PantheonCard",
+      "description": "One patron on the Капище screen: name, boon, the two prayers and the state.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-pantheon-card.json#/components/patterns-pantheon-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-pantheon-card.json#/components/patterns-pantheon-card"
+      }
+    },
+    "patterns-paper-doll": {
+      "id": "patterns-paper-doll",
+      "name": "PaperDoll",
+      "description": "Ten slots around a 232×300 portrait. The caption sits 4 px under each slot.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-paper-doll.json#/components/patterns-paper-doll"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-paper-doll.json#/components/patterns-paper-doll"
+      }
+    },
+    "patterns-results-summary": {
+      "id": "patterns-results-summary",
+      "name": "ResultsSummary",
+      "description": "What the expedition paid out: experience, silver, loot and the next step.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-results-summary.json#/components/patterns-results-summary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-results-summary.json#/components/patterns-results-summary"
+      }
+    },
+    "patterns-stat-block": {
+      "id": "patterns-stat-block",
+      "name": "StatBlock",
+      "description": "Five stats, their derived values and the respec control that sits at the bottom edge.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-stat-block.json#/components/patterns-stat-block"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-stat-block.json#/components/patterns-stat-block"
+      }
+    },
+    "patterns-top-bar": {
+      "id": "patterns-top-bar",
+      "name": "TopBar",
+      "description": "The 56 px header: region, place, then forces, silver and level, right-aligned.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-top-bar.json#/components/patterns-top-bar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-top-bar.json#/components/patterns-top-bar"
+      }
+    },
+    "screens-сотворение-героя": {
+      "id": "screens-сотворение-героя",
+      "name": "CharacterCreationScreen",
+      "description": "«Сотворение героя»: four classes, then a name.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-32cf9fcbf6d9ca7e.json#/components/screens-сотворение-героя"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-32cf9fcbf6d9ca7e.json#/components/screens-сотворение-героя"
+      }
+    },
+    "screens-бой": {
+      "id": "screens-бой",
+      "name": "CombatScreen",
+      "description": "«Бой»: art band, rail, enemy card, log, eleven actions.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-081a1859149d3a5e.json#/components/screens-бой"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-081a1859149d3a5e.json#/components/screens-бой"
+      }
+    },
+    "screens-доска-вылазок": {
+      "id": "screens-доска-вылазок",
+      "name": "ExpeditionBoardScreen",
+      "description": "«Доска вылазок»: where the session actually happens.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-ab85ad6c9e2555fb.json#/components/screens-доска-вылазок"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-ab85ad6c9e2555fb.json#/components/screens-доска-вылазок"
+      }
+    },
+    "screens-герой": {
+      "id": "screens-герой",
+      "name": "HeroScreen",
+      "description": "«Герой»: paper doll and bag on the left, stats and the item card on the right.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-a0ca44a2f7b3e8e9.json#/components/screens-герой"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-a0ca44a2f7b3e8e9.json#/components/screens-герой"
+      }
+    },
+    "screens-вход": {
+      "id": "screens-вход",
+      "name": "LoginScreen",
+      "description": "«Вход»: one form, one action, one link to registration.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-54b6237ebf22373f.json#/components/screens-вход"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-54b6237ebf22373f.json#/components/screens-вход"
+      }
+    },
+    "screens-торговец": {
+      "id": "screens-торговец",
+      "name": "MerchantScreen",
+      "description": "«Торговец»: stock, prices, and a button that says why it is blocked.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-95554cdf1b646a3e.json#/components/screens-торговец"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-95554cdf1b646a3e.json#/components/screens-торговец"
+      }
+    },
+    "screens-острог": {
+      "id": "screens-острог",
+      "name": "OstrogScreen",
+      "description": "«Острог»: the only safe screen, and the hub every session starts from.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-3b39b3011824f478.json#/components/screens-острог"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-3b39b3011824f478.json#/components/screens-острог"
+      }
+    },
+    "screens-капище": {
+      "id": "screens-капище",
+      "name": "PantheonScreen",
+      "description": "«Капище»: patrons, their boons and the two prayers each grants.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-bf9f6516f2a4d037.json#/components/screens-капище"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-bf9f6516f2a4d037.json#/components/screens-капище"
+      }
+    },
+    "screens-регистрация": {
+      "id": "screens-регистрация",
+      "name": "RegisterScreen",
+      "description": "«Регистрация»: nickname and password, then character creation.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-3fefbb457114cfe6.json#/components/screens-регистрация"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-3fefbb457114cfe6.json#/components/screens-регистрация"
+      }
+    },
+    "screens-итоги": {
+      "id": "screens-итоги",
+      "name": "ResultsScreen",
+      "description": "«Итоги»: what the expedition paid out, and one way forward.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-1c079084df114c37.json#/components/screens-итоги"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-1c079084df114c37.json#/components/screens-итоги"
+      }
+    },
+    "screens-путешествие": {
+      "id": "screens-путешествие",
+      "name": "TravelScreen",
+      "description": "«Путешествие»: the root screen. Rail, map, one action.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-13c518b3a17fc5c0.json#/components/screens-путешествие"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-13c518b3a17fc5c0.json#/components/screens-путешествие"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

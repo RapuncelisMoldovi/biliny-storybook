@@ -1,0 +1,212 @@
+{
+  "components": {
+    "components-item-card": {
+      "id": "components-item-card",
+      "path": "./src/components/item-card/item-card.stories.tsx",
+      "name": "ItemCard",
+      "description": "The item tooltip: 216 px wide, 2 px rarity border, anchored and clamped by its host.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ItemCard",
+        "exportName": "ItemCard",
+        "filePath": "src/components/item-card/item-card.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemCardProps",
+              "fileName": "src/components/item-card/item-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/item-card/item-card.tsx"
+              }
+            ]
+          },
+          "rarity": {
+            "name": "rarity",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+              "value": [
+                {
+                  "value": "\"common\""
+                },
+                {
+                  "value": "\"solid\""
+                },
+                {
+                  "value": "\"rare\""
+                },
+                {
+                  "value": "\"epic\""
+                },
+                {
+                  "value": "\"legendary\""
+                },
+                {
+                  "value": "\"divine\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemCardProps",
+              "fileName": "src/components/item-card/item-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/item-card/item-card.tsx"
+              }
+            ]
+          },
+          "meta": {
+            "name": "meta",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Slot and level line: «Оружие · ур. 1».",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemCardProps",
+              "fileName": "src/components/item-card/item-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/item-card/item-card.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemCardProps",
+              "fileName": "src/components/item-card/item-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/item-card/item-card.tsx"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Action buttons; the card itself never acts.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ItemCardProps",
+              "fileName": "src/components/item-card/item-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/item-card/item-card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rarity": {
+          "name": "rarity",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+            "name": "enum",
+            "value": [
+              "common",
+              "solid",
+              "rare",
+              "epic",
+              "legendary",
+              "divine"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\""
+            }
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "description": "Slot and level line: «Оружие · ур. 1».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "Action buttons; the card itself never acts.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "components": {
+    "screens-торговец": {
+      "id": "screens-торговец",
+      "name": "MerchantScreen",
+      "path": "./src/screens/merchant/merchant-screen.stories.tsx",
+      "import": "import { MerchantScreen } from './merchant-screen';",
+      "stories": {
+        "screens-торговец--full": {
+          "id": "screens-торговец--full",
+          "name": "Full",
+          "snippet": "const Full = () => <MerchantScreen />;",
+          "template": [
+            "const Full = () => <MerchantScreen",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

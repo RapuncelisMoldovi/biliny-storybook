@@ -1,0 +1,28 @@
+{
+  "components": {
+    "foundations-motion": {
+      "id": "foundations-motion",
+      "name": "Motion",
+      "path": "./src/foundations/motion.stories.tsx",
+      "stories": {
+        "foundations-motion--durations": {
+          "id": "foundations-motion--durations",
+          "name": "Durations",
+          "snippet": "const Durations = () => (\n  <div className=\"sb-col\" style={{ gap: 12 }}>\n    {box(\"Наведение\", 120)}\n    {box(\"Нажатие\", 80)}\n    <style>{`\n        .motion-demo {\n          display: inline-flex;\n          align-items: center;\n          justify-content: center;\n          width: 160px;\n          height: 44px;\n          border: 1px solid var(--border);\n          border-radius: 6px;\n          background: var(--panel-2);\n          transition-property: background-color, border-color;\n        }\n        .motion-demo:hover { background: var(--hover); border-color: var(--hover-border); }\n      `}</style>\n  </div>\n);",
+          "template": [
+            "const Durations = () => (\n  <div className=\"sb-col\" style={{ gap: 12 }}>\n    {box(\"Наведение\", 120)}\n    {box(\"Нажатие\", 80)}\n    <style>{`\n        .motion-demo {\n          display: inline-flex;\n          align-items: center;\n          justify-content: center;\n          width: 160px;\n          height: 44px;\n          border: 1px solid var(--border);\n          border-radius: 6px;\n          background: var(--panel-2);\n          transition-property: background-color, border-color;\n        }\n        .motion-demo:hover { background: var(--hover); border-color: var(--hover-border); }\n      `}</style>\n  </div>\n);"
+          ]
+        },
+        "foundations-motion--reduced-motion": {
+          "id": "foundations-motion--reduced-motion",
+          "name": "Reduced Motion",
+          "snippet": "const ReducedMotion = () => (\n  <div className=\"sb-root\" data-motion=\"reduced\">\n    <div className=\"sb-col\" style={{ gap: 8 }}>\n      <p>В этом режиме все переходы и анимации выключены.</p>\n      <p className=\"dim\" style={{ fontSize: 12 }}>\n        Проверь переключателем «Motion» в панели инструментов: кнопки, тултипы и журнал должны остаться читаемыми.\n      </p>\n    </div>\n  </div>\n);",
+          "template": [
+            "const ReducedMotion = () => (\n  <div className=\"sb-root\" data-motion=\"reduced\">\n    <div className=\"sb-col\" style={{ gap: 8 }}>\n      <p>В этом режиме все переходы и анимации выключены.</p>\n      <p className=\"dim\" style={{ fontSize: 12 }}>\n        Проверь переключателем «Motion» в панели инструментов: кнопки, тултипы и журнал должны остаться читаемыми.\n      </p>\n    </div>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

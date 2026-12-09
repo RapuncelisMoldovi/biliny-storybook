@@ -1,0 +1,144 @@
+{
+  "components": {
+    "patterns-pantheon-card": {
+      "id": "patterns-pantheon-card",
+      "name": "PantheonCard",
+      "path": "./src/patterns/pantheon-card/pantheon-card.stories.tsx",
+      "import": "import { PantheonCard } from './pantheon-card';",
+      "stories": {
+        "patterns-pantheon-card--available": {
+          "id": "patterns-pantheon-card--available",
+          "name": "Available",
+          "snippet": "const Available = () => (\n  <PantheonCard\n    god=\"Перун\"\n    boon=\"Громовой удар: критический удар бьёт второго врага молнией.\"\n    prayers={[\"Пряжа\", \"Сглаз\"]}\n  />\n);",
+          "template": [
+            "const Available = () => (\n  <PantheonCard",
+            {
+              "kind": "attr",
+              "arg": "god",
+              "text": "\n    god=\"Перун\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "boon",
+              "text": "\n    boon=\"Громовой удар: критический удар бьёт второго врага молнией.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prayers",
+              "text": "\n    prayers={[\"Пряжа\", \"Сглаз\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "god",
+                "boon",
+                "prayers"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-pantheon-card--selected": {
+          "id": "patterns-pantheon-card--selected",
+          "name": "Selected",
+          "snippet": "const Selected = () => (\n  <PantheonCard\n    god=\"Перун\"\n    boon=\"Громовой удар: критический удар бьёт второго врага молнией.\"\n    prayers={[\"Пряжа\", \"Сглаз\"]}\n    selected\n  />\n);",
+          "template": [
+            "const Selected = () => (\n  <PantheonCard",
+            {
+              "kind": "attr",
+              "arg": "god",
+              "text": "\n    god=\"Перун\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "boon",
+              "text": "\n    boon=\"Громовой удар: критический удар бьёт второго врага молнией.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prayers",
+              "text": "\n    prayers={[\"Пряжа\", \"Сглаз\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    selected",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "god",
+                "boon",
+                "prayers",
+                "selected"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-pantheon-card--locked": {
+          "id": "patterns-pantheon-card--locked",
+          "name": "Locked",
+          "snippet": "const Locked = () => (\n  <PantheonCard\n    god=\"Велес\"\n    boon=\"Скрытый путь: первый раунд боя враг тебя не замечает.\"\n    prayers={[\"Пряжа\", \"Сглаз\"]}\n    locked\n  />\n);",
+          "template": [
+            "const Locked = () => (\n  <PantheonCard",
+            {
+              "kind": "attr",
+              "arg": "god",
+              "text": "\n    god=\"Велес\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "boon",
+              "text": "\n    boon=\"Скрытый путь: первый раунд боя враг тебя не замечает.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prayers",
+              "text": "\n    prayers={[\"Пряжа\", \"Сглаз\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locked",
+              "text": "\n    locked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "god",
+                "boon",
+                "prayers",
+                "locked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

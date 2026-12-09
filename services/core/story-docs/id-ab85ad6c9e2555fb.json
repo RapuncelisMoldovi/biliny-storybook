@@ -1,0 +1,30 @@
+{
+  "components": {
+    "screens-доска-вылазок": {
+      "id": "screens-доска-вылазок",
+      "name": "ExpeditionBoardScreen",
+      "path": "./src/screens/expedition-board/expedition-board-screen.stories.tsx",
+      "import": "import { ExpeditionBoardScreen } from './expedition-board-screen';",
+      "stories": {
+        "screens-доска-вылазок--full": {
+          "id": "screens-доска-вылазок--full",
+          "name": "Full",
+          "snippet": "const Full = () => <ExpeditionBoardScreen />;",
+          "template": [
+            "const Full = () => <ExpeditionBoardScreen",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

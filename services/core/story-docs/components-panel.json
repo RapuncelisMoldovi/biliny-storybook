@@ -1,0 +1,93 @@
+{
+  "components": {
+    "components-panel": {
+      "id": "components-panel",
+      "name": "Panel",
+      "path": "./src/components/panel/panel.stories.tsx",
+      "import": "import { Panel } from './panel';",
+      "stories": {
+        "components-panel--default": {
+          "id": "components-panel--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div style={{ width: 320 }}><Panel label=\"Панель\">Содержимое панели</Panel></div>;",
+          "template": [
+            "const Default = () => <div style={{ width: 320 }}><Panel",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Панель\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Содержимое панели"
+            },
+            "</Panel></div>;"
+          ]
+        },
+        "components-panel--padded": {
+          "id": "components-panel--padded",
+          "name": "Padded",
+          "snippet": "const Padded = () => <div style={{ width: 320 }}><Panel\n  label=\"Панель\"\n  className=\"panel--padded\"\n>\n  Содержимое панели\n</Panel></div>;",
+          "template": [
+            "const Padded = () => <div style={{ width: 320 }}><Panel",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Панель\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className=\"panel--padded\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "className",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Содержимое панели",
+              "space": "\n  "
+            },
+            "\n</Panel></div>;"
+          ]
+        },
+        "components-panel--nested": {
+          "id": "components-panel--nested",
+          "name": "Nested",
+          "snippet": "const Nested = () => (\n  <div style={{ width: 320 }}>\n    <Panel className=\"panel--padded\" label=\"Внешняя\">\n      <p className=\"cap\">Журнал</p>\n      <Panel className=\"panel--padded\" label=\"Внутренняя\">\n        <span className=\"muted\">Вложенная панель не меняет границу</span>\n      </Panel>\n    </Panel>\n  </div>\n);",
+          "template": [
+            "const Nested = () => (\n  <div style={{ width: 320 }}>\n    <Panel className=\"panel--padded\" label=\"Внешняя\">\n      <p className=\"cap\">Журнал</p>\n      <Panel className=\"panel--padded\" label=\"Внутренняя\">\n        <span className=\"muted\">Вложенная панель не меняет границу</span>\n      </Panel>\n    </Panel>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

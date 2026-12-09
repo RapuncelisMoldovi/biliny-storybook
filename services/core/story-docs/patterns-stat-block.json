@@ -1,0 +1,84 @@
+{
+  "components": {
+    "patterns-stat-block": {
+      "id": "patterns-stat-block",
+      "name": "StatBlock",
+      "path": "./src/patterns/stat-block/stat-block.stories.tsx",
+      "import": "import { StatBlock } from './stat-block';\nimport { stats, derived } from '../../fixtures';",
+      "stories": {
+        "patterns-stat-block--default": {
+          "id": "patterns-stat-block--default",
+          "name": "Default",
+          "snippet": "const Default = () => <StatBlock stats={stats} derived={derived} />;",
+          "template": [
+            "const Default = () => <StatBlock",
+            {
+              "kind": "attr",
+              "arg": "stats",
+              "text": " stats={stats}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "derived",
+              "text": " derived={derived}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stats",
+                "derived"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-stat-block--with-free-points": {
+          "id": "patterns-stat-block--with-free-points",
+          "name": "With Free Points",
+          "snippet": "const WithFreePoints = () => (\n  <StatBlock stats={stats} derived={derived} freePoints={3} />\n);",
+          "template": [
+            "const WithFreePoints = () => (\n  <StatBlock",
+            {
+              "kind": "attr",
+              "arg": "stats",
+              "text": " stats={stats}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "derived",
+              "text": " derived={derived}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "freePoints",
+              "text": " freePoints={3}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stats",
+                "derived",
+                "freePoints"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

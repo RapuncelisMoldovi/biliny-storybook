@@ -1,0 +1,174 @@
+{
+  "components": {
+    "components-log-line": {
+      "id": "components-log-line",
+      "name": "LogLine",
+      "path": "./src/components/log-line/log-line.stories.tsx",
+      "import": "import { LogLine } from './log-line';",
+      "stories": {
+        "components-log-line--neutral": {
+          "id": "components-log-line--neutral",
+          "name": "Neutral",
+          "snippet": "const Neutral = () => (\n  <LogLine round={1}>\n    <>Упырь укусил — <b className=\"num\">6</b>. У тебя <span className=\"num\">104</span>.</>\n  </LogLine>\n);",
+          "template": [
+            "const Neutral = () => (\n  <LogLine",
+            {
+              "kind": "attr",
+              "arg": "round",
+              "text": " round={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "round",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>Упырь укусил — <b className=\"num\">6</b>. У тебя <span className=\"num\">104</span>.</>",
+              "space": "\n    "
+            },
+            "\n  </LogLine>\n);"
+          ]
+        },
+        "components-log-line--damage-taken": {
+          "id": "components-log-line--damage-taken",
+          "name": "Damage Taken",
+          "snippet": "const DamageTaken = () => (\n  <LogLine round={3} tone=\"bad\">\n    <>Упырь вцепился — кровотечение.</>\n  </LogLine>\n);",
+          "template": [
+            "const DamageTaken = () => (\n  <LogLine",
+            {
+              "kind": "attr",
+              "arg": "round",
+              "text": " round={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"bad\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "round",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>Упырь вцепился — кровотечение.</>",
+              "space": "\n    "
+            },
+            "\n  </LogLine>\n);"
+          ]
+        },
+        "components-log-line--prayer": {
+          "id": "components-log-line--prayer",
+          "name": "Prayer",
+          "snippet": "const Prayer = () => (\n  <LogLine round={2} tone=\"prayer\">\n    <>Пряжа спутала удар. Упырь промахнулся.</>\n  </LogLine>\n);",
+          "template": [
+            "const Prayer = () => (\n  <LogLine",
+            {
+              "kind": "attr",
+              "arg": "round",
+              "text": " round={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"prayer\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "round",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>Пряжа спутала удар. Упырь промахнулся.</>",
+              "space": "\n    "
+            },
+            "\n  </LogLine>\n);"
+          ]
+        },
+        "components-log-line--advice": {
+          "id": "components-log-line--advice",
+          "name": "Advice",
+          "snippet": "const Advice = () => (\n  <LogLine round={undefined} tone=\"neutral\">\n    <>После Вцепиться враг отдыхает раунд — бей уязвимым умением.</>\n  </LogLine>\n);",
+          "template": [
+            "const Advice = () => (\n  <LogLine",
+            {
+              "kind": "attr",
+              "arg": "round",
+              "text": " round={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"neutral\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "round",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>После Вцепиться враг отдыхает раунд — бей уязвимым умением.</>",
+              "space": "\n    "
+            },
+            "\n  </LogLine>\n);"
+          ]
+        },
+        "components-log-line--log": {
+          "id": "components-log-line--log",
+          "name": "Log",
+          "snippet": "const Log = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <LogLine round={1}>Упырь укусил — <b className=\"num\">6</b>. У тебя <span className=\"num\">104</span>.</LogLine>\n    <LogLine round={2}>Ты бьёшь Выпадом — <b className=\"num\">18</b>. Упырь <span className=\"num\">62</span>.</LogLine>\n    <LogLine round={3} tone=\"bad\">Упырь вцепился — кровотечение.</LogLine>\n    <LogLine round={4}>Ты бьёшь Выпадом — <b className=\"num\">24</b>. Упырь <span className=\"num\">38</span>.</LogLine>\n  </div>\n);",
+          "template": [
+            "const Log = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <LogLine round={1}>Упырь укусил — <b className=\"num\">6</b>. У тебя <span className=\"num\">104</span>.</LogLine>\n    <LogLine round={2}>Ты бьёшь Выпадом — <b className=\"num\">18</b>. Упырь <span className=\"num\">62</span>.</LogLine>\n    <LogLine round={3} tone=\"bad\">Упырь вцепился — кровотечение.</LogLine>\n    <LogLine round={4}>Ты бьёшь Выпадом — <b className=\"num\">24</b>. Упырь <span className=\"num\">38</span>.</LogLine>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,30 @@
+{
+  "components": {
+    "screens-капище": {
+      "id": "screens-капище",
+      "name": "PantheonScreen",
+      "path": "./src/screens/pantheon/pantheon-screen.stories.tsx",
+      "import": "import { PantheonScreen } from './pantheon-screen';",
+      "stories": {
+        "screens-капище--full": {
+          "id": "screens-капище--full",
+          "name": "Full",
+          "snippet": "const Full = () => <PantheonScreen />;",
+          "template": [
+            "const Full = () => <PantheonScreen",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

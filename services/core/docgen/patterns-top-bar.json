@@ -1,0 +1,214 @@
+{
+  "components": {
+    "patterns-top-bar": {
+      "id": "patterns-top-bar",
+      "path": "./src/patterns/top-bar/top-bar.stories.tsx",
+      "name": "TopBar",
+      "description": "The 56 px header: region, place, then forces, silver and level, right-aligned.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TopBar",
+        "exportName": "TopBar",
+        "filePath": "src/patterns/top-bar/top-bar.tsx",
+        "props": {
+          "region": {
+            "name": "region",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBarProps",
+              "fileName": "src/patterns/top-bar/top-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/top-bar/top-bar.tsx"
+              }
+            ]
+          },
+          "place": {
+            "name": "place",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBarProps",
+              "fileName": "src/patterns/top-bar/top-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/top-bar/top-bar.tsx"
+              }
+            ]
+          },
+          "forces": {
+            "name": "forces",
+            "required": true,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBarProps",
+              "fileName": "src/patterns/top-bar/top-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/top-bar/top-bar.tsx"
+              }
+            ]
+          },
+          "silver": {
+            "name": "silver",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBarProps",
+              "fileName": "src/patterns/top-bar/top-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/top-bar/top-bar.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBarProps",
+              "fileName": "src/patterns/top-bar/top-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/top-bar/top-bar.tsx"
+              }
+            ]
+          },
+          "back": {
+            "name": "back",
+            "required": false,
+            "type": {
+              "name": "{ href: string; label: string; retreat?: boolean | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBarProps",
+              "fileName": "src/patterns/top-bar/top-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/top-bar/top-bar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "region": {
+          "name": "region",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "place": {
+          "name": "place",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "forces": {
+          "name": "forces",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            }
+          }
+        },
+        "silver": {
+          "name": "silver",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "back": {
+          "name": "back",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ href: string; label: string; retreat?: boolean | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ href: string; label: string; retreat?: boolean | undefined; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

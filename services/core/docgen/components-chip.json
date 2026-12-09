@@ -1,0 +1,153 @@
+{
+  "components": {
+    "components-chip": {
+      "id": "components-chip",
+      "path": "./src/components/chip/chip.stories.tsx",
+      "name": "Chip",
+      "description": "A pill of status text: radius 999, padding 4 12, 12 px.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Chip",
+        "exportName": "Chip",
+        "filePath": "src/components/chip/chip.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipProps",
+              "fileName": "src/components/chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/chip/chip.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"green\" | \"blue\" | \"blood\" | \"gold\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"green\""
+                },
+                {
+                  "value": "\"blue\""
+                },
+                {
+                  "value": "\"blood\""
+                },
+                {
+                  "value": "\"gold\""
+                }
+              ]
+            },
+            "description": "Text colour follows the tone; the dot carries the same meaning in shape.",
+            "defaultValue": {
+              "value": "\"neutral\""
+            },
+            "parent": {
+              "name": "ChipProps",
+              "fileName": "src/components/chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/chip/chip.tsx"
+              }
+            ]
+          },
+          "dot": {
+            "name": "dot",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shows the 8 px status dot.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ChipProps",
+              "fileName": "src/components/chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/chip/chip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Text colour follows the tone; the dot carries the same meaning in shape.",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"green\" | \"blue\" | \"blood\" | \"gold\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "green",
+              "blue",
+              "blood",
+              "gold"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"green\" | \"blue\" | \"blood\" | \"gold\""
+            },
+            "defaultValue": {
+              "summary": "\"neutral\""
+            }
+          }
+        },
+        "dot": {
+          "name": "dot",
+          "description": "Shows the 8 px status dot.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

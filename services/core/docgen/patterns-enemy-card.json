@@ -1,0 +1,328 @@
+{
+  "components": {
+    "patterns-enemy-card": {
+      "id": "patterns-enemy-card",
+      "path": "./src/patterns/enemy-card/enemy-card.stories.tsx",
+      "name": "EnemyCard",
+      "description": "Enemy identity, health, the round counter and the habit cycle.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EnemyCard",
+        "exportName": "EnemyCard",
+        "filePath": "src/patterns/enemy-card/enemy-card.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          },
+          "kind": {
+            "name": "kind",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          },
+          "hp": {
+            "name": "hp",
+            "required": true,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          },
+          "round": {
+            "name": "round",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          },
+          "rounds": {
+            "name": "rounds",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          },
+          "habits": {
+            "name": "habits",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          },
+          "current": {
+            "name": "current",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          },
+          "notes": {
+            "name": "notes",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "EnemyCardProps",
+              "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/enemy-card/enemy-card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "kind": {
+          "name": "kind",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hp": {
+          "name": "hp",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            }
+          }
+        },
+        "round": {
+          "name": "round",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "rounds": {
+          "name": "rounds",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "habits": {
+          "name": "habits",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "current": {
+          "name": "current",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "notes": {
+          "name": "notes",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

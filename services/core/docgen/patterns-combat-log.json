@@ -1,0 +1,93 @@
+{
+  "components": {
+    "patterns-combat-log": {
+      "id": "patterns-combat-log",
+      "path": "./src/patterns/combat-log/combat-log.stories.tsx",
+      "name": "CombatLog",
+      "description": "The right rail: the last three rounds, then one line of advice.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CombatLog",
+        "exportName": "CombatLog",
+        "filePath": "src/patterns/combat-log/combat-log.tsx",
+        "props": {
+          "lines": {
+            "name": "lines",
+            "required": true,
+            "type": {
+              "name": "{ round?: number | undefined; tone?: LogTone | undefined; text: ReactNode; }[]",
+              "element": {
+                "name": "{ round?: number | undefined; tone?: LogTone | undefined; text: ReactNode; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CombatLogProps",
+              "fileName": "src/patterns/combat-log/combat-log.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/combat-log/combat-log.tsx"
+              }
+            ]
+          },
+          "advice": {
+            "name": "advice",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CombatLogProps",
+              "fileName": "src/patterns/combat-log/combat-log.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/combat-log/combat-log.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "lines": {
+          "name": "lines",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ round?: number | undefined; tone?: LogTone | undefined; text: ReactNode; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ round?: number | undefined; tone?: LogTone | undefined; text: ReactNode; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ round?: number | undefined; tone?: LogTone | undefined; text: ReactNode; }[]"
+            }
+          }
+        },
+        "advice": {
+          "name": "advice",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

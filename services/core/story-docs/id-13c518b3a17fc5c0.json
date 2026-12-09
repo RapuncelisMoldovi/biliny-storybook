@@ -1,0 +1,141 @@
+{
+  "components": {
+    "screens-путешествие": {
+      "id": "screens-путешествие",
+      "name": "TravelScreen",
+      "path": "./src/screens/travel/travel-screen.stories.tsx",
+      "import": "import { TravelScreen } from './travel-screen';",
+      "stories": {
+        "screens-путешествие--full": {
+          "id": "screens-путешествие--full",
+          "name": "Full",
+          "snippet": "const Full = () => <TravelScreen state=\"full\" selected=\"ostrog\" />;",
+          "template": [
+            "const Full = () => <TravelScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"ostrog\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "selected"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-путешествие--other-node": {
+          "id": "screens-путешествие--other-node",
+          "name": "Other Node",
+          "snippet": "const OtherNode = () => <TravelScreen state=\"full\" selected=\"ves\" />;",
+          "template": [
+            "const OtherNode = () => <TravelScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"ves\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "selected"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-путешествие--loading": {
+          "id": "screens-путешествие--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <TravelScreen state=\"loading\" selected=\"ostrog\" />;",
+          "template": [
+            "const Loading = () => <TravelScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"ostrog\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "selected"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-путешествие--error": {
+          "id": "screens-путешествие--error",
+          "name": "Error",
+          "snippet": "const Error = () => <TravelScreen state=\"error\" selected=\"ostrog\" />;",
+          "template": [
+            "const Error = () => <TravelScreen",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"ostrog\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "selected"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

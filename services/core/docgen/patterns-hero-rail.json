@@ -1,0 +1,316 @@
+{
+  "components": {
+    "patterns-hero-rail": {
+      "id": "patterns-hero-rail",
+      "path": "./src/patterns/hero-rail/hero-rail.stories.tsx",
+      "name": "HeroRail",
+      "description": "The left rail: portrait, name, two bars, statuses, prayers. 320 px, never wider.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroRail",
+        "exportName": "HeroRail",
+        "filePath": "src/patterns/hero-rail/hero-rail.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
+          },
+          "cls": {
+            "name": "cls",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
+          },
+          "hp": {
+            "name": "hp",
+            "required": true,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
+          },
+          "sp": {
+            "name": "sp",
+            "required": true,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
+          },
+          "statuses": {
+            "name": "statuses",
+            "required": false,
+            "type": {
+              "name": "{ label: string; tone: ChipTone; }[]",
+              "element": {
+                "name": "{ label: string; tone: ChipTone; }"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
+          },
+          "prayers": {
+            "name": "prayers",
+            "required": false,
+            "type": {
+              "name": "{ name: string; cost: number; cooldown: number; }[]",
+              "element": {
+                "name": "{ name: string; cost: number; cooldown: number; }"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
+          },
+          "footnotes": {
+            "name": "footnotes",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "HeroRailProps",
+              "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-rail/hero-rail.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cls": {
+          "name": "cls",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "hp": {
+          "name": "hp",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            }
+          }
+        },
+        "sp": {
+          "name": "sp",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            }
+          }
+        },
+        "statuses": {
+          "name": "statuses",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "{ label: string; tone: ChipTone; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ label: string; tone: ChipTone; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ label: string; tone: ChipTone; }[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "prayers": {
+          "name": "prayers",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "{ name: string; cost: number; cooldown: number; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ name: string; cost: number; cooldown: number; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ name: string; cost: number; cooldown: number; }[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "footnotes": {
+          "name": "footnotes",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

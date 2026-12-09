@@ -1,0 +1,155 @@
+{
+  "components": {
+    "components-filter-chip": {
+      "id": "components-filter-chip",
+      "path": "./src/components/filter-chip/filter-chip.stories.tsx",
+      "name": "FilterChip",
+      "description": "A bag category filter: 12 px text, radius 999, gold when active.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FilterChip",
+        "exportName": "FilterChip",
+        "filePath": "src/components/filter-chip/filter-chip.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterChipProps",
+              "fileName": "src/components/filter-chip/filter-chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/filter-chip/filter-chip.tsx"
+              }
+            ]
+          },
+          "pressed": {
+            "name": "pressed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "`aria-pressed` state; a filter is a toggle, not a link.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "FilterChipProps",
+              "fileName": "src/components/filter-chip/filter-chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/filter-chip/filter-chip.tsx"
+              }
+            ]
+          },
+          "count": {
+            "name": "count",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of matching items, shown after the label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterChipProps",
+              "fileName": "src/components/filter-chip/filter-chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/filter-chip/filter-chip.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterChipProps",
+              "fileName": "src/components/filter-chip/filter-chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/filter-chip/filter-chip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "pressed": {
+          "name": "pressed",
+          "description": "`aria-pressed` state; a filter is a toggle, not a link.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "count": {
+          "name": "count",
+          "description": "Number of matching items, shown after the label.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

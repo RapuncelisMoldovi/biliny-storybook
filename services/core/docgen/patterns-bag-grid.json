@@ -1,0 +1,130 @@
+{
+  "components": {
+    "patterns-bag-grid": {
+      "id": "patterns-bag-grid",
+      "path": "./src/patterns/bag-grid/bag-grid.stories.tsx",
+      "name": "BagGrid",
+      "description": "42 cells, 14 per row, 44 px with an 8 px gutter, and the category filters above.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BagGrid",
+        "exportName": "BagGrid",
+        "filePath": "src/patterns/bag-grid/bag-grid.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "BagItem[]",
+              "element": {
+                "name": "BagItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BagGridProps",
+              "fileName": "src/patterns/bag-grid/bag-grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/bag-grid/bag-grid.tsx"
+              }
+            ]
+          },
+          "filter": {
+            "name": "filter",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`all` or one category id. The screen owns the state; the grid renders it.",
+            "defaultValue": {
+              "value": "\"all\""
+            },
+            "parent": {
+              "name": "BagGridProps",
+              "fileName": "src/patterns/bag-grid/bag-grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/bag-grid/bag-grid.tsx"
+              }
+            ]
+          },
+          "onFilter": {
+            "name": "onFilter",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BagGridProps",
+              "fileName": "src/patterns/bag-grid/bag-grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/bag-grid/bag-grid.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "BagItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BagItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BagItem[]"
+            }
+          }
+        },
+        "filter": {
+          "name": "filter",
+          "description": "`all` or one category id. The screen owns the state; the grid renders it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"all\""
+            }
+          }
+        },
+        "onFilter": {
+          "name": "onFilter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

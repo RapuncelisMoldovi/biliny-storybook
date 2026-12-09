@@ -1,0 +1,120 @@
+{
+  "components": {
+    "patterns-paper-doll": {
+      "id": "patterns-paper-doll",
+      "name": "PaperDoll",
+      "path": "./src/patterns/paper-doll/paper-doll.stories.tsx",
+      "import": "import { PaperDoll } from './paper-doll';",
+      "stories": {
+        "patterns-paper-doll--geared": {
+          "id": "patterns-paper-doll--geared",
+          "name": "Geared",
+          "snippet": "const Geared = () => (\n  <PaperDoll\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    left={[\n      { slotName: \"Шлем\", itemName: \"Шапка\", rarity: \"common\" as const, glyph: \"▲\" },\n      { slotName: \"Доспех\", itemName: \"Кольчуга\", rarity: \"solid\" as const, glyph: \"▣\" },\n      { slotName: \"Перчатки\", itemName: \"Рукавицы\", rarity: \"common\" as const, glyph: \"✋\" },\n      { slotName: \"Поножи\", itemName: \"Ноговицы\", rarity: \"common\" as const, glyph: \"Ⅱ\" },\n      { slotName: \"Сапоги\", itemName: \"Сапоги\", rarity: \"rare\" as const, glyph: \"▽\" },\n    ]}\n    right={[\n      { slotName: \"Оружие\", itemName: \"Меч железный\", rarity: \"common\" as const, glyph: \"⚔\" },\n      { slotName: \"Щит\", empty: true },\n      { slotName: \"Амулет\", itemName: \"Оберег\", rarity: \"epic\" as const, glyph: \"◈\" },\n      { slotName: \"Плащ\", itemName: \"Плащ\", rarity: \"common\" as const, glyph: \"◤\" },\n      { slotName: \"Кольцо\", empty: true },\n    ]}\n  />\n);",
+          "template": [
+            "const Geared = () => (\n  <PaperDoll",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ведагор\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cls",
+              "text": "\n    cls=\"Ратник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={[\n      { slotName: \"Шлем\", itemName: \"Шапка\", rarity: \"common\" as const, glyph: \"▲\" },\n      { slotName: \"Доспех\", itemName: \"Кольчуга\", rarity: \"solid\" as const, glyph: \"▣\" },\n      { slotName: \"Перчатки\", itemName: \"Рукавицы\", rarity: \"common\" as const, glyph: \"✋\" },\n      { slotName: \"Поножи\", itemName: \"Ноговицы\", rarity: \"common\" as const, glyph: \"Ⅱ\" },\n      { slotName: \"Сапоги\", itemName: \"Сапоги\", rarity: \"rare\" as const, glyph: \"▽\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "right",
+              "text": "\n    right={[\n      { slotName: \"Оружие\", itemName: \"Меч железный\", rarity: \"common\" as const, glyph: \"⚔\" },\n      { slotName: \"Щит\", empty: true },\n      { slotName: \"Амулет\", itemName: \"Оберег\", rarity: \"epic\" as const, glyph: \"◈\" },\n      { slotName: \"Плащ\", itemName: \"Плащ\", rarity: \"common\" as const, glyph: \"◤\" },\n      { slotName: \"Кольцо\", empty: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "cls",
+                "level",
+                "left",
+                "right"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-paper-doll--empty": {
+          "id": "patterns-paper-doll--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <PaperDoll\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    left={left.map((slot) => ({ ...slot, empty: true, itemName: undefined }))}\n    right={right.map((slot) => ({ ...slot, empty: true, itemName: undefined }))}\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <PaperDoll",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ведагор\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cls",
+              "text": "\n    cls=\"Ратник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={left.map((slot) => ({ ...slot, empty: true, itemName: undefined }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "right",
+              "text": "\n    right={right.map((slot) => ({ ...slot, empty: true, itemName: undefined }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "cls",
+                "level",
+                "left",
+                "right"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `left`, `right` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

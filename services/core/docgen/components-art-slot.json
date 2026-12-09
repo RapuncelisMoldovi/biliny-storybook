@@ -1,0 +1,246 @@
+{
+  "components": {
+    "components-art-slot": {
+      "id": "components-art-slot",
+      "path": "./src/components/art-slot/art-slot.stories.tsx",
+      "name": "ArtSlot",
+      "description": "A placeholder with the slot id and the real size, so layout is wrong on purpose\nrather than by accident. The toolbar can outline every slot and print its id.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ArtSlot",
+        "exportName": "ArtSlot",
+        "filePath": "src/components/art-slot/art-slot.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Stable art id from the art plan: `class_ratnik`, `enemy_upyr`, `loc_ves`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArtSlotProps",
+              "fileName": "src/components/art-slot/art-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/art-slot/art-slot.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArtSlotProps",
+              "fileName": "src/components/art-slot/art-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/art-slot/art-slot.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArtSlotProps",
+              "fileName": "src/components/art-slot/art-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/art-slot/art-slot.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "What a screen reader hears. Decorative slots pass an empty label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArtSlotProps",
+              "fileName": "src/components/art-slot/art-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/art-slot/art-slot.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArtSlotProps",
+              "fileName": "src/components/art-slot/art-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/art-slot/art-slot.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArtSlotProps",
+              "fileName": "src/components/art-slot/art-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/art-slot/art-slot.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArtSlotProps",
+              "fileName": "src/components/art-slot/art-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/art-slot/art-slot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "Stable art id from the art plan: `class_ratnik`, `enemy_upyr`, `loc_ves`.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "What a screen reader hears. Decorative slots pass an empty label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

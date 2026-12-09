@@ -1,0 +1,245 @@
+{
+  "components": {
+    "patterns-hero-rail": {
+      "id": "patterns-hero-rail",
+      "name": "HeroRail",
+      "path": "./src/patterns/hero-rail/hero-rail.stories.tsx",
+      "import": "import { HeroRail } from './hero-rail';\nimport { statuses, prayers } from '../../fixtures';",
+      "stories": {
+        "patterns-hero-rail--combat": {
+          "id": "patterns-hero-rail--combat",
+          "name": "Combat",
+          "snippet": "const Combat = () => (\n  <HeroRail\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    hp={{ value: 96, max: 130 }}\n    sp={{ value: 22, max: 30 }}\n    silver=\"2 зл 50 ср\"\n    forces={{ value: 14, max: 20 }}\n    damage={14}\n    armor=\"7 (26%)\"\n    crit=\"7.5%\"\n    dodge=\"3%\"\n    statuses={statuses}\n    prayers={prayers}\n    footnotes={[\"Покровители: Перун · Мокошь\", \"Ранги: Выпад 2 · Стойка 1 · Клич 1\"]}\n  />\n);",
+          "template": [
+            "const Combat = () => (\n  <HeroRail",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ведагор\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cls",
+              "text": "\n    cls=\"Ратник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hp",
+              "text": "\n    hp={{ value: 96, max: 130 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sp",
+              "text": "\n    sp={{ value: 22, max: 30 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "silver",
+              "text": "\n    silver=\"2 зл 50 ср\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "forces",
+              "text": "\n    forces={{ value: 14, max: 20 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "damage",
+              "text": "\n    damage={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "armor",
+              "text": "\n    armor=\"7 (26%)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "crit",
+              "text": "\n    crit=\"7.5%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dodge",
+              "text": "\n    dodge=\"3%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "statuses",
+              "text": "\n    statuses={statuses}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prayers",
+              "text": "\n    prayers={prayers}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footnotes",
+              "text": "\n    footnotes={[\"Покровители: Перун · Мокошь\", \"Ранги: Выпад 2 · Стойка 1 · Клич 1\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "cls",
+                "level",
+                "hp",
+                "sp",
+                "silver",
+                "forces",
+                "damage",
+                "armor",
+                "crit",
+                "dodge",
+                "statuses",
+                "prayers",
+                "footnotes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-hero-rail--travel": {
+          "id": "patterns-hero-rail--travel",
+          "name": "Travel",
+          "snippet": "const Travel = () => (\n  <HeroRail\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    hp={{ value: 96, max: 130 }}\n    sp={{ value: 22, max: 30 }}\n    silver=\"2 зл 50 ср\"\n    forces={{ value: 14, max: 20 }}\n    damage={14}\n    armor=\"7 (26%)\"\n    crit=\"7.5%\"\n    dodge=\"3%\"\n    statuses={[]}\n    prayers={[]}\n    footnotes={[\"Урон 14 · Броня 7 (26%)\", \"Крит 7.5% · Уклонение 3%\"]}\n  />\n);",
+          "template": [
+            "const Travel = () => (\n  <HeroRail",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ведагор\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cls",
+              "text": "\n    cls=\"Ратник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hp",
+              "text": "\n    hp={{ value: 96, max: 130 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sp",
+              "text": "\n    sp={{ value: 22, max: 30 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "silver",
+              "text": "\n    silver=\"2 зл 50 ср\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "forces",
+              "text": "\n    forces={{ value: 14, max: 20 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "damage",
+              "text": "\n    damage={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "armor",
+              "text": "\n    armor=\"7 (26%)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "crit",
+              "text": "\n    crit=\"7.5%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dodge",
+              "text": "\n    dodge=\"3%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "statuses",
+              "text": "\n    statuses={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prayers",
+              "text": "\n    prayers={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footnotes",
+              "text": "\n    footnotes={[\"Урон 14 · Броня 7 (26%)\", \"Крит 7.5% · Уклонение 3%\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "cls",
+                "level",
+                "hp",
+                "sp",
+                "silver",
+                "forces",
+                "damage",
+                "armor",
+                "crit",
+                "dodge",
+                "statuses",
+                "prayers",
+                "footnotes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

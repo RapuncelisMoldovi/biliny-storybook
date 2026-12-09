@@ -1,0 +1,55 @@
+{
+  "components": {
+    "screens-регистрация": {
+      "id": "screens-регистрация",
+      "name": "RegisterScreen",
+      "path": "./src/screens/register/register-screen.stories.tsx",
+      "import": "import { RegisterScreen } from './register-screen';",
+      "stories": {
+        "screens-регистрация--full": {
+          "id": "screens-регистрация--full",
+          "name": "Full",
+          "snippet": "const Full = () => <RegisterScreen />;",
+          "template": [
+            "const Full = () => <RegisterScreen",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-регистрация--nickname-taken": {
+          "id": "screens-регистрация--nickname-taken",
+          "name": "Nickname Taken",
+          "snippet": "const NicknameTaken = () => <RegisterScreen taken />;",
+          "template": [
+            "const NicknameTaken = () => <RegisterScreen",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

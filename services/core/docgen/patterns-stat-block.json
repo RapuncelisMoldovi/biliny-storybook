@@ -1,0 +1,203 @@
+{
+  "components": {
+    "patterns-stat-block": {
+      "id": "patterns-stat-block",
+      "path": "./src/patterns/stat-block/stat-block.stories.tsx",
+      "name": "StatBlock",
+      "description": "Five stats, their derived values and the respec control that sits at the bottom edge.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatBlock",
+        "exportName": "StatBlock",
+        "filePath": "src/patterns/stat-block/stat-block.tsx",
+        "props": {
+          "stats": {
+            "name": "stats",
+            "required": true,
+            "type": {
+              "name": "StatEntry[]",
+              "element": {
+                "name": "StatEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatBlockProps",
+              "fileName": "src/patterns/stat-block/stat-block.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/stat-block/stat-block.tsx"
+              }
+            ]
+          },
+          "derived": {
+            "name": "derived",
+            "required": true,
+            "type": {
+              "name": "DerivedEntry[]",
+              "element": {
+                "name": "DerivedEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatBlockProps",
+              "fileName": "src/patterns/stat-block/stat-block.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/stat-block/stat-block.tsx"
+              }
+            ]
+          },
+          "freePoints": {
+            "name": "freePoints",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "StatBlockProps",
+              "fileName": "src/patterns/stat-block/stat-block.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/stat-block/stat-block.tsx"
+              }
+            ]
+          },
+          "onAdd": {
+            "name": "onAdd",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatBlockProps",
+              "fileName": "src/patterns/stat-block/stat-block.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/stat-block/stat-block.tsx"
+              }
+            ]
+          },
+          "onRespec": {
+            "name": "onRespec",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatBlockProps",
+              "fileName": "src/patterns/stat-block/stat-block.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/stat-block/stat-block.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "stats": {
+          "name": "stats",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "StatEntry[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "StatEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "StatEntry[]"
+            }
+          }
+        },
+        "derived": {
+          "name": "derived",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "DerivedEntry[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DerivedEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "DerivedEntry[]"
+            }
+          }
+        },
+        "freePoints": {
+          "name": "freePoints",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "onAdd": {
+          "name": "onAdd",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onRespec": {
+          "name": "onRespec",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

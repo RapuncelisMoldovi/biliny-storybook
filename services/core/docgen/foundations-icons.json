@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "path": "./src/foundations/icons.stories.tsx",
+      "name": "Icons",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/foundations/icons.stories.tsx: (3:0)\n> 3 | const meta = {\n    | ^\n\n./src/foundations/icons.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/react-vite\";\n\nconst meta = {\n  title: \"Foundations/Icons\",\n  parameters: {\n    docs: {\n      description: {\n        component:\n          \"Icons are 16 px glyphs in the current text colour, drawn on the same 16 px box, with an 8 px gap to the label. \" +\n          \"An icon-only control needs an accessible name; a decorative icon is hidden from the tree.\",\n      },\n    },\n  },\n  tags: [\"autodocs\"],\n} satisfies Meta;\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nconst GLYPHS = [\"⚔\", \"✦\", \"←\", \"▲\", \"▣\", \"✋\", \"◈\", \"⚡\", \"♥\", \"◤\", \"Ⅱ\", \"▽\"];\n\nexport const Set: Story = {\n  render: () => (\n    <div className=\"sb-col\" style={{ gap: 16 }}>\n      <div className=\"sb-row\" style={{ gap: 16 }}>\n        {GLYPHS.map((glyph) => (\n          <span\n            key={glyph}\n            style={{\n              display: \"inline-flex\",\n              alignItems: \"center\",\n              justifyContent: \"center\",\n              width: 48,\n              height: 48,\n              border: \"1px solid var(--line)\",\n              borderRadius: 8,\n              fontSize: 18,\n              color: \"var(--gold-bright)\",\n            }}\n          >\n            {glyph}\n          </span>\n        ))}\n      </div>\n      <p className=\"muted\" style={{ fontSize: 12 }}>\n        Глифы — временная замена набору иконок. Постоянный набор рисуется на сетке 16×16, штрих 1.5, цвет currentColor.\n      </p>\n    </div>\n  ),\n};\n"
+      }
+    }
+  }
+}

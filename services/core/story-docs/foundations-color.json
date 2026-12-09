@@ -1,0 +1,28 @@
+{
+  "components": {
+    "foundations-color": {
+      "id": "foundations-color",
+      "name": "Color",
+      "path": "./src/foundations/color.stories.tsx",
+      "stories": {
+        "foundations-color--palette": {
+          "id": "foundations-color--palette",
+          "name": "Palette",
+          "snippet": "const Palette = () => (\n  <div className=\"sb-col\" style={{ width: \"100%\", gap: 4 }}>\n    {entries.map(([name, token]) => (\n      <div key={name} className=\"sb-row\" style={{ flexWrap: \"nowrap\", gap: 16, padding: \"4px 0\" }}>\n        <span\n          style={{\n            width: 48,\n            height: 48,\n            flex: \"0 0 48px\",\n            borderRadius: 6,\n            border: \"1px solid var(--line)\",\n            background: `var(--${name})`,\n          }}\n        />\n        <code style={{ width: 160 }}>--{name}</code>\n        <code className=\"dim\" style={{ width: 96 }}>\n          {token.value}\n        </code>\n        <span className=\"muted\" style={{ width: 120 }}>\n          {token.contrast}\n        </span>\n        <span className=\"dim\" style={{ fontSize: 12 }}>\n          {token.use}\n        </span>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Palette = () => (\n  <div className=\"sb-col\" style={{ width: \"100%\", gap: 4 }}>\n    {entries.map(([name, token]) => (\n      <div key={name} className=\"sb-row\" style={{ flexWrap: \"nowrap\", gap: 16, padding: \"4px 0\" }}>\n        <span\n          style={{\n            width: 48,\n            height: 48,\n            flex: \"0 0 48px\",\n            borderRadius: 6,\n            border: \"1px solid var(--line)\",\n            background: `var(--${name})`,\n          }}\n        />\n        <code style={{ width: 160 }}>--{name}</code>\n        <code className=\"dim\" style={{ width: 96 }}>\n          {token.value}\n        </code>\n        <span className=\"muted\" style={{ width: 120 }}>\n          {token.contrast}\n        </span>\n        <span className=\"dim\" style={{ fontSize: 12 }}>\n          {token.use}\n        </span>\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "foundations-color--text-on-surfaces": {
+          "id": "foundations-color--text-on-surfaces",
+          "name": "Text on surfaces",
+          "snippet": "const TextOnSurfaces = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    {[\"text\", \"muted\", \"dim\", \"gold\", \"gold-bright\", \"blood-text\", \"green\", \"blue\"].map((name) => (\n      <div key={name} style={{ padding: 16, background: \"var(--bg)\", border: \"1px solid var(--line)\", borderRadius: 8 }}>\n        <span style={{ color: `var(--${name})` }}>\n          Съешь же ещё этих мягких французских булок — {name}\n        </span>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const TextOnSurfaces = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    {[\"text\", \"muted\", \"dim\", \"gold\", \"gold-bright\", \"blood-text\", \"green\", \"blue\"].map((name) => (\n      <div key={name} style={{ padding: 16, background: \"var(--bg)\", border: \"1px solid var(--line)\", borderRadius: 8 }}>\n        <span style={{ color: `var(--${name})` }}>\n          Съешь же ещё этих мягких французских булок — {name}\n        </span>\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

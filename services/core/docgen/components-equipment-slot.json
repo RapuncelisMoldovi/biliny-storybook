@@ -1,0 +1,220 @@
+{
+  "components": {
+    "components-equipment-slot": {
+      "id": "components-equipment-slot",
+      "path": "./src/components/equipment-slot/equipment-slot.stories.tsx",
+      "name": "EquipmentSlot",
+      "description": "56 px square on an 84 px step with the caption 4 px below. Rarity changes the border\ncolour and the 8 px shape badge; the item's name lives in the accessible name.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EquipmentSlot",
+        "exportName": "EquipmentSlot",
+        "filePath": "src/components/equipment-slot/equipment-slot.tsx",
+        "props": {
+          "slotName": {
+            "name": "slotName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Names the slot: «Оружие», «Перчатки».",
+            "defaultValue": null,
+            "parent": {
+              "name": "EquipmentSlotProps",
+              "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+              }
+            ]
+          },
+          "empty": {
+            "name": "empty",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Empty slots keep their caption and a dashed border.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "EquipmentSlotProps",
+              "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+              }
+            ]
+          },
+          "itemName": {
+            "name": "itemName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EquipmentSlotProps",
+              "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+              }
+            ]
+          },
+          "rarity": {
+            "name": "rarity",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+              "value": [
+                {
+                  "value": "\"common\""
+                },
+                {
+                  "value": "\"solid\""
+                },
+                {
+                  "value": "\"rare\""
+                },
+                {
+                  "value": "\"epic\""
+                },
+                {
+                  "value": "\"legendary\""
+                },
+                {
+                  "value": "\"divine\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"common\""
+            },
+            "parent": {
+              "name": "EquipmentSlotProps",
+              "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+              }
+            ]
+          },
+          "glyph": {
+            "name": "glyph",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Short glyph standing in for the item icon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EquipmentSlotProps",
+              "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/equipment-slot/equipment-slot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "slotName": {
+          "name": "slotName",
+          "description": "Names the slot: «Оружие», «Перчатки».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "empty": {
+          "name": "empty",
+          "description": "Empty slots keep their caption and a dashed border.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "itemName": {
+          "name": "itemName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rarity": {
+          "name": "rarity",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+            "name": "enum",
+            "value": [
+              "common",
+              "solid",
+              "rare",
+              "epic",
+              "legendary",
+              "divine"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\""
+            },
+            "defaultValue": {
+              "summary": "\"common\""
+            }
+          }
+        },
+        "glyph": {
+          "name": "glyph",
+          "description": "Short glyph standing in for the item icon.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

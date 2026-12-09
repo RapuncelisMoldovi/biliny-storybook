@@ -1,0 +1,112 @@
+{
+  "components": {
+    "patterns-merchant-offer": {
+      "id": "patterns-merchant-offer",
+      "name": "MerchantOffer",
+      "path": "./src/patterns/merchant-offer/merchant-offer.stories.tsx",
+      "import": "import { MerchantOffer } from './merchant-offer';",
+      "stories": {
+        "patterns-merchant-offer--affordable": {
+          "id": "patterns-merchant-offer--affordable",
+          "name": "Affordable",
+          "snippet": "const Affordable = () => (\n  <MerchantOffer\n    name=\"Топор тяжёлый\"\n    rarity=\"solid\"\n    meta=\"Оружие · ур. 3 · +15%\"\n    price={200}\n  />\n);",
+          "template": [
+            "const Affordable = () => (\n  <MerchantOffer",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Топор тяжёлый\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"solid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Оружие · ур. 3 · +15%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "rarity",
+                "meta",
+                "price"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-merchant-offer--too-expensive": {
+          "id": "patterns-merchant-offer--too-expensive",
+          "name": "Too Expensive",
+          "snippet": "const TooExpensive = () => (\n  <MerchantOffer\n    name=\"Топор тяжёлый\"\n    rarity=\"solid\"\n    meta=\"Оружие · ур. 3 · +15%\"\n    price={200}\n    affordable={false}\n  />\n);",
+          "template": [
+            "const TooExpensive = () => (\n  <MerchantOffer",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Топор тяжёлый\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"solid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Оружие · ур. 3 · +15%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "affordable",
+              "text": "\n    affordable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "rarity",
+                "meta",
+                "price",
+                "affordable"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "docs": {
+    "contributing-adding-a-component--docs": {
+      "id": "contributing-adding-a-component--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/contributing-adding-a-component--docs.json#/components/contributing-adding-a-component--docs/docs/contributing-adding-a-component--docs"
+      },
+      "title": "Contributing/Adding a component",
+      "summary": "# Adding a component 1. Create `src/components//` with `.tsx`, `.css`, `.stories.tsx`. 2. ..."
+    },
+    "foundations-overview--docs": {
+      "id": "foundations-overview--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/foundations-overview--docs.json#/components/foundations-overview--docs/docs/foundations-overview--docs"
+      },
+      "title": "Foundations/Overview",
+      "summary": "# Былины · Storybook The single browsable reference for the visual language of «Былины». E..."
+    }
+  }
+}

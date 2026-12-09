@@ -1,0 +1,175 @@
+{
+  "components": {
+    "components-item-card": {
+      "id": "components-item-card",
+      "name": "ItemCard",
+      "path": "./src/components/item-card/item-card.stories.tsx",
+      "import": "import { Button } from '../button/button';\nimport { ItemCard } from './item-card';",
+      "stories": {
+        "components-item-card--common": {
+          "id": "components-item-card--common",
+          "name": "Common",
+          "snippet": "const Common = () => (\n  <ItemCard\n    title=\"Меч железный\"\n    rarity=\"common\"\n    meta=\"Оружие · ур. 1\"\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}\n  >\n    <>+10% к урону. Тяжёлый, но надёжный.</>\n  </ItemCard>\n);",
+          "template": [
+            "const Common = () => (\n  <ItemCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Меч железный\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"common\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Оружие · ур. 1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "rarity",
+                "meta",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>+10% к урону. Тяжёлый, но надёжный.</>",
+              "space": "\n    "
+            },
+            "\n  </ItemCard>\n);"
+          ]
+        },
+        "components-item-card--legendary": {
+          "id": "components-item-card--legendary",
+          "name": "Legendary",
+          "snippet": "const Legendary = () => (\n  <ItemCard\n    title=\"Клинок Перуна\"\n    rarity=\"legendary\"\n    meta=\"Оружие · ур. 8\"\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}\n  >\n    <>+45% к урону. При критическом ударе бьёт молнией.</>\n  </ItemCard>\n);",
+          "template": [
+            "const Legendary = () => (\n  <ItemCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Клинок Перуна\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"legendary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Оружие · ур. 8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "rarity",
+                "meta",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>+45% к урону. При критическом ударе бьёт молнией.</>",
+              "space": "\n    "
+            },
+            "\n  </ItemCard>\n);"
+          ]
+        },
+        "components-item-card--without-actions": {
+          "id": "components-item-card--without-actions",
+          "name": "Without Actions",
+          "snippet": "const WithoutActions = () => (\n  <ItemCard\n    title=\"Пряжа Мокоши\"\n    rarity=\"rare\"\n    meta=\"Оружие · ур. 1\"\n    actions={undefined}\n  >\n    <>+10% к урону. Тяжёлый, но надёжный.</>\n  </ItemCard>\n);",
+          "template": [
+            "const WithoutActions = () => (\n  <ItemCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Пряжа Мокоши\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"rare\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Оружие · ур. 1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "rarity",
+                "meta",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>+10% к урону. Тяжёлый, но надёжный.</>",
+              "space": "\n    "
+            },
+            "\n  </ItemCard>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

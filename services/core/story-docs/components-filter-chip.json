@@ -1,0 +1,100 @@
+{
+  "components": {
+    "components-filter-chip": {
+      "id": "components-filter-chip",
+      "name": "FilterChip",
+      "path": "./src/components/filter-chip/filter-chip.stories.tsx",
+      "import": "import { FilterChip } from './filter-chip';",
+      "stories": {
+        "components-filter-chip--active": {
+          "id": "components-filter-chip--active",
+          "name": "Active",
+          "snippet": "const Active = () => <FilterChip pressed count={7}>Оружие</FilterChip>;",
+          "template": [
+            "const Active = () => <FilterChip",
+            {
+              "kind": "attr",
+              "arg": "pressed",
+              "text": " pressed",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "count",
+              "text": " count={7}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pressed",
+                "count",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Оружие"
+            },
+            "</FilterChip>;"
+          ]
+        },
+        "components-filter-chip--inactive": {
+          "id": "components-filter-chip--inactive",
+          "name": "Inactive",
+          "snippet": "const Inactive = () => (\n  <FilterChip pressed={false} count={7}>\n    Оружие\n  </FilterChip>\n);",
+          "template": [
+            "const Inactive = () => (\n  <FilterChip",
+            {
+              "kind": "attr",
+              "arg": "pressed",
+              "text": " pressed={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "count",
+              "text": " count={7}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pressed",
+                "count",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Оружие",
+              "space": "\n    "
+            },
+            "\n  </FilterChip>\n);"
+          ]
+        },
+        "components-filter-chip--all-filters": {
+          "id": "components-filter-chip--all-filters",
+          "name": "All Filters",
+          "snippet": "const AllFilters = () => (\n  <div className=\"sb-row\">\n    <FilterChip pressed>Всё</FilterChip>\n    <FilterChip>Оружие</FilterChip>\n    <FilterChip>Броня</FilterChip>\n    <FilterChip>Зелья</FilterChip>\n    <FilterChip count={0}>Прочее</FilterChip>\n  </div>\n);",
+          "template": [
+            "const AllFilters = () => (\n  <div className=\"sb-row\">\n    <FilterChip pressed>Всё</FilterChip>\n    <FilterChip>Оружие</FilterChip>\n    <FilterChip>Броня</FilterChip>\n    <FilterChip>Зелья</FilterChip>\n    <FilterChip count={0}>Прочее</FilterChip>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

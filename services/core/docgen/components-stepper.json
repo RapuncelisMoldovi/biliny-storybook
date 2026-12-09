@@ -1,0 +1,168 @@
+{
+  "components": {
+    "components-stepper": {
+      "id": "components-stepper",
+      "path": "./src/components/stepper/stepper.stories.tsx",
+      "name": "Stepper",
+      "description": "A 28 px square. One click, one point; disabled at the bounds.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Stepper",
+        "exportName": "Stepper",
+        "filePath": "src/components/stepper/stepper.tsx",
+        "props": {
+          "sign": {
+            "name": "sign",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"+\" | \"−\"",
+              "value": [
+                {
+                  "value": "\"+\""
+                },
+                {
+                  "value": "\"−\""
+                }
+              ]
+            },
+            "description": "Which direction the control spends a point.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StepperProps",
+              "fileName": "src/components/stepper/stepper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stepper/stepper.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "StepperProps",
+              "fileName": "src/components/stepper/stepper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stepper/stepper.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Names the stat it changes, for a screen reader: «Добавить Силу».",
+            "defaultValue": null,
+            "parent": {
+              "name": "StepperProps",
+              "fileName": "src/components/stepper/stepper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stepper/stepper.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StepperProps",
+              "fileName": "src/components/stepper/stepper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/stepper/stepper.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "sign": {
+          "name": "sign",
+          "description": "Which direction the control spends a point.",
+          "type": {
+            "required": true,
+            "raw": "\"+\" | \"−\"",
+            "name": "enum",
+            "value": [
+              "+",
+              "−"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"+\" | \"−\""
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Names the stat it changes, for a screen reader: «Добавить Силу».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

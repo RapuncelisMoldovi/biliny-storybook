@@ -1,0 +1,118 @@
+{
+  "components": {
+    "components-resource-pill": {
+      "id": "components-resource-pill",
+      "path": "./src/components/resource-pill/resource-pill.stories.tsx",
+      "name": "ResourcePill",
+      "description": "A compact header readout: label, optional bar, value.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ResourcePill",
+        "exportName": "ResourcePill",
+        "filePath": "src/components/resource-pill/resource-pill.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Small capitalised label: «Силы», «Сребро», «ур.».",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResourcePillProps",
+              "fileName": "src/components/resource-pill/resource-pill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/resource-pill/resource-pill.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The number itself; tabular figures, never a computed value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResourcePillProps",
+              "fileName": "src/components/resource-pill/resource-pill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/resource-pill/resource-pill.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional inline bar, as on the forces pill.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResourcePillProps",
+              "fileName": "src/components/resource-pill/resource-pill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/resource-pill/resource-pill.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Small capitalised label: «Силы», «Сребро», «ур.».",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The number itself; tabular figures, never a computed value.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Optional inline bar, as on the forces pill.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

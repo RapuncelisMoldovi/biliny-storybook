@@ -1,0 +1,124 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "path": "./src/components/button/button.stories.tsx",
+      "import": "import { Button } from './button';",
+      "stories": {
+        "components-button--default": {
+          "id": "components-button--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Button size=\"md\" variant=\"default\">В бой</Button>;",
+          "template": [
+            "const Default = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "В бой"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--sizes": {
+          "id": "components-button--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => row(\n  <>\n    <Button size=\"sm\">Малое S</Button>\n    <Button size=\"md\">Среднее M</Button>\n    <Button size=\"lg\">Большое L</Button>\n  </>,\n);",
+          "template": [
+            "const Sizes = () => row(\n  <>\n    <Button size=\"sm\">Малое S</Button>\n    <Button size=\"md\">Среднее M</Button>\n    <Button size=\"lg\">Большое L</Button>\n  </>,\n);"
+          ],
+          "description": "S 32 · M 44 · L 52. Height is fixed; padding and font step with it."
+        },
+        "components-button--sizes-and-variants": {
+          "id": "components-button--sizes-and-variants",
+          "name": "Sizes × variants",
+          "snippet": "const SizesAndVariants = () => {\n  const variants = [\"primary\", \"gold\"] as const;\n  const sizes = [\"sm\", \"md\", \"lg\"] as const;\n  return (\n    <div className=\"sb-col\">\n      {variants.map((variant) => (\n        <div className=\"sb-row\" key={variant}>\n          {sizes.map((size) => (\n            <Button key={size} variant={variant} size={size}>\n              {size} {variant}\n            </Button>\n          ))}\n        </div>\n      ))}\n    </div>\n  );\n};",
+          "template": [
+            "const SizesAndVariants = () => {\n  const variants = [\"primary\", \"gold\"] as const;\n  const sizes = [\"sm\", \"md\", \"lg\"] as const;\n  return (\n    <div className=\"sb-col\">\n      {variants.map((variant) => (\n        <div className=\"sb-row\" key={variant}>\n          {sizes.map((size) => (\n            <Button key={size} variant={variant} size={size}>\n              {size} {variant}\n            </Button>\n          ))}\n        </div>\n      ))}\n    </div>\n  );\n};"
+          ],
+          "description": "Every size works with every variant. Two variants at three sizes, as a sanity check."
+        },
+        "components-button--variants": {
+          "id": "components-button--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => row(\n  <>\n    <Button>Обычная</Button>\n    <Button variant=\"primary\">Главная</Button>\n    <Button variant=\"gold\">Ультимативная</Button>\n    <Button variant=\"blue\">Молитва</Button>\n    <Button variant=\"ghost\">Тихая</Button>\n  </>,\n);",
+          "template": [
+            "const Variants = () => row(\n  <>\n    <Button>Обычная</Button>\n    <Button variant=\"primary\">Главная</Button>\n    <Button variant=\"gold\">Ультимативная</Button>\n    <Button variant=\"blue\">Молитва</Button>\n    <Button variant=\"ghost\">Тихая</Button>\n  </>,\n);"
+          ],
+          "description": "Default is the workhorse; primary is the single main action; gold marks the ultimate; blue marks a prayer; ghost is quiet."
+        },
+        "components-button--states": {
+          "id": "components-button--states",
+          "name": "States",
+          "snippet": "const States = () => row(\n  <>\n    <Button>Обычное</Button>\n    <Button className=\"is-hover\">Наведение</Button>\n    <Button className=\"is-focus\">Фокус</Button>\n    <Button disabled>Недоступно</Button>\n    <Button pending aria-label=\"Сохраняется\">\n      Сохраняется\n    </Button>\n  </>,\n);",
+          "template": [
+            "const States = () => row(\n  <>\n    <Button>Обычное</Button>\n    <Button className=\"is-hover\">Наведение</Button>\n    <Button className=\"is-focus\">Фокус</Button>\n    <Button disabled>Недоступно</Button>\n    <Button pending aria-label=\"Сохраняется\">\n      Сохраняется\n    </Button>\n  </>,\n);"
+          ],
+          "description": "Hover and press are live; focus, disabled and pending are frozen here so they can be reviewed."
+        },
+        "components-button--with-icon": {
+          "id": "components-button--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => row(\n  <>\n    <Button icon=\"⚔\">В бой</Button>\n    <Button variant=\"primary\" icon=\"✦\">\n      Надеть\n    </Button>\n    <Button aria-label=\"Назад\" icon=\"←\" />\n  </>,\n);",
+          "template": [
+            "const WithIcon = () => row(\n  <>\n    <Button icon=\"⚔\">В бой</Button>\n    <Button variant=\"primary\" icon=\"✦\">\n      Надеть\n    </Button>\n    <Button aria-label=\"Назад\" icon=\"←\" />\n  </>,\n);"
+          ],
+          "description": "A 16 px icon sits 8 px before the label; an icon-only button needs an aria-label."
+        },
+        "components-button--width": {
+          "id": "components-button--width",
+          "name": "Width",
+          "snippet": "const Width = () => (\n  <div className=\"sb-col sb-col--320\">\n    <Button wide>Лист героя</Button>\n    <Button variant=\"primary\" wide>\n      Идти · 1 сила\n    </Button>\n    <Button>Обычная</Button>\n  </div>\n);",
+          "template": [
+            "const Width = () => (\n  <div className=\"sb-col sb-col--320\">\n    <Button wide>Лист героя</Button>\n    <Button variant=\"primary\" wide>\n      Идти · 1 сила\n    </Button>\n    <Button>Обычная</Button>\n  </div>\n);"
+          ],
+          "description": "Wide fills its container; the default hugs its label."
+        },
+        "components-button--link": {
+          "id": "components-button--link",
+          "name": "Link",
+          "snippet": "const Link = () => row(\n  <>\n    <Button href=\"#hero\" onClick={(event) => event.preventDefault()}>\n      Лист героя\n    </Button>\n    <Button variant=\"ghost\" href=\"#travel\" onClick={(event) => event.preventDefault()}>\n      Назад на карту\n    </Button>\n  </>,\n);",
+          "template": [
+            "const Link = () => row(\n  <>\n    <Button href=\"#hero\" onClick={(event) => event.preventDefault()}>\n      Лист героя\n    </Button>\n    <Button variant=\"ghost\" href=\"#travel\" onClick={(event) => event.preventDefault()}>\n      Назад на карту\n    </Button>\n  </>,\n);"
+          ],
+          "description": "Navigation renders a real anchor, so Ctrl-click and middle-click keep working."
+        },
+        "components-button--matrix": {
+          "id": "components-button--matrix",
+          "name": "Matrix",
+          "snippet": "const Matrix = () => (\n  <div className=\"sb-col\">\n    {([\"sm\", \"md\", \"lg\"] as const).map((size) => (\n      <div className=\"sb-row\" key={size}>\n        {([\"default\", \"primary\", \"gold\", \"blue\", \"ghost\"] as const).map((variant) => (\n          <Button key={variant} size={size} variant={variant}>\n            {size} · {variant}\n          </Button>\n        ))}\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Matrix = () => (\n  <div className=\"sb-col\">\n    {([\"sm\", \"md\", \"lg\"] as const).map((size) => (\n      <div className=\"sb-row\" key={size}>\n        {([\"default\", \"primary\", \"gold\", \"blue\", \"ghost\"] as const).map((variant) => (\n          <Button key={variant} size={size} variant={variant}>\n            {size} · {variant}\n          </Button>\n        ))}\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "The full 3 × 5 matrix in one frame — the only story that needs a custom render."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

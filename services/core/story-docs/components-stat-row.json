@@ -1,0 +1,166 @@
+{
+  "components": {
+    "components-stat-row": {
+      "id": "components-stat-row",
+      "name": "StatRow",
+      "path": "./src/components/stat-row/stat-row.stories.tsx",
+      "import": "import { StatRow } from './stat-row';",
+      "stories": {
+        "components-stat-row--default": {
+          "id": "components-stat-row--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+2% к урону оружием\"\n    profile=\"Ратник\"\n    value={8}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <StatRow",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Сила\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"+2% к урону оружием\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "profile",
+              "text": "\n    profile=\"Ратник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "description",
+                "profile",
+                "value"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-stat-row--without-profile": {
+          "id": "components-stat-row--without-profile",
+          "name": "Without Profile",
+          "snippet": "const WithoutProfile = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+2% к урону оружием\"\n    profile={undefined}\n    value={8}\n  />\n);",
+          "template": [
+            "const WithoutProfile = () => (\n  <StatRow",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Сила\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"+2% к урону оружием\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "profile",
+              "text": "\n    profile={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "description",
+                "profile",
+                "value"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-stat-row--no-points-left": {
+          "id": "components-stat-row--no-points-left",
+          "name": "No Points Left",
+          "snippet": "const NoPointsLeft = () => (\n  <StatRow\n    name=\"Сила\"\n    description=\"+2% к урону оружием\"\n    profile=\"Ратник\"\n    value={8}\n    maxed\n  />\n);",
+          "template": [
+            "const NoPointsLeft = () => (\n  <StatRow",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Сила\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"+2% к урону оружием\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "profile",
+              "text": "\n    profile=\"Ратник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxed",
+              "text": "\n    maxed",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "description",
+                "profile",
+                "value",
+                "maxed"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-stat-row--all-stats": {
+          "id": "components-stat-row--all-stats",
+          "name": "All Stats",
+          "snippet": "const AllStats = () => (\n  <div className=\"sb-col\" style={{ width: 592, gap: 8 }}>\n    <StatRow name=\"Сила\" description=\"+2% к урону оружием\" profile=\"Ратник\" value={8} />\n    <StatRow name=\"Ловкость\" description=\"+1% к уклонению и криту\" profile=\"Стрелец\" value={5} />\n    <StatRow name=\"Ум\" description=\"+1 к силе молитв\" profile=\"Волхв\" value={5} />\n    <StatRow name=\"Воля\" description=\"+1 к запасу духа\" profile=\"Пластун\" value={5} />\n    <StatRow name=\"Живучесть\" description=\"+3 к здоровью\" profile=\"Ратник\" value={8} />\n  </div>\n);",
+          "template": [
+            "const AllStats = () => (\n  <div className=\"sb-col\" style={{ width: 592, gap: 8 }}>\n    <StatRow name=\"Сила\" description=\"+2% к урону оружием\" profile=\"Ратник\" value={8} />\n    <StatRow name=\"Ловкость\" description=\"+1% к уклонению и криту\" profile=\"Стрелец\" value={5} />\n    <StatRow name=\"Ум\" description=\"+1 к силе молитв\" profile=\"Волхв\" value={5} />\n    <StatRow name=\"Воля\" description=\"+1 к запасу духа\" profile=\"Пластун\" value={5} />\n    <StatRow name=\"Живучесть\" description=\"+3 к здоровью\" profile=\"Ратник\" value={8} />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "contributing-adding-a-component--docs": {
+      "id": "contributing-adding-a-component--docs",
+      "name": "contributing-adding-a-component--docs",
+      "docs": {
+        "contributing-adding-a-component--docs": {
+          "id": "contributing-adding-a-component--docs",
+          "name": "Docs",
+          "path": "./src/foundations/contributing.mdx",
+          "title": "Contributing/Adding a component",
+          "content": "import { Meta } from \"@storybook/addon-docs/blocks\";\n\n<Meta title=\"Contributing/Adding a component\" />\n\n# Adding a component\n\n1. Create `src/components/<kebab-name>/` with `<kebab-name>.tsx`, `<kebab-name>.css`, `<kebab-name>.stories.tsx`.\n2. The component takes props only. No fetching, no timers, no game state.\n3. Import the CSS from the component; use tokens, never raw values.\n4. Write one story per meaningful state, plus a matrix where the props combine.\n5. Run `node tools/check-tokens.mjs`, `node tools/check-spacing.mjs`, `node tools/check-stories.mjs`.\n6. Add the component to `README.md` and, if it encodes a rule, to `Foundations`.\n\n## Conventions\n\n- Story titles: `Components/Button`, `Patterns/Top bar`, `Screens/Путешествие`.\n- Story names state the situation: `Disabled — not enough silver`, not `Story2`.\n- `args` over `render`; `render` only for matrices and screens.\n- Descriptions and prop docs in English; player-facing copy in Russian.\n- `tags: [\"autodocs\"]` on every meta.\n\n## Definition of done\n\n- [ ] Stories cover default, hover, focus, disabled and the edge case that matters.\n- [ ] The a11y panel is clean; keyboard path works without a mouse.\n- [ ] The 4 px grid and the palette checks pass.\n- [ ] A screen that uses the component renders at 1440×900 without clipping.\n",
+          "summary": "# Adding a component 1. Create `src/components//` with `.tsx`, `.css`, `.stories.tsx`. 2. ..."
+        }
+      }
+    }
+  }
+}

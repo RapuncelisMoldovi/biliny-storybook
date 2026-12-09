@@ -1,0 +1,153 @@
+{
+  "components": {
+    "screens-герой": {
+      "id": "screens-герой",
+      "path": "./src/screens/hero/hero-screen.stories.tsx",
+      "name": "HeroScreen",
+      "description": "«Герой»: paper doll and bag on the left, stats and the item card on the right.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroScreen",
+        "exportName": "HeroScreen",
+        "filePath": "src/screens/hero/hero-screen.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"full\" | \"loading\" | \"empty\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"full\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"empty\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"full\""
+            },
+            "parent": {
+              "name": "HeroScreenProps",
+              "fileName": "src/screens/hero/hero-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/hero/hero-screen.tsx"
+              }
+            ]
+          },
+          "tooltip": {
+            "name": "tooltip",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "HeroScreenProps",
+              "fileName": "src/screens/hero/hero-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/hero/hero-screen.tsx"
+              }
+            ]
+          },
+          "filter": {
+            "name": "filter",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"all\""
+            },
+            "parent": {
+              "name": "HeroScreenProps",
+              "fileName": "src/screens/hero/hero-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/hero/hero-screen.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"full\" | \"loading\" | \"empty\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "full",
+              "loading",
+              "empty",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"full\" | \"loading\" | \"empty\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "\"full\""
+            }
+          }
+        },
+        "tooltip": {
+          "name": "tooltip",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "filter": {
+          "name": "filter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"all\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

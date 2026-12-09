@@ -1,0 +1,144 @@
+{
+  "components": {
+    "components-log-line": {
+      "id": "components-log-line",
+      "path": "./src/components/log-line/log-line.stories.tsx",
+      "name": "LogLine",
+      "description": "One combat log line: 12 px mono, numbers bold, the tone changes the colour.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LogLine",
+        "exportName": "LogLine",
+        "filePath": "src/components/log-line/log-line.tsx",
+        "props": {
+          "round": {
+            "name": "round",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Round number, or undefined for advice lines.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LogLineProps",
+              "fileName": "src/components/log-line/log-line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/log-line/log-line.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"bad\" | \"good\" | \"prayer\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"bad\""
+                },
+                {
+                  "value": "\"good\""
+                },
+                {
+                  "value": "\"prayer\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"neutral\""
+            },
+            "parent": {
+              "name": "LogLineProps",
+              "fileName": "src/components/log-line/log-line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/log-line/log-line.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LogLineProps",
+              "fileName": "src/components/log-line/log-line.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/log-line/log-line.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "round": {
+          "name": "round",
+          "description": "Round number, or undefined for advice lines.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"bad\" | \"good\" | \"prayer\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "bad",
+              "good",
+              "prayer"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"bad\" | \"good\" | \"prayer\""
+            },
+            "defaultValue": {
+              "summary": "\"neutral\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

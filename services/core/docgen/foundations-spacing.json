@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-spacing": {
+      "id": "foundations-spacing",
+      "path": "./src/foundations/spacing.stories.tsx",
+      "name": "Spacing",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/foundations/spacing.stories.tsx: (3:0)\n> 3 | const meta = {\n    | ^\n\n./src/foundations/spacing.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/react-vite\";\n\nconst meta = {\n  title: \"Foundations/Spacing\",\n  parameters: {\n    docs: {\n      description: {\n        component:\n          \"A 4 px base grid. Every padding, margin, gap and offset is a multiple of 4; the toolbar switch overlays the grid \" +\n          \"so a review can see the leak immediately. A value that is not a multiple of 4 is a bug, not a nuance.\",\n      },\n    },\n  },\n  tags: [\"autodocs\"],\n} satisfies Meta;\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nconst SCALE = [4, 8, 12, 16, 20, 24, 32];\n\nexport const Scale: Story = {\n  render: () => (\n    <div className=\"sb-col\" style={{ gap: 8 }}>\n      {SCALE.map((step) => (\n        <div key={step} className=\"sb-row\" style={{ gap: 16 }}>\n          <code style={{ width: 48 }}>{step}</code>\n          <span style={{ width: step, height: 24, background: \"var(--gold)\", borderRadius: 2 }} />\n          <span className=\"muted\" style={{ fontSize: 12 }}>\n            {step === 4 && \"иконка и подпись, бейдж\"}\n            {step === 8 && \"строки, ячейки, панели инструментов\"}\n            {step === 12 && \"внутри блока, под заголовком\"}\n            {step === 16 && \"между блоками в колонке\"}\n            {step === 20 && \"отступ контейнера\"}\n            {step === 24 && \"край экрана, вокруг разделителя\"}\n            {step === 32 && \"заголовок экрана, прижатый к краю\"}\n          </span>\n        </div>\n      ))}\n    </div>\n  ),\n};\n\nexport const GridOverlay: Story = {\n  render: () => (\n    <div className=\"sb-root\" data-grid=\"on\" style={{ width: 480 }}>\n      <div className=\"panel panel--padded\" style={{ margin: 24 }}>\n        <p className=\"cap\">Включи «4 px grid» в панели инструментов</p>\n        <p className=\"muted\" style={{ marginTop: 8, fontSize: 12 }}>\n          Красная сетка показывает шаг. Всё, что не попадает на линии, — ошибка раскладки.\n        </p>\n      </div>\n    </div>\n  ),\n};\n"
+      }
+    }
+  }
+}

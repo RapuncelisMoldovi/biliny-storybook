@@ -1,0 +1,126 @@
+{
+  "components": {
+    "patterns-action-bar": {
+      "id": "patterns-action-bar",
+      "path": "./src/patterns/action-bar/action-bar.stories.tsx",
+      "name": "ActionBar",
+      "description": "The 88 px footer. Combat carries eleven actions; travel carries a hint and one action.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActionBar",
+        "exportName": "ActionBar",
+        "filePath": "src/patterns/action-bar/action-bar.tsx",
+        "props": {
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ActionItem[]",
+              "element": {
+                "name": "ActionItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionBarProps",
+              "fileName": "src/patterns/action-bar/action-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/action-bar/action-bar.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Travel mode shows a hint and a single primary action instead of a toolbar.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionBarProps",
+              "fileName": "src/patterns/action-bar/action-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/action-bar/action-bar.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "{ label: string; onClick?: (() => void) | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionBarProps",
+              "fileName": "src/patterns/action-bar/action-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/action-bar/action-bar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "actions": {
+          "name": "actions",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ActionItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ActionItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActionItem[]"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Travel mode shows a hint and a single primary action instead of a toolbar.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ label: string; onClick?: (() => void) | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ label: string; onClick?: (() => void) | undefined; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

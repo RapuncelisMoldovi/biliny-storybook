@@ -1,0 +1,99 @@
+{
+  "components": {
+    "components-chip": {
+      "id": "components-chip",
+      "name": "Chip",
+      "path": "./src/components/chip/chip.stories.tsx",
+      "import": "import { Chip } from './chip';",
+      "stories": {
+        "components-chip--status": {
+          "id": "components-chip--status",
+          "name": "Status",
+          "snippet": "const Status = () => <Chip tone=\"green\" dot>Яд · 3</Chip>;",
+          "template": [
+            "const Status = () => <Chip",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"green\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dot",
+              "text": " dot",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "dot",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Яд · 3"
+            },
+            "</Chip>;"
+          ]
+        },
+        "components-chip--tones": {
+          "id": "components-chip--tones",
+          "name": "Tones",
+          "snippet": "const Tones = () => (\n  <div className=\"sb-row\">\n    <Chip dot>Нейтральный</Chip>\n    <Chip tone=\"green\" dot>Яд · 3</Chip>\n    <Chip tone=\"blue\" dot>Стойка · 2</Chip>\n    <Chip tone=\"blood\" dot>Кровотечение · 1</Chip>\n    <Chip tone=\"gold\" dot>Благословение</Chip>\n  </div>\n);",
+          "template": [
+            "const Tones = () => (\n  <div className=\"sb-row\">\n    <Chip dot>Нейтральный</Chip>\n    <Chip tone=\"green\" dot>Яд · 3</Chip>\n    <Chip tone=\"blue\" dot>Стойка · 2</Chip>\n    <Chip tone=\"blood\" dot>Кровотечение · 1</Chip>\n    <Chip tone=\"gold\" dot>Благословение</Chip>\n  </div>\n);"
+          ]
+        },
+        "components-chip--without-dot": {
+          "id": "components-chip--without-dot",
+          "name": "Without Dot",
+          "snippet": "const WithoutDot = () => <Chip tone=\"neutral\" dot={false}>Добротная</Chip>;",
+          "template": [
+            "const WithoutDot = () => <Chip",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"neutral\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dot",
+              "text": " dot={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "dot",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Добротная"
+            },
+            "</Chip>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

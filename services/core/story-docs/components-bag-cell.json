@@ -1,0 +1,135 @@
+{
+  "components": {
+    "components-bag-cell": {
+      "id": "components-bag-cell",
+      "name": "BagCell",
+      "path": "./src/components/bag-cell/bag-cell.stories.tsx",
+      "import": "import { BagCell } from './bag-cell';",
+      "stories": {
+        "components-bag-cell--filled": {
+          "id": "components-bag-cell--filled",
+          "name": "Filled",
+          "snippet": "const Filled = () => (\n  <BagCell\n    label=\"Меч железный\"\n    filled\n    rarity=\"common\"\n    category=\"weapon\"\n    glyph=\"⚔\"\n  />\n);",
+          "template": [
+            "const Filled = () => (\n  <BagCell",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Меч железный\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "filled",
+              "text": "\n    filled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"common\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "category",
+              "text": "\n    category=\"weapon\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"⚔\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "filled",
+                "rarity",
+                "category",
+                "glyph"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-bag-cell--empty": {
+          "id": "components-bag-cell--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <BagCell\n    label=\"Пустая ячейка\"\n    filled={false}\n    rarity=\"common\"\n    category=\"weapon\"\n    glyph=\"⚔\"\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <BagCell",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Пустая ячейка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "filled",
+              "text": "\n    filled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"common\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "category",
+              "text": "\n    category=\"weapon\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"⚔\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "filled",
+                "rarity",
+                "category",
+                "glyph"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-bag-cell--grid": {
+          "id": "components-bag-cell--grid",
+          "name": "Grid",
+          "snippet": "const Grid = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 42 }, (_, index) => (\n      <BagCell key={index} label={`Ячейка ${index + 1}`} />\n    ))}\n  </div>\n);",
+          "template": [
+            "const Grid = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 42 }, (_, index) => (\n      <BagCell key={index} label={`Ячейка ${index + 1}`} />\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-bag-cell--sparse": {
+          "id": "components-bag-cell--sparse",
+          "name": "Sparse",
+          "snippet": "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 28 }, (_, index) => (\n      <BagCell key={index} label={index < 5 ? `Предмет ${index + 1}` : \"Пустая ячейка\"} filled={index < 5} glyph=\"◆\" />\n    ))}\n  </div>\n);",
+          "template": [
+            "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 28 }, (_, index) => (\n      <BagCell key={index} label={index < 5 ? `Предмет ${index + 1}` : \"Пустая ячейка\"} filled={index < 5} glyph=\"◆\" />\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

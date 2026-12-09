@@ -1,0 +1,89 @@
+{
+  "components": {
+    "screens-вход": {
+      "id": "screens-вход",
+      "path": "./src/screens/login/login-screen.stories.tsx",
+      "name": "LoginScreen",
+      "description": "«Вход»: one form, one action, one link to registration.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LoginScreen",
+        "exportName": "LoginScreen",
+        "filePath": "src/screens/login/login-screen.tsx",
+        "props": {
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginScreenProps",
+              "fileName": "src/screens/login/login-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/login/login-screen.tsx"
+              }
+            ]
+          },
+          "pending": {
+            "name": "pending",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LoginScreenProps",
+              "fileName": "src/screens/login/login-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/login/login-screen.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "pending": {
+          "name": "pending",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

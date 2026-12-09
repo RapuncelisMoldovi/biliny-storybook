@@ -1,0 +1,137 @@
+{
+  "components": {
+    "components-back-link": {
+      "id": "components-back-link",
+      "name": "BackLink",
+      "path": "./src/components/back-link/back-link.stories.tsx",
+      "import": "import { BackLink } from './back-link';",
+      "stories": {
+        "components-back-link--default": {
+          "id": "components-back-link--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BackLink\n    href=\"#travel\"\n    label=\"Вернуться на карту\"\n    title=\"Вернуться на карту\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BackLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#travel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Вернуться на карту\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Вернуться на карту\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "label",
+                "title"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-back-link--retreat": {
+          "id": "components-back-link--retreat",
+          "name": "Retreat",
+          "snippet": "const Retreat = () => (\n  <BackLink\n    href=\"#travel\"\n    label=\"Покинуть бой и вернуться на карту\"\n    title=\"Уйти из боя — это отход\"\n    retreat\n  />\n);",
+          "template": [
+            "const Retreat = () => (\n  <BackLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#travel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Покинуть бой и вернуться на карту\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Уйти из боя — это отход\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "retreat",
+              "text": "\n    retreat",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "label",
+                "title",
+                "retreat"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-back-link--with-breadcrumb": {
+          "id": "components-back-link--with-breadcrumb",
+          "name": "With Breadcrumb",
+          "snippet": "const WithBreadcrumb = () => <div className=\"sb-row\">\n  <BackLink\n    href=\"#travel\"\n    label=\"Вернуться на карту\"\n    title=\"Вернуться на карту\"\n  />\n  <span className=\"cap\">Острог</span>\n  <span className=\"dim\">·</span>\n  <span>лист героя</span>\n</div>;",
+          "template": [
+            "const WithBreadcrumb = () => <div className=\"sb-row\">\n  <BackLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#travel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Вернуться на карту\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Вернуться на карту\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "label",
+                "title"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <span className=\"cap\">Острог</span>\n  <span className=\"dim\">·</span>\n  <span>лист героя</span>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

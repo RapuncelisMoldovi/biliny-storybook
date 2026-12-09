@@ -1,0 +1,175 @@
+{
+  "components": {
+    "patterns-enemy-card": {
+      "id": "patterns-enemy-card",
+      "name": "EnemyCard",
+      "path": "./src/patterns/enemy-card/enemy-card.stories.tsx",
+      "import": "import { EnemyCard } from './enemy-card';\nimport { enemy } from '../../fixtures';",
+      "stories": {
+        "patterns-enemy-card--default": {
+          "id": "patterns-enemy-card--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <EnemyCard\n    name=\"Упырь\"\n    level={2}\n    kind=\"нежить\"\n    hp={{ value: 38, max: 80 }}\n    round={4}\n    rounds={7}\n    habits={[...enemy.habits]}\n    current={2}\n    notes={[\"Вцепиться наносит кровотечение.\", \"Следующий раунд — третий в цикле: после него упырь отходит.\"]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <EnemyCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Упырь\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"нежить\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hp",
+              "text": "\n    hp={{ value: 38, max: 80 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "round",
+              "text": "\n    round={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rounds",
+              "text": "\n    rounds={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "habits",
+              "text": "\n    habits={[...enemy.habits]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[\"Вцепиться наносит кровотечение.\", \"Следующий раунд — третий в цикле: после него упырь отходит.\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "level",
+                "kind",
+                "hp",
+                "round",
+                "rounds",
+                "habits",
+                "current",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-enemy-card--enraged": {
+          "id": "patterns-enemy-card--enraged",
+          "name": "Enraged",
+          "snippet": "const Enraged = () => (\n  <EnemyCard\n    name=\"Упырь\"\n    level={2}\n    kind=\"нежить\"\n    hp={{ value: 12, max: 80 }}\n    round={4}\n    rounds={7}\n    habits={[...enemy.habits]}\n    current={0}\n    notes={[\"Упырь при смерти: следующий удар может стать последним.\"]}\n  />\n);",
+          "template": [
+            "const Enraged = () => (\n  <EnemyCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Упырь\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"нежить\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hp",
+              "text": "\n    hp={{ value: 12, max: 80 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "round",
+              "text": "\n    round={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rounds",
+              "text": "\n    rounds={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "habits",
+              "text": "\n    habits={[...enemy.habits]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": "\n    current={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[\"Упырь при смерти: следующий удар может стать последним.\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "level",
+                "kind",
+                "hp",
+                "round",
+                "rounds",
+                "habits",
+                "current",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

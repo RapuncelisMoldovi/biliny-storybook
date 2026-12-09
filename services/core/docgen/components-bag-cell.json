@@ -1,0 +1,280 @@
+{
+  "components": {
+    "components-bag-cell": {
+      "id": "components-bag-cell",
+      "path": "./src/components/bag-cell/bag-cell.stories.tsx",
+      "name": "BagCell",
+      "description": "44 px square with an 8 px gutter. Filled cells carry a category dot and a rarity tint.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BagCell",
+        "exportName": "BagCell",
+        "filePath": "src/components/bag-cell/bag-cell.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Names the item, or «Пустая ячейка» for an empty slot.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BagCellProps",
+              "fileName": "src/components/bag-cell/bag-cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bag-cell/bag-cell.tsx"
+              }
+            ]
+          },
+          "filled": {
+            "name": "filled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BagCellProps",
+              "fileName": "src/components/bag-cell/bag-cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bag-cell/bag-cell.tsx"
+              }
+            ]
+          },
+          "rarity": {
+            "name": "rarity",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+              "value": [
+                {
+                  "value": "\"common\""
+                },
+                {
+                  "value": "\"solid\""
+                },
+                {
+                  "value": "\"rare\""
+                },
+                {
+                  "value": "\"epic\""
+                },
+                {
+                  "value": "\"legendary\""
+                },
+                {
+                  "value": "\"divine\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"common\""
+            },
+            "parent": {
+              "name": "BagCellProps",
+              "fileName": "src/components/bag-cell/bag-cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bag-cell/bag-cell.tsx"
+              }
+            ]
+          },
+          "category": {
+            "name": "category",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"weapon\" | \"armor\" | \"potion\" | \"misc\"",
+              "value": [
+                {
+                  "value": "\"weapon\""
+                },
+                {
+                  "value": "\"armor\""
+                },
+                {
+                  "value": "\"potion\""
+                },
+                {
+                  "value": "\"misc\""
+                }
+              ]
+            },
+            "description": "Category dot colour: меч, броня, зелье, прочее.",
+            "defaultValue": {
+              "value": "\"misc\""
+            },
+            "parent": {
+              "name": "BagCellProps",
+              "fileName": "src/components/bag-cell/bag-cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bag-cell/bag-cell.tsx"
+              }
+            ]
+          },
+          "glyph": {
+            "name": "glyph",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BagCellProps",
+              "fileName": "src/components/bag-cell/bag-cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bag-cell/bag-cell.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BagCellProps",
+              "fileName": "src/components/bag-cell/bag-cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bag-cell/bag-cell.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Names the item, or «Пустая ячейка» for an empty slot.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "filled": {
+          "name": "filled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "rarity": {
+          "name": "rarity",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+            "name": "enum",
+            "value": [
+              "common",
+              "solid",
+              "rare",
+              "epic",
+              "legendary",
+              "divine"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\""
+            },
+            "defaultValue": {
+              "summary": "\"common\""
+            }
+          }
+        },
+        "category": {
+          "name": "category",
+          "description": "Category dot colour: меч, броня, зелье, прочее.",
+          "type": {
+            "required": false,
+            "raw": "\"weapon\" | \"armor\" | \"potion\" | \"misc\"",
+            "name": "enum",
+            "value": [
+              "weapon",
+              "armor",
+              "potion",
+              "misc"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"weapon\" | \"armor\" | \"potion\" | \"misc\""
+            },
+            "defaultValue": {
+              "summary": "\"misc\""
+            }
+          }
+        },
+        "glyph": {
+          "name": "glyph",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

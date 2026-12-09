@@ -1,0 +1,251 @@
+{
+  "components": {
+    "components-bar": {
+      "id": "components-bar",
+      "name": "Bar",
+      "path": "./src/components/bar/bar.stories.tsx",
+      "import": "import { Bar } from './bar';",
+      "stories": {
+        "components-bar--health": {
+          "id": "components-bar--health",
+          "name": "Health",
+          "snippet": "const Health = () => (\n  <Bar kind=\"hp\" value={96} max={130} label=\"Здоровье 96 из 130\" />\n);",
+          "template": [
+            "const Health = () => (\n  <Bar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"hp\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={96}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={130}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Здоровье 96 из 130\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "value",
+                "max",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-bar--spirit": {
+          "id": "components-bar--spirit",
+          "name": "Spirit",
+          "snippet": "const Spirit = () => <Bar kind=\"sp\" value={22} max={30} label=\"Дух 22 из 30\" />;",
+          "template": [
+            "const Spirit = () => <Bar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"sp\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={22}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={30}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Дух 22 из 30\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "value",
+                "max",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-bar--experience": {
+          "id": "components-bar--experience",
+          "name": "Experience",
+          "snippet": "const Experience = () => (\n  <Bar kind=\"xp\" value={340} max={800} label=\"Опыт 340 из 800\" />\n);",
+          "template": [
+            "const Experience = () => (\n  <Bar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"xp\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={340}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={800}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Опыт 340 из 800\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "value",
+                "max",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-bar--empty": {
+          "id": "components-bar--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Bar kind=\"hp\" value={0} max={130} label=\"Здоровье 0 из 130\" />\n);",
+          "template": [
+            "const Empty = () => (\n  <Bar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"hp\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={130}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Здоровье 0 из 130\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "value",
+                "max",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-bar--full": {
+          "id": "components-bar--full",
+          "name": "Full",
+          "snippet": "const Full = () => (\n  <Bar kind=\"hp\" value={130} max={130} label=\"Здоровье 130 из 130\" />\n);",
+          "template": [
+            "const Full = () => (\n  <Bar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"hp\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={130}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={130}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Здоровье 130 из 130\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "value",
+                "max",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-bar--sizes": {
+          "id": "components-bar--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"sb-col\" style={{ width: 320 }}>\n    <Bar kind=\"hp\" size=\"sm\" value={96} max={130} label=\"Малое\" />\n    <Bar kind=\"hp\" size=\"md\" value={96} max={130} label=\"Среднее\" />\n    <Bar kind=\"hp\" size=\"lg\" value={96} max={130} label=\"Большое\" />\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"sb-col\" style={{ width: 320 }}>\n    <Bar kind=\"hp\" size=\"sm\" value={96} max={130} label=\"Малое\" />\n    <Bar kind=\"hp\" size=\"md\" value={96} max={130} label=\"Среднее\" />\n    <Bar kind=\"hp\" size=\"lg\" value={96} max={130} label=\"Большое\" />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

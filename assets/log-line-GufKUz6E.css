@@ -1,0 +1,1 @@
+.log-line{color:var(--muted);font-family:var(--mono);font-size:var(--fs-12);gap:8px;line-height:1.5;display:flex}.log-line b{color:var(--text);font-weight:700}.log-line__round{color:var(--dim);flex:none}.log-line--bad,.log-line--bad b{color:var(--blood-text)}.log-line--good{color:var(--green)}.log-line--prayer{color:var(--blue)}

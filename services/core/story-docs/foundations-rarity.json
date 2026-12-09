@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-rarity": {
+      "id": "foundations-rarity",
+      "name": "Rarity",
+      "path": "./src/foundations/rarity.stories.tsx",
+      "import": "import { RarityBadge } from '../components/rarity/rarity';",
+      "stories": {
+        "foundations-rarity--tiers": {
+          "id": "foundations-rarity--tiers",
+          "name": "Tiers",
+          "snippet": "const Tiers = () => (\n  <div className=\"sb-col\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <div key={rarity} className=\"sb-row\" style={{ gap: 16 }}>\n        <RarityBadge rarity={rarity} size=\"md\" />\n        <span style={{ width: 120 }}>{RARITIES[rarity].name}</span>\n        <span className=\"muted num\" style={{ width: 64 }}>\n          {RARITIES[rarity].multiplier}\n        </span>\n        <span className=\"dim\" style={{ fontSize: 12 }}>\n          {rarity}\n        </span>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Tiers = () => (\n  <div className=\"sb-col\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <div key={rarity} className=\"sb-row\" style={{ gap: 16 }}>\n        <RarityBadge rarity={rarity} size=\"md\" />\n        <span style={{ width: 120 }}>{RARITIES[rarity].name}</span>\n        <span className=\"muted num\" style={{ width: 64 }}>\n          {RARITIES[rarity].multiplier}\n        </span>\n        <span className=\"dim\" style={{ fontSize: 12 }}>\n          {rarity}\n        </span>\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "foundations-rarity--greyscale": {
+          "id": "foundations-rarity--greyscale",
+          "name": "Greyscale",
+          "snippet": "const Greyscale = () => (\n  <div style={{ filter: \"grayscale(1)\" }}>\n    <div className=\"sb-row\" style={{ gap: 24 }}>\n      {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n        <div key={rarity} className=\"sb-col\" style={{ alignItems: \"center\", gap: 4 }}>\n          <RarityBadge rarity={rarity} size=\"md\" />\n          <span style={{ fontSize: 12 }}>{RARITIES[rarity].name}</span>\n        </div>\n      ))}\n    </div>\n  </div>\n);",
+          "template": [
+            "const Greyscale = () => (\n  <div style={{ filter: \"grayscale(1)\" }}>\n    <div className=\"sb-row\" style={{ gap: 24 }}>\n      {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n        <div key={rarity} className=\"sb-col\" style={{ alignItems: \"center\", gap: 4 }}>\n          <RarityBadge rarity={rarity} size=\"md\" />\n          <span style={{ fontSize: 12 }}>{RARITIES[rarity].name}</span>\n        </div>\n      ))}\n    </div>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

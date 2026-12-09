@@ -1,0 +1,230 @@
+{
+  "components": {
+    "components-bar": {
+      "id": "components-bar",
+      "path": "./src/components/bar/bar.stories.tsx",
+      "name": "Bar",
+      "description": "A 10 px track with a 5 px radius. Presentational: the caller owns the numbers.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Bar",
+        "exportName": "Bar",
+        "filePath": "src/components/bar/bar.tsx",
+        "props": {
+          "kind": {
+            "name": "kind",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hp\" | \"sp\" | \"xp\" | \"forces\"",
+              "value": [
+                {
+                  "value": "\"hp\""
+                },
+                {
+                  "value": "\"sp\""
+                },
+                {
+                  "value": "\"xp\""
+                },
+                {
+                  "value": "\"forces\""
+                }
+              ]
+            },
+            "description": "Which resource the fill belongs to; the fill colour is never passed by hand.",
+            "defaultValue": {
+              "value": "\"hp\""
+            },
+            "parent": {
+              "name": "BarProps",
+              "fileName": "src/components/bar/bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bar/bar.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BarProps",
+              "fileName": "src/components/bar/bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bar/bar.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BarProps",
+              "fileName": "src/components/bar/bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bar/bar.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name. Defaults to «значение из максимума».",
+            "defaultValue": null,
+            "parent": {
+              "name": "BarProps",
+              "fileName": "src/components/bar/bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bar/bar.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"md\""
+            },
+            "parent": {
+              "name": "BarProps",
+              "fileName": "src/components/bar/bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/bar/bar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "kind": {
+          "name": "kind",
+          "description": "Which resource the fill belongs to; the fill colour is never passed by hand.",
+          "type": {
+            "required": false,
+            "raw": "\"hp\" | \"sp\" | \"xp\" | \"forces\"",
+            "name": "enum",
+            "value": [
+              "hp",
+              "sp",
+              "xp",
+              "forces"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hp\" | \"sp\" | \"xp\" | \"forces\""
+            },
+            "defaultValue": {
+              "summary": "\"hp\""
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible name. Defaults to «значение из максимума».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

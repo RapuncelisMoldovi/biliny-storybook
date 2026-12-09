@@ -1,0 +1,248 @@
+{
+  "components": {
+    "patterns-merchant-offer": {
+      "id": "patterns-merchant-offer",
+      "path": "./src/patterns/merchant-offer/merchant-offer.stories.tsx",
+      "name": "MerchantOffer",
+      "description": "One row of the merchant's stock. The price is silver; the button says what is missing.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MerchantOffer",
+        "exportName": "MerchantOffer",
+        "filePath": "src/patterns/merchant-offer/merchant-offer.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          },
+          "rarity": {
+            "name": "rarity",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+              "value": [
+                {
+                  "value": "\"common\""
+                },
+                {
+                  "value": "\"solid\""
+                },
+                {
+                  "value": "\"rare\""
+                },
+                {
+                  "value": "\"epic\""
+                },
+                {
+                  "value": "\"legendary\""
+                },
+                {
+                  "value": "\"divine\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          },
+          "meta": {
+            "name": "meta",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          },
+          "price": {
+            "name": "price",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          },
+          "affordable": {
+            "name": "affordable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          },
+          "onBuy": {
+            "name": "onBuy",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rarity": {
+          "name": "rarity",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+            "name": "enum",
+            "value": [
+              "common",
+              "solid",
+              "rare",
+              "epic",
+              "legendary",
+              "divine"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\""
+            }
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "price": {
+          "name": "price",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "affordable": {
+          "name": "affordable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onBuy": {
+          "name": "onBuy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

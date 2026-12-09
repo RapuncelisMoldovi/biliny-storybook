@@ -1,0 +1,57 @@
+{
+  "components": {
+    "screens-регистрация": {
+      "id": "screens-регистрация",
+      "path": "./src/screens/register/register-screen.stories.tsx",
+      "name": "RegisterScreen",
+      "description": "«Регистрация»: nickname and password, then character creation.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RegisterScreen",
+        "exportName": "RegisterScreen",
+        "filePath": "src/screens/register/register-screen.tsx",
+        "props": {
+          "taken": {
+            "name": "taken",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RegisterScreenProps",
+              "fileName": "src/screens/register/register-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/register/register-screen.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "taken": {
+          "name": "taken",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

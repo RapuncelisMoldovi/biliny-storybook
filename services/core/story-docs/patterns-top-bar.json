@@ -1,0 +1,186 @@
+{
+  "components": {
+    "patterns-top-bar": {
+      "id": "patterns-top-bar",
+      "name": "TopBar",
+      "path": "./src/patterns/top-bar/top-bar.stories.tsx",
+      "import": "import { TopBar } from './top-bar';\nimport { hero } from '../../fixtures';",
+      "stories": {
+        "patterns-top-bar--travel": {
+          "id": "patterns-top-bar--travel",
+          "name": "Travel",
+          "snippet": "const Travel = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"у Острога\"\n    forces={hero.forces}\n    silver={hero.silver}\n    level={hero.level}\n  />\n);",
+          "template": [
+            "const Travel = () => (\n  <TopBar",
+            {
+              "kind": "attr",
+              "arg": "region",
+              "text": "\n    region=\"ЗАРЕЧЬЕ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "place",
+              "text": "\n    place=\"у Острога\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "forces",
+              "text": "\n    forces={hero.forces}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "silver",
+              "text": "\n    silver={hero.silver}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={hero.level}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "region",
+                "place",
+                "forces",
+                "silver",
+                "level"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-top-bar--pushed-screen": {
+          "id": "patterns-top-bar--pushed-screen",
+          "name": "Pushed Screen",
+          "snippet": "const PushedScreen = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"у Острога\"\n    forces={hero.forces}\n    silver={hero.silver}\n    level={hero.level}\n    back={{ href: \"#map\", label: \"Вернуться на карту\" }}\n  />\n);",
+          "template": [
+            "const PushedScreen = () => (\n  <TopBar",
+            {
+              "kind": "attr",
+              "arg": "region",
+              "text": "\n    region=\"ЗАРЕЧЬЕ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "place",
+              "text": "\n    place=\"у Острога\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "forces",
+              "text": "\n    forces={hero.forces}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "silver",
+              "text": "\n    silver={hero.silver}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={hero.level}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "back",
+              "text": "\n    back={{ href: \"#map\", label: \"Вернуться на карту\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "region",
+                "place",
+                "forces",
+                "silver",
+                "level",
+                "back"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-top-bar--combat": {
+          "id": "patterns-top-bar--combat",
+          "name": "Combat",
+          "snippet": "const Combat = () => (\n  <TopBar\n    region=\"ЗАРЕЧЬЕ\"\n    place=\"Заброшенная весь\"\n    forces={hero.forces}\n    silver={hero.silver}\n    level={hero.level}\n    back={{ href: \"#map\", label: \"Покинуть бой и вернуться на карту\", retreat: true }}\n  />\n);",
+          "template": [
+            "const Combat = () => (\n  <TopBar",
+            {
+              "kind": "attr",
+              "arg": "region",
+              "text": "\n    region=\"ЗАРЕЧЬЕ\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "place",
+              "text": "\n    place=\"Заброшенная весь\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "forces",
+              "text": "\n    forces={hero.forces}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "silver",
+              "text": "\n    silver={hero.silver}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={hero.level}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "back",
+              "text": "\n    back={{ href: \"#map\", label: \"Покинуть бой и вернуться на карту\", retreat: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "region",
+                "place",
+                "forces",
+                "silver",
+                "level",
+                "back"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

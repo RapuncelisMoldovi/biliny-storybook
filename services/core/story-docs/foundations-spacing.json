@@ -1,0 +1,28 @@
+{
+  "components": {
+    "foundations-spacing": {
+      "id": "foundations-spacing",
+      "name": "Spacing",
+      "path": "./src/foundations/spacing.stories.tsx",
+      "stories": {
+        "foundations-spacing--scale": {
+          "id": "foundations-spacing--scale",
+          "name": "Scale",
+          "snippet": "const Scale = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    {SCALE.map((step) => (\n      <div key={step} className=\"sb-row\" style={{ gap: 16 }}>\n        <code style={{ width: 48 }}>{step}</code>\n        <span style={{ width: step, height: 24, background: \"var(--gold)\", borderRadius: 2 }} />\n        <span className=\"muted\" style={{ fontSize: 12 }}>\n          {step === 4 && \"иконка и подпись, бейдж\"}\n          {step === 8 && \"строки, ячейки, панели инструментов\"}\n          {step === 12 && \"внутри блока, под заголовком\"}\n          {step === 16 && \"между блоками в колонке\"}\n          {step === 20 && \"отступ контейнера\"}\n          {step === 24 && \"край экрана, вокруг разделителя\"}\n          {step === 32 && \"заголовок экрана, прижатый к краю\"}\n        </span>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Scale = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    {SCALE.map((step) => (\n      <div key={step} className=\"sb-row\" style={{ gap: 16 }}>\n        <code style={{ width: 48 }}>{step}</code>\n        <span style={{ width: step, height: 24, background: \"var(--gold)\", borderRadius: 2 }} />\n        <span className=\"muted\" style={{ fontSize: 12 }}>\n          {step === 4 && \"иконка и подпись, бейдж\"}\n          {step === 8 && \"строки, ячейки, панели инструментов\"}\n          {step === 12 && \"внутри блока, под заголовком\"}\n          {step === 16 && \"между блоками в колонке\"}\n          {step === 20 && \"отступ контейнера\"}\n          {step === 24 && \"край экрана, вокруг разделителя\"}\n          {step === 32 && \"заголовок экрана, прижатый к краю\"}\n        </span>\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "foundations-spacing--grid-overlay": {
+          "id": "foundations-spacing--grid-overlay",
+          "name": "Grid Overlay",
+          "snippet": "const GridOverlay = () => (\n  <div className=\"sb-root\" data-grid=\"on\" style={{ width: 480 }}>\n    <div className=\"panel panel--padded\" style={{ margin: 24 }}>\n      <p className=\"cap\">Включи «4 px grid» в панели инструментов</p>\n      <p className=\"muted\" style={{ marginTop: 8, fontSize: 12 }}>\n        Красная сетка показывает шаг. Всё, что не попадает на линии, — ошибка раскладки.\n      </p>\n    </div>\n  </div>\n);",
+          "template": [
+            "const GridOverlay = () => (\n  <div className=\"sb-root\" data-grid=\"on\" style={{ width: 480 }}>\n    <div className=\"panel panel--padded\" style={{ margin: 24 }}>\n      <p className=\"cap\">Включи «4 px grid» в панели инструментов</p>\n      <p className=\"muted\" style={{ marginTop: 8, fontSize: 12 }}>\n        Красная сетка показывает шаг. Всё, что не попадает на линии, — ошибка раскладки.\n      </p>\n    </div>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

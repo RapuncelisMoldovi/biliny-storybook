@@ -1,0 +1,116 @@
+{
+  "components": {
+    "screens-путешествие": {
+      "id": "screens-путешествие",
+      "path": "./src/screens/travel/travel-screen.stories.tsx",
+      "name": "TravelScreen",
+      "description": "«Путешествие»: the root screen. Rail, map, one action.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TravelScreen",
+        "exportName": "TravelScreen",
+        "filePath": "src/screens/travel/travel-screen.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"full\" | \"loading\" | \"empty\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"full\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"empty\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"full\""
+            },
+            "parent": {
+              "name": "TravelScreenProps",
+              "fileName": "src/screens/travel/travel-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/travel/travel-screen.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"ostrog\""
+            },
+            "parent": {
+              "name": "TravelScreenProps",
+              "fileName": "src/screens/travel/travel-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/travel/travel-screen.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"full\" | \"loading\" | \"empty\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "full",
+              "loading",
+              "empty",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"full\" | \"loading\" | \"empty\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "\"full\""
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"ostrog\""
+            }
+          }
+        }
+      }
+    }
+  }
+}
