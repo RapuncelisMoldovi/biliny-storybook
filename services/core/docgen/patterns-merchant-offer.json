@@ -4,7 +4,7 @@
       "id": "patterns-merchant-offer",
       "path": "./src/patterns/merchant-offer/merchant-offer.stories.tsx",
       "name": "MerchantOffer",
-      "description": "One row of the merchant's stock. The price is silver; the button says what is missing.",
+      "description": "One row of the merchant's stock. The row's border carries the rarity colour.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "MerchantOffer",

@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">6/43 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">7/43 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">4/43 without API description</a><span class="filter-pill ok" aria-disabled="true">123 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">1/123 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">6/43 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">7/43 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">4/43 without API description</a><span class="filter-pill ok" aria-disabled="true">124 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">1/124 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -1026,7 +1026,7 @@ title?: string</code></pre>
     </div>
     <div class="meta" title="./src/components/bag-cell/bag-cell.stories.tsx">components-bag-cell · ./src/components/bag-cell/bag-cell.stories.tsx</div>
     
-    <div class="hint">44 px square with an 8 px gutter. Filled cells carry a category dot and a rarity tint.</div>
+    <div class="hint">44 px square with an 8 px gutter. The border carries rarity; the corner dot carries category.</div>
     
   </div>
 
@@ -2488,8 +2488,8 @@ import { enemy } from '../../fixtures';</code></pre>
     </div>
     <div class="meta" title="./src/components/equipment-slot/equipment-slot.stories.tsx">components-equipment-slot · ./src/components/equipment-slot/equipment-slot.stories.tsx</div>
     
-    <div class="hint">56 px square on an 84 px step with the caption 4 px below. Rarity changes the border
-colour and the 8 px shape badge; the item&#39;s name lives in the accessible name.</div>
+    <div class="hint">56 px square on an 84 px step with the caption 4 px below. Rarity is the border
+colour itself — no badge sits inside the slot.</div>
     
   </div>
 
@@ -3646,7 +3646,7 @@ tone?: &quot;neutral&quot; | &quot;bad&quot; | &quot;good&quot; | &quot;prayer&q
     </div>
     <div class="meta" title="./src/patterns/merchant-offer/merchant-offer.stories.tsx">patterns-merchant-offer · ./src/patterns/merchant-offer/merchant-offer.stories.tsx</div>
     
-    <div class="hint">One row of the merchant&#39;s stock. The price is silver; the button says what is missing.</div>
+    <div class="hint">One row of the merchant&#39;s stock. The row&#39;s border carries the rarity colour.</div>
     
   </div>
 
@@ -4524,7 +4524,7 @@ right: DollSlot[]</code></pre>
       <div class="badges">
         <label for="c-30-foundations-rarity-err" class="badge err as-toggle">API error</label>
         <label for="c-30-foundations-rarity-info" class="badge info as-toggle">1 info</label>
-        <label for="c-30-foundations-rarity-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-30-foundations-rarity-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -4556,7 +4556,7 @@ src/foundations/rarity.stories.tsx: (4:0)
 
 ./src/foundations/rarity.stories.tsx:
 import type { Meta, StoryObj } from &quot;@storybook/react-vite&quot;;
-import { RARITIES, RarityBadge, type Rarity } from &quot;../components/rarity/rarity&quot;;
+import { RARITIES, RarityFrame, type Rarity } from &quot;../components/rarity/rarity&quot;;
 
 const meta = {
   title: &quot;Foundations/Rarity&quot;,
@@ -4564,8 +4564,9 @@ const meta = {
     docs: {
       description: {
         component:
-          &quot;Six tiers, each with a colour, a shape and a multiplier. The shape is the accessible signal: a greyscale screenshot &quot; +
-          &quot;must still show which tier a slot is. The multiplier is data, used by the server.&quot;,
+          &quot;Rarity is carried by the colour of the item frame — there is no badge, shape or gem inside it. &quot; +
+          &quot;Bronze is ordinary, green is solid, blue is rare, purple is epic, orange is legendary, gold is divine. &quot; +
+          &quot;The tier name stays in the accessible name and the item tooltip, so it is never colour alone.&quot;,
       },
     },
   },
@@ -4575,12 +4576,12 @@ const meta = {
 export default meta;
 type Story = StoryObj&lt;typeof meta&gt;;
 
-export const Tiers: Story = {
+export const Frames: Story = {
   render: () =&gt; (
     &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
       {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
         &lt;div key={rarity} className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
-          &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
+          &lt;RarityFrame rarity={rarity} size={56} /&gt;
           &lt;span style={{ width: 120 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
           &lt;span className=&quot;muted num&quot; style={{ width: 64 }}&gt;
             {RARITIES[rarity].multiplier}
@@ -4594,17 +4595,38 @@ export const Tiers: Story = {
   ),
 };
 
-export const Greyscale: Story = {
+export const InContext: Story = {
   render: () =&gt; (
-    &lt;div style={{ filter: &quot;grayscale(1)&quot; }}&gt;
-      &lt;div className=&quot;sb-row&quot; style={{ gap: 24 }}&gt;
+    &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
+      &lt;p className=&quot;muted&quot; style={{ fontSize: 12 }}&gt;
+        Одна и та же рамка в трёх размерах: слот 56, ячейка мешка 44, строка торговца — рамка строки.
+      &lt;/p&gt;
+      &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
         {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
-          &lt;div key={rarity} className=&quot;sb-col&quot; style={{ alignItems: &quot;center&quot;, gap: 4 }}&gt;
-            &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
-            &lt;span style={{ fontSize: 12 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
-          &lt;/div&gt;
+          &lt;RarityFrame key={rarity} rarity={rarity} size={56} /&gt;
         ))}
       &lt;/div&gt;
+      &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
+        {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
+          &lt;RarityFrame key={rarity} rarity={rarity} size={44} radius={6} /&gt;
+        ))}
+      &lt;/div&gt;
+    &lt;/div&gt;
+  ),
+};
+
+export const Labels: Story = {
+  render: () =&gt; (
+    &lt;div className=&quot;sb-col&quot; style={{ gap: 8 }}&gt;
+      &lt;p&gt;Цвет — визуальный сигнал; имя редкости остаётся текстом:&lt;/p&gt;
+      {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
+        &lt;div key={rarity} className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
+          &lt;RarityFrame rarity={rarity} size={32} radius={6} label={RARITIES[rarity].name} /&gt;
+          &lt;span&gt;
+            {RARITIES[rarity].name} · {RARITIES[rarity].multiplier}
+          &lt;/span&gt;
+        &lt;/div&gt;
+      ))}
     &lt;/div&gt;
   ),
 };
@@ -4629,22 +4651,22 @@ export const Greyscale: Story = {
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { RarityBadge } from '../components/rarity/rarity';</code></pre>
+                <pre><code>import { RarityFrame } from '../components/rarity/rarity';</code></pre>
               </div>
           
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Tiers</span>
+                <span class="ex-name">Frames</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Tiers = () =&gt; (
+              <pre><code>const Frames = () =&gt; (
   &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
     {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
       &lt;div key={rarity} className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
-        &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
+        &lt;RarityFrame rarity={rarity} size={56} /&gt;
         &lt;span style={{ width: 120 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
         &lt;span className=&quot;muted num&quot; style={{ width: 64 }}&gt;
           {RARITIES[rarity].multiplier}
@@ -4660,21 +4682,48 @@ export const Greyscale: Story = {
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Greyscale</span>
+                <span class="ex-name">In Context</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Greyscale = () =&gt; (
-  &lt;div style={{ filter: &quot;grayscale(1)&quot; }}&gt;
-    &lt;div className=&quot;sb-row&quot; style={{ gap: 24 }}&gt;
+              <pre><code>const InContext = () =&gt; (
+  &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
+    &lt;p className=&quot;muted&quot; style={{ fontSize: 12 }}&gt;
+      Одна и та же рамка в трёх размерах: слот 56, ячейка мешка 44, строка торговца — рамка строки.
+    &lt;/p&gt;
+    &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
       {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
-        &lt;div key={rarity} className=&quot;sb-col&quot; style={{ alignItems: &quot;center&quot;, gap: 4 }}&gt;
-          &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
-          &lt;span style={{ fontSize: 12 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
-        &lt;/div&gt;
+        &lt;RarityFrame key={rarity} rarity={rarity} size={56} /&gt;
       ))}
     &lt;/div&gt;
+    &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
+      {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
+        &lt;RarityFrame key={rarity} rarity={rarity} size={44} radius={6} /&gt;
+      ))}
+    &lt;/div&gt;
+  &lt;/div&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Labels</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Labels = () =&gt; (
+  &lt;div className=&quot;sb-col&quot; style={{ gap: 8 }}&gt;
+    &lt;p&gt;Цвет — визуальный сигнал; имя редкости остаётся текстом:&lt;/p&gt;
+    {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
+      &lt;div key={rarity} className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
+        &lt;RarityFrame rarity={rarity} size={32} radius={6} label={RARITIES[rarity].name} /&gt;
+        &lt;span&gt;
+          {RARITIES[rarity].name} · {RARITIES[rarity].multiplier}
+        &lt;/span&gt;
+      &lt;/div&gt;
+    ))}
   &lt;/div&gt;
 );</code></pre>
               
@@ -4685,7 +4734,7 @@ export const Greyscale: Story = {
   </div>
 </article>
 <article
-  id="components-rarity-badge"
+  id="components-rarity-frame"
   class="card 
   no-error
   no-info
@@ -4694,32 +4743,33 @@ export const Greyscale: Story = {
   
   no-doc-error"
   role="listitem"
-  aria-label="RarityBadge">
+  aria-label="RarityFrame">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-ok"></span> RarityBadge</h2>
+      <h2><span class="status-dot dot-ok"></span> RarityFrame</h2>
       <div class="badges">
-        <label for="c-31-components-rarity-badge-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-31-components-rarity-frame-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-31-components-rarity-badge-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-31-components-rarity-frame-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
     </div>
-    <div class="meta" title="./src/components/rarity/rarity.stories.tsx">components-rarity-badge · ./src/components/rarity/rarity.stories.tsx</div>
+    <div class="meta" title="./src/components/rarity/rarity.stories.tsx">components-rarity-frame · ./src/components/rarity/rarity.stories.tsx</div>
     
-    <div class="hint">Shape carries the tier: outline square, filled square, diamond, ringed diamond,
-glowing diamond, diamond with an inner dot. Colour alone is never the signal.</div>
+    <div class="hint">Rarity lives in the frame colour, not in a badge inside it. The tier name stays
+available as text — the slot&#39;s accessible name, the tooltip and the docs — so the
+colour is the visual signal, not the only one.</div>
     
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-31-components-rarity-badge-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-31-components-rarity-frame-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-31-components-rarity-badge-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-31-components-rarity-frame-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4729,21 +4779,32 @@ glowing diamond, diamond with an inner dot. Colour alone is never the signal.</d
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">3 prop types</span>
+              <span class="badge ok">7 prop types</span>
             </div>
-            <pre><code>Component: src\components\rarity\rarity.tsx::RarityBadge</code></pre>
+            <pre><code>Component: src\components\rarity\rarity.tsx::RarityFrame</code></pre>
             <pre><code>Props:</code></pre>
-            <pre><code>rarity: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&quot; | &quot;legendary&quot; | &quot;divine&quot;
+            <pre><code>children?: ReactNode
+
+className?: string
 
 /**
- * Badge size: the 8 px slot marker or the 12 px inline marker.
+ * Accessible name. Omit for a decorative frame.
  */
-size?: &quot;sm&quot; | &quot;md&quot; = &quot;sm&quot;
+label?: string
 
 /**
- * Shows the Russian tier name next to the shape.
+ * Frame corner radius; defaults to the panel radius.
  */
-withLabel?: boolean = false</code></pre>
+radius?: number = 8
+
+rarity: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&quot; | &quot;legendary&quot; | &quot;divine&quot;
+
+/**
+ * Square size in pixels; 56 is the equipment slot, 44 the bag cell.
+ */
+size?: number = 56
+
+style?: CSSProperties</code></pre>
           </div>
         </div>
     
@@ -4755,7 +4816,7 @@ withLabel?: boolean = false</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { RarityBadge } from './rarity';</code></pre>
+                <pre><code>import { RarityFrame } from './rarity';</code></pre>
               </div>
           
           
@@ -4766,7 +4827,7 @@ withLabel?: boolean = false</code></pre>
               </div>
               
               
-              <pre><code>const Rare = () =&gt; &lt;RarityBadge rarity=&quot;rare&quot; withLabel size=&quot;md&quot; /&gt;;</code></pre>
+              <pre><code>const Rare = () =&gt; &lt;RarityFrame rarity=&quot;rare&quot; size={56} radius={8} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -4779,10 +4840,15 @@ withLabel?: boolean = false</code></pre>
               <pre><code>const AllTiers = () =&gt; (
   &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
     {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
-      &lt;div className=&quot;sb-row&quot; key={rarity} style={{ gap: 12 }}&gt;
-        &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
+      &lt;div className=&quot;sb-row&quot; key={rarity} style={{ gap: 16 }}&gt;
+        &lt;RarityFrame rarity={rarity} size={56} /&gt;
         &lt;span style={{ width: 120 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
-        &lt;span className=&quot;muted num&quot;&gt;{RARITIES[rarity].multiplier}&lt;/span&gt;
+        &lt;span className=&quot;muted num&quot; style={{ width: 64 }}&gt;
+          {RARITIES[rarity].multiplier}
+        &lt;/span&gt;
+        &lt;span className=&quot;dim&quot; style={{ fontSize: 12 }}&gt;
+          {rarity}
+        &lt;/span&gt;
       &lt;/div&gt;
     ))}
   &lt;/div&gt;
@@ -4791,15 +4857,15 @@ withLabel?: boolean = false</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Small Markers</span>
+                <span class="ex-name">Bag Sized</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const SmallMarkers = () =&gt; (
+              <pre><code>const BagSized = () =&gt; (
   &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
     {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
-      &lt;RarityBadge key={rarity} rarity={rarity} size=&quot;sm&quot; /&gt;
+      &lt;RarityFrame key={rarity} rarity={rarity} size={44} radius={6} /&gt;
     ))}
   &lt;/div&gt;
 );</code></pre>
@@ -6883,7 +6949,7 @@ export const ReducedMotion: Story = {
       <div class="badges">
         <label for="c-error-3-foundations-rarity-err" class="badge err as-toggle">API error</label>
         <label for="c-error-3-foundations-rarity-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-3-foundations-rarity-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-error-3-foundations-rarity-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -6915,7 +6981,7 @@ src/foundations/rarity.stories.tsx: (4:0)
 
 ./src/foundations/rarity.stories.tsx:
 import type { Meta, StoryObj } from &quot;@storybook/react-vite&quot;;
-import { RARITIES, RarityBadge, type Rarity } from &quot;../components/rarity/rarity&quot;;
+import { RARITIES, RarityFrame, type Rarity } from &quot;../components/rarity/rarity&quot;;
 
 const meta = {
   title: &quot;Foundations/Rarity&quot;,
@@ -6923,8 +6989,9 @@ const meta = {
     docs: {
       description: {
         component:
-          &quot;Six tiers, each with a colour, a shape and a multiplier. The shape is the accessible signal: a greyscale screenshot &quot; +
-          &quot;must still show which tier a slot is. The multiplier is data, used by the server.&quot;,
+          &quot;Rarity is carried by the colour of the item frame — there is no badge, shape or gem inside it. &quot; +
+          &quot;Bronze is ordinary, green is solid, blue is rare, purple is epic, orange is legendary, gold is divine. &quot; +
+          &quot;The tier name stays in the accessible name and the item tooltip, so it is never colour alone.&quot;,
       },
     },
   },
@@ -6934,12 +7001,12 @@ const meta = {
 export default meta;
 type Story = StoryObj&lt;typeof meta&gt;;
 
-export const Tiers: Story = {
+export const Frames: Story = {
   render: () =&gt; (
     &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
       {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
         &lt;div key={rarity} className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
-          &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
+          &lt;RarityFrame rarity={rarity} size={56} /&gt;
           &lt;span style={{ width: 120 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
           &lt;span className=&quot;muted num&quot; style={{ width: 64 }}&gt;
             {RARITIES[rarity].multiplier}
@@ -6953,17 +7020,38 @@ export const Tiers: Story = {
   ),
 };
 
-export const Greyscale: Story = {
+export const InContext: Story = {
   render: () =&gt; (
-    &lt;div style={{ filter: &quot;grayscale(1)&quot; }}&gt;
-      &lt;div className=&quot;sb-row&quot; style={{ gap: 24 }}&gt;
+    &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
+      &lt;p className=&quot;muted&quot; style={{ fontSize: 12 }}&gt;
+        Одна и та же рамка в трёх размерах: слот 56, ячейка мешка 44, строка торговца — рамка строки.
+      &lt;/p&gt;
+      &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
         {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
-          &lt;div key={rarity} className=&quot;sb-col&quot; style={{ alignItems: &quot;center&quot;, gap: 4 }}&gt;
-            &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
-            &lt;span style={{ fontSize: 12 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
-          &lt;/div&gt;
+          &lt;RarityFrame key={rarity} rarity={rarity} size={56} /&gt;
         ))}
       &lt;/div&gt;
+      &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
+        {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
+          &lt;RarityFrame key={rarity} rarity={rarity} size={44} radius={6} /&gt;
+        ))}
+      &lt;/div&gt;
+    &lt;/div&gt;
+  ),
+};
+
+export const Labels: Story = {
+  render: () =&gt; (
+    &lt;div className=&quot;sb-col&quot; style={{ gap: 8 }}&gt;
+      &lt;p&gt;Цвет — визуальный сигнал; имя редкости остаётся текстом:&lt;/p&gt;
+      {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
+        &lt;div key={rarity} className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
+          &lt;RarityFrame rarity={rarity} size={32} radius={6} label={RARITIES[rarity].name} /&gt;
+          &lt;span&gt;
+            {RARITIES[rarity].name} · {RARITIES[rarity].multiplier}
+          &lt;/span&gt;
+        &lt;/div&gt;
+      ))}
     &lt;/div&gt;
   ),
 };
@@ -6988,22 +7076,22 @@ export const Greyscale: Story = {
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { RarityBadge } from '../components/rarity/rarity';</code></pre>
+                <pre><code>import { RarityFrame } from '../components/rarity/rarity';</code></pre>
               </div>
           
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Tiers</span>
+                <span class="ex-name">Frames</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Tiers = () =&gt; (
+              <pre><code>const Frames = () =&gt; (
   &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
     {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
       &lt;div key={rarity} className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
-        &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
+        &lt;RarityFrame rarity={rarity} size={56} /&gt;
         &lt;span style={{ width: 120 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
         &lt;span className=&quot;muted num&quot; style={{ width: 64 }}&gt;
           {RARITIES[rarity].multiplier}
@@ -7019,21 +7107,48 @@ export const Greyscale: Story = {
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Greyscale</span>
+                <span class="ex-name">In Context</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Greyscale = () =&gt; (
-  &lt;div style={{ filter: &quot;grayscale(1)&quot; }}&gt;
-    &lt;div className=&quot;sb-row&quot; style={{ gap: 24 }}&gt;
+              <pre><code>const InContext = () =&gt; (
+  &lt;div className=&quot;sb-col&quot; style={{ gap: 12 }}&gt;
+    &lt;p className=&quot;muted&quot; style={{ fontSize: 12 }}&gt;
+      Одна и та же рамка в трёх размерах: слот 56, ячейка мешка 44, строка торговца — рамка строки.
+    &lt;/p&gt;
+    &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
       {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
-        &lt;div key={rarity} className=&quot;sb-col&quot; style={{ alignItems: &quot;center&quot;, gap: 4 }}&gt;
-          &lt;RarityBadge rarity={rarity} size=&quot;md&quot; /&gt;
-          &lt;span style={{ fontSize: 12 }}&gt;{RARITIES[rarity].name}&lt;/span&gt;
-        &lt;/div&gt;
+        &lt;RarityFrame key={rarity} rarity={rarity} size={56} /&gt;
       ))}
     &lt;/div&gt;
+    &lt;div className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
+      {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
+        &lt;RarityFrame key={rarity} rarity={rarity} size={44} radius={6} /&gt;
+      ))}
+    &lt;/div&gt;
+  &lt;/div&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Labels</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Labels = () =&gt; (
+  &lt;div className=&quot;sb-col&quot; style={{ gap: 8 }}&gt;
+    &lt;p&gt;Цвет — визуальный сигнал; имя редкости остаётся текстом:&lt;/p&gt;
+    {(Object.keys(RARITIES) as Rarity[]).map((rarity) =&gt; (
+      &lt;div key={rarity} className=&quot;sb-row&quot; style={{ gap: 12 }}&gt;
+        &lt;RarityFrame rarity={rarity} size={32} radius={6} label={RARITIES[rarity].name} /&gt;
+        &lt;span&gt;
+          {RARITIES[rarity].name} · {RARITIES[rarity].multiplier}
+        &lt;/span&gt;
+      &lt;/div&gt;
+    ))}
   &lt;/div&gt;
 );</code></pre>
               

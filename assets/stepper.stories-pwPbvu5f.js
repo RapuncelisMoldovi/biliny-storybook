@@ -1,0 +1,9 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t}from"./iframe-1b_f5eis.js";import{n,t as r}from"./stepper-C0rtJ_XN.js";var i,a,o,s,c,l,u;function d(){return(d=e((()=>{n(),i=t(),a={title:`Components/Stepper`,component:r,tags:[`autodocs`],parameters:{docs:{description:{component:`A 28 px square that spends or refunds one point. The label names the stat, not the glyph.`}}},args:{sign:`+`,label:`Добавить Силу`},argTypes:{sign:{control:`inline-radio`,options:[`+`,`−`]}}},o={},s={args:{sign:`−`,label:`Убрать Силу`}},c={args:{disabled:!0,label:`Добавить Силу — достигнут предел`}},l={render:()=>(0,i.jsxs)(`div`,{className:`sb-row`,style:{gap:8},children:[(0,i.jsx)(r,{sign:`−`,label:`Убрать Силу`}),(0,i.jsx)(r,{sign:`+`,label:`Добавить Силу`}),(0,i.jsx)(r,{sign:`+`,label:`Добавить Силу — достигнут предел`,disabled:!0})]})},u=[`Add`,`Remove`,`AtLimit`,`Pair`],o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{}`,...o.parameters?.docs?.source}}},s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{ args: { sign: "−", label: "Убрать Силу" } }`,...s.parameters?.docs?.source}}},c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{ args: { disabled: true, label: "Добавить Силу — достигнут предел" } }`,...c.parameters?.docs?.source}}},l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{
+  render: () => (
+    <div className="sb-row" style={{ gap: 8 }}>
+      <Stepper sign="−" label="Убрать Силу" />
+      <Stepper sign="+" label="Добавить Силу" />
+      <Stepper sign="+" label="Добавить Силу — достигнут предел" disabled />
+    </div>
+  ),
+}`,...l.parameters?.docs?.source}}}})))()}d();export{o as Add,c as AtLimit,l as Pair,s as Remove,u as __namedExportsOrder,a as default};

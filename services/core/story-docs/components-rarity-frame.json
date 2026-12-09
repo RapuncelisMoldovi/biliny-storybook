@@ -1,0 +1,68 @@
+{
+  "components": {
+    "components-rarity-frame": {
+      "id": "components-rarity-frame",
+      "name": "RarityFrame",
+      "path": "./src/components/rarity/rarity.stories.tsx",
+      "import": "import { RarityFrame } from './rarity';",
+      "stories": {
+        "components-rarity-frame--rare": {
+          "id": "components-rarity-frame--rare",
+          "name": "Rare",
+          "snippet": "const Rare = () => <RarityFrame rarity=\"rare\" size={56} radius={8} />;",
+          "template": [
+            "const Rare = () => <RarityFrame",
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": " rarity=\"rare\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={56}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": " radius={8}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rarity",
+                "size",
+                "radius"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-rarity-frame--all-tiers": {
+          "id": "components-rarity-frame--all-tiers",
+          "name": "All Tiers",
+          "snippet": "const AllTiers = () => (\n  <div className=\"sb-col\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <div className=\"sb-row\" key={rarity} style={{ gap: 16 }}>\n        <RarityFrame rarity={rarity} size={56} />\n        <span style={{ width: 120 }}>{RARITIES[rarity].name}</span>\n        <span className=\"muted num\" style={{ width: 64 }}>\n          {RARITIES[rarity].multiplier}\n        </span>\n        <span className=\"dim\" style={{ fontSize: 12 }}>\n          {rarity}\n        </span>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllTiers = () => (\n  <div className=\"sb-col\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <div className=\"sb-row\" key={rarity} style={{ gap: 16 }}>\n        <RarityFrame rarity={rarity} size={56} />\n        <span style={{ width: 120 }}>{RARITIES[rarity].name}</span>\n        <span className=\"muted num\" style={{ width: 64 }}>\n          {RARITIES[rarity].multiplier}\n        </span>\n        <span className=\"dim\" style={{ fontSize: 12 }}>\n          {rarity}\n        </span>\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-rarity-frame--bag-sized": {
+          "id": "components-rarity-frame--bag-sized",
+          "name": "Bag Sized",
+          "snippet": "const BagSized = () => (\n  <div className=\"sb-row\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <RarityFrame key={rarity} rarity={rarity} size={44} radius={6} />\n    ))}\n  </div>\n);",
+          "template": [
+            "const BagSized = () => (\n  <div className=\"sb-row\" style={{ gap: 12 }}>\n    {(Object.keys(RARITIES) as Rarity[]).map((rarity) => (\n      <RarityFrame key={rarity} rarity={rarity} size={44} radius={6} />\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

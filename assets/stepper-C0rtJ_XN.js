@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t}from"./iframe-1b_f5eis.js";function n({sign:e,disabled:t=!1,label:n,onClick:i}){return(0,r.jsx)(`button`,{type:`button`,className:`stepper`,"aria-label":n,disabled:t,onClick:i,children:(0,r.jsx)(`span`,{"aria-hidden":`true`,children:e})})}var r;function i(){return(i=e((()=>{r=t()})))()}export{i as n,n as t};

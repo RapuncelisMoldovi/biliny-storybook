@@ -4,7 +4,7 @@
       "id": "components-equipment-slot",
       "path": "./src/components/equipment-slot/equipment-slot.stories.tsx",
       "name": "EquipmentSlot",
-      "description": "56 px square on an 84 px step with the caption 4 px below. Rarity changes the border\ncolour and the 8 px shape badge; the item's name lives in the accessible name.",
+      "description": "56 px square on an 84 px step with the caption 4 px below. Rarity is the border\ncolour itself — no badge sits inside the slot.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "EquipmentSlot",

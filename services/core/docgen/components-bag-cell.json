@@ -4,7 +4,7 @@
       "id": "components-bag-cell",
       "path": "./src/components/bag-cell/bag-cell.stories.tsx",
       "name": "BagCell",
-      "description": "44 px square with an 8 px gutter. Filled cells carry a category dot and a rarity tint.",
+      "description": "44 px square with an 8 px gutter. The border carries rarity; the corner dot carries category.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "BagCell",

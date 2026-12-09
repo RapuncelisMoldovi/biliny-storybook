@@ -1,0 +1,286 @@
+{
+  "components": {
+    "components-rarity-frame": {
+      "id": "components-rarity-frame",
+      "path": "./src/components/rarity/rarity.stories.tsx",
+      "name": "RarityFrame",
+      "description": "Rarity lives in the frame colour, not in a badge inside it. The tier name stays\navailable as text — the slot's accessible name, the tooltip and the docs — so the\ncolour is the visual signal, not the only one.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RarityFrame",
+        "exportName": "RarityFrame",
+        "filePath": "src/components/rarity/rarity.tsx",
+        "props": {
+          "rarity": {
+            "name": "rarity",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+              "value": [
+                {
+                  "value": "\"common\""
+                },
+                {
+                  "value": "\"solid\""
+                },
+                {
+                  "value": "\"rare\""
+                },
+                {
+                  "value": "\"epic\""
+                },
+                {
+                  "value": "\"legendary\""
+                },
+                {
+                  "value": "\"divine\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RarityFrameProps",
+              "fileName": "src/components/rarity/rarity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/rarity/rarity.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Square size in pixels; 56 is the equipment slot, 44 the bag cell.",
+            "defaultValue": {
+              "value": "56"
+            },
+            "parent": {
+              "name": "RarityFrameProps",
+              "fileName": "src/components/rarity/rarity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/rarity/rarity.tsx"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Frame corner radius; defaults to the panel radius.",
+            "defaultValue": {
+              "value": "8"
+            },
+            "parent": {
+              "name": "RarityFrameProps",
+              "fileName": "src/components/rarity/rarity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/rarity/rarity.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name. Omit for a decorative frame.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RarityFrameProps",
+              "fileName": "src/components/rarity/rarity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/rarity/rarity.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RarityFrameProps",
+              "fileName": "src/components/rarity/rarity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/rarity/rarity.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RarityFrameProps",
+              "fileName": "src/components/rarity/rarity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/rarity/rarity.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RarityFrameProps",
+              "fileName": "src/components/rarity/rarity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/rarity/rarity.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "rarity": {
+          "name": "rarity",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\"",
+            "name": "enum",
+            "value": [
+              "common",
+              "solid",
+              "rare",
+              "epic",
+              "legendary",
+              "divine"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"common\" | \"solid\" | \"rare\" | \"epic\" | \"legendary\" | \"divine\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Square size in pixels; 56 is the equipment slot, 44 the bag cell.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "56"
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "Frame corner radius; defaults to the panel radius.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible name. Omit for a decorative frame.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}
