@@ -2,64 +2,64 @@
 export const tokens = {
   "color": {
     "bg": {
-      "value": "#13100c",
+      "value": "#0a0806",
       "use": "screen background",
       "contrast": "—"
     },
     "panel": {
-      "value": "#1e1a14",
-      "use": "panels",
+      "value": "#19130d",
+      "use": "forged panels",
       "contrast": "—"
     },
     "panel-2": {
-      "value": "#181410",
+      "value": "#211811",
       "use": "raised panel, rails",
       "contrast": "—"
     },
     "bar-bg": {
-      "value": "#161310",
+      "value": "#110d09",
       "use": "top bar and action bar",
       "contrast": "—"
     },
     "line": {
-      "value": "#3b3227",
+      "value": "#3f3123",
       "use": "dividers, decorative only",
       "contrast": "—"
     },
     "border": {
-      "value": "#7d6a4f",
+      "value": "#8c6936",
       "use": "interactive borders",
-      "contrast": "3.3:1 panel · 3.7:1 bg"
+      "contrast": "forged gold edge"
     },
     "text": {
-      "value": "#ece0c8",
+      "value": "#e8dcc8",
       "use": "body text",
-      "contrast": "13.2:1 panel · 14.5:1 bg"
+      "contrast": "parchment on void"
     },
     "muted": {
-      "value": "#b3a68d",
+      "value": "#a39278",
       "use": "secondary text",
-      "contrast": "7.2:1 panel · 7.9:1 bg"
+      "contrast": "secondary parchment"
     },
     "dim": {
-      "value": "#9a8c74",
+      "value": "#8f7f67",
       "use": "metadata and captions",
-      "contrast": "5.3:1 panel · 5.8:1 bg"
+      "contrast": "captions"
     },
     "gold": {
-      "value": "#c9a227",
+      "value": "#c9973f",
       "use": "accent and values",
-      "contrast": "7.2:1 panel · 7.8:1 bg"
+      "contrast": "warm gold"
     },
     "gold-bright": {
-      "value": "#f0d98a",
+      "value": "#e8bc60",
       "use": "headings and focus",
-      "contrast": "12.4:1 panel · 13.5:1 bg"
+      "contrast": "bright gold"
     },
     "focus": {
-      "value": "#f0d98a",
+      "value": "#e8bc60",
       "use": "focus ring",
-      "contrast": "12.4:1 panel · 13.5:1 bg"
+      "contrast": "bright gold"
     },
     "blood": {
       "value": "#a8402c",
@@ -335,6 +335,82 @@ export const tokens = {
       "value": "#000",
       "use": "CSS mask stencil",
       "contrast": "—"
+    },
+    "iron-btn": {
+      "value": "linear-gradient(180deg, #2b2117 0%, #18120c 100%)",
+      "use": "forged button fill"
+    },
+    "iron-btn-hover": {
+      "value": "linear-gradient(180deg, #3a2c1f 0%, #221912 100%)",
+      "use": "forged button hover"
+    },
+    "gold-btn": {
+      "value": "linear-gradient(180deg, #a87932 0%, #6b4919 52%, #4d330f 100%)",
+      "use": "primary gold button"
+    },
+    "gold-btn-hover": {
+      "value": "linear-gradient(180deg, #c28e3e 0%, #805921 52%, #5e3f14 100%)",
+      "use": "primary gold button hover"
+    },
+    "parchment": {
+      "value": "#fff8e6",
+      "use": "text on a gold button"
+    },
+    "rarity-common": {
+      "value": "#8f8b84",
+      "use": "common frame, from the prototype"
+    },
+    "rarity-solid": {
+      "value": "#4ea83c",
+      "use": "solid frame, from the prototype"
+    },
+    "rarity-rare": {
+      "value": "#3c74c2",
+      "use": "rare frame, from the prototype"
+    },
+    "rarity-epic": {
+      "value": "#9155cc",
+      "use": "epic frame, from the prototype"
+    },
+    "rarity-legend": {
+      "value": "#de852c",
+      "use": "legendary frame, from the prototype"
+    },
+    "rarity-divine": {
+      "value": "#e85820",
+      "use": "divine frame, from the prototype"
+    },
+    "hp-border": {
+      "value": "#522823",
+      "use": "health track edge"
+    },
+    "sp-border": {
+      "value": "#243c4f",
+      "use": "spirit track edge"
+    },
+    "bar-hp": {
+      "value": "linear-gradient(90deg, #751515, #b82525, #e03e3e)",
+      "use": "health fill"
+    },
+    "bar-sp": {
+      "value": "linear-gradient(90deg, #16486b, #2878b0, #4ab0f0)",
+      "use": "spirit fill"
+    },
+    "bar-enemy": {
+      "value": "linear-gradient(90deg, #8f1d1d, #c92a2a, #ef4444)",
+      "use": "enemy health fill"
+    },
+    "toast-info": {
+      "value": "#17263b",
+      "use": "info toast"
+    },
+    "toast-good": {
+      "value": "#193316",
+      "use": "success toast"
+    },
+    "toast-bad": {
+      "value": "#381416",
+      "use": "danger toast"
     }
   },
   "space": {
@@ -347,16 +423,17 @@ export const tokens = {
     "32": "32px"
   },
   "radius": {
-    "panel": "8px",
-    "button": "6px",
-    "control": "6px",
-    "pill": "999px",
-    "cell": "6px",
-    "badge": "4px"
+    "panel": "0px",
+    "button": "0px",
+    "control": "0px",
+    "pill": "0px",
+    "cell": "0px",
+    "badge": "0px"
   },
   "font": {
-    "serif": "Georgia, \"Times New Roman\", serif",
-    "sans": "Arial, \"Segoe UI\", sans-serif",
+    "display": "Cinzel, Georgia, serif",
+    "serif": "\"Cormorant Garamond\", Georgia, serif",
+    "sans": "Inter, Arial, \"Segoe UI\", sans-serif",
     "mono": "Consolas, \"Courier New\", monospace"
   },
   "size": {

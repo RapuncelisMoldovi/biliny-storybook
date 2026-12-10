@@ -1,8 +1,8 @@
 # Былины · Storybook
 
-A standalone React + TypeScript gallery for the visual language of «Былины»: tokens, primitives,
-patterns, their states and the real Russian copy. It is the reference a designer, a front-end
-developer and a tester open before they touch the game client.
+A standalone React + TypeScript gallery for «Былины». The design base is the clickable prototype
+in the game repository (`prototype/`). This gallery mirrors its components and their states.
+It does not invent a second look.
 
 This repository is separate on purpose. It is a design and QA artifact, not application code: it never
 talks to a server, never computes game state and never ships inside the client. The eventual client
@@ -27,9 +27,9 @@ npm run build-storybook
 | Area | Count | Where |
 |---|---|---|
 | Foundations | 7 pages | `src/foundations` |
-| Primitives | 17 components | `src/components/*` |
-| Patterns | 11 compositions | `src/patterns/*` |
-| Stories | 114 | co-located with their component |
+| Primitives | 22 components | `src/components/*` |
+| Patterns | 13 compositions | `src/patterns/*` |
+| Stories | 130 | co-located with their component |
 
 The gallery is components and patterns only. Working screens live in the game repository's `mockups/`
 and client; no screen copy is kept here.
@@ -59,9 +59,9 @@ Rules the layout enforces:
 `npm run tokens` after an edit; it regenerates `tokens.css` and `tokens.ts`. A raw hex outside the
 generated file fails `npm run check`.
 
-The palette, spacing scale and component metrics come from `docs/ui/design-system.md` in the game
-repository. One discrepancy is recorded in `docs/decisions.md`: `--muted` is documented as 5.5:1,
-6.4:1 and 7.2:1 in different files; the measured value is used here.
+The palette and the component states come from the forged prototype (`prototype/styles.css` and
+`prototype/screens/` in the game repository). The 4 px spacing grid still comes from
+`docs/ui/design-system.md`. One older contrast note remains in `docs/decisions.md`.
 
 ## Fixtures
 

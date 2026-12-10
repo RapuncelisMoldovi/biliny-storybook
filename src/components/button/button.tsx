@@ -7,7 +7,7 @@ export type ButtonVariant = "default" | "primary" | "gold" | "blue" | "ghost";
 export type ButtonProps = {
   /** Visual size. Height is fixed: 32, 44 or 52. */
   size?: ButtonSize;
-  /** The one main action is `primary`; `gold` is reserved for the ultimate. */
+  /** `primary` and `gold` share the confirming gold fill from the prototype. */
   variant?: ButtonVariant;
   /** Optional 16 px glyph, decorative by default. */
   icon?: ReactNode;

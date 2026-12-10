@@ -9,9 +9,9 @@ const meta = {
     docs: {
       description: {
         component:
-          "The workhorse action. Three fixed heights (32 / 44 / 52), five variants, one radius. " +
-          "With `href` it renders a real anchor, so Ctrl-click and middle-click survive; everything else is a native button. " +
-          "One `primary` per view; `gold` is reserved for the ultimate; a disabled button keeps its label.",
+          "Forged button from the prototype. Iron is the workhorse; gold confirms (К вылазке, Надеть). " +
+          "Hover lifts and flashes a sheen. Disabled fades to 40% opacity; a gold button also greys out. " +
+          "With `href` it renders a real anchor.",
       },
     },
   },
@@ -70,7 +70,7 @@ export const SizesAndVariants: Story = {
   },
 };
 
-/** Default is the workhorse; primary is the single main action; gold marks the ultimate; blue marks a prayer; ghost is quiet. */
+/** Iron is the ordinary action. Primary and gold share the confirming gold fill from the prototype. */
 export const Variants: Story = {
   render: () => row(
     <>

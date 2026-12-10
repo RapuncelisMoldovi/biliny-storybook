@@ -7,7 +7,7 @@ const meta = {
   tags: ["autodocs"],
   parameters: {
     docs: {
-      description: { component: "The base surface. A 1 px decorative divider border and an 8 px radius; content owns its own padding." },
+      description: { component: "The forged surface. A gold-iron edge, a rivet in each corner, and no radius. Content owns its own padding." },
     },
   },
   args: { children: "Содержимое панели", label: "Панель" },

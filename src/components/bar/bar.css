@@ -1,33 +1,42 @@
 .bar {
-  height: 10px;
+  height: 8px;
   overflow: hidden;
-  border-radius: 5px;
-  background: var(--track);
+  border: 1px solid var(--hp-border);
+  border-radius: 0;
+  background: var(--bar-bg);
 }
 
 .bar > i {
   display: block;
   height: 100%;
-  border-radius: inherit;
+  border-radius: 0;
+  background: var(--bar-hp);
   transition: width 240ms var(--ease);
 }
 
 .bar--sm {
-  height: 6px;
-  border-radius: 3px;
+  height: 8px;
 }
 
 .bar--lg {
-  height: 14px;
-  border-radius: 7px;
+  height: 12px;
+  border-color: var(--blood-border);
+}
+
+.bar--lg > i {
+  background: var(--bar-enemy);
 }
 
 .bar--hp > i {
-  background: var(--blood);
+  background: var(--bar-hp);
+}
+
+.bar--sp {
+  border-color: var(--sp-border);
 }
 
 .bar--sp > i {
-  background: var(--blue-fill);
+  background: var(--bar-sp);
 }
 
 .bar--xp > i {

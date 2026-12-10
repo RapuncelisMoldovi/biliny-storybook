@@ -6,8 +6,8 @@ const meta = {
     docs: {
       description: {
         component:
-          "Three families and seven sizes. Georgia carries names and values, Arial carries controls and body, Consolas carries " +
-          "the log. Nothing is below 12 px; numbers are tabular everywhere a value can change.",
+          "Cinzel carries screen titles, Cormorant Garamond carries names and the log, Inter carries controls. " +
+          "Nothing is below 12 px; numbers are tabular everywhere a value can change.",
       },
     },
   },
@@ -21,25 +21,25 @@ export const Scale: Story = {
   render: () => (
     <div className="sb-col" style={{ gap: 16 }}>
       <div>
-        <p className="cap">Имя экрана · Georgia 26–28 / 700</p>
-        <p style={{ fontFamily: "var(--serif)", fontSize: 28, fontWeight: 700 }}>Заброшенная весь</p>
+        <p className="cap">Имя экрана · Cinzel 26–28 / 700</p>
+        <p style={{ fontFamily: "var(--display)", fontSize: 28, fontWeight: 700 }}>Заброшенная весь</p>
       </div>
       <div>
-        <p className="cap">Заголовок блока · Georgia 14 / 700</p>
-        <p style={{ fontFamily: "var(--serif)", fontSize: 14, fontWeight: 700, letterSpacing: "0.06em", color: "var(--gold-bright)" }}>
+        <p className="cap">Заголовок блока · Cinzel 14 / 700</p>
+        <p style={{ fontFamily: "var(--display)", fontSize: 14, fontWeight: 700, letterSpacing: "0.06em", color: "var(--gold-bright)" }}>
           ХАРАКТЕРИСТИКИ
         </p>
       </div>
       <div>
-        <p className="cap">Основной текст · Arial 14 / 400</p>
+        <p className="cap">Основной текст · Inter 14 / 400</p>
         <p>Упырь вцепился — кровотечение. Следующий раунд он отдыхает.</p>
       </div>
       <div>
-        <p className="cap">Значение · Georgia 16 / 700</p>
+        <p className="cap">Значение · Cormorant Garamond 16 / 700</p>
         <p style={{ fontFamily: "var(--serif)", fontSize: 16, fontWeight: 700 }}>38 / 80</p>
       </div>
       <div>
-        <p className="cap">Второстепенное · Arial 12 / 400</p>
+        <p className="cap">Второстепенное · Inter 12 / 400</p>
         <p className="muted">ур. 2 · нежить · привычка: вцепиться</p>
       </div>
       <div>

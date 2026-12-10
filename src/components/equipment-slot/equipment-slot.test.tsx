@@ -32,11 +32,13 @@ describe("EquipmentSlot", () => {
     expect(document.querySelector(".equip__caption--selected")).toHaveTextContent("Оружие");
   });
 
-  it("puts three motes of dust inside a divine frame, and nowhere else", () => {
+  it("marks a divine slot with the prototype frame class, and only that slot", () => {
     const { rerender } = render(<EquipmentSlot slotName="Амулет" itemName="Оберег Сварога" rarity="divine" />);
-    expect(document.querySelectorAll(".divine-sparkles i")).toHaveLength(3);
+    expect(screen.getByRole("button", { name: "Амулет: Оберег Сварога" })).toHaveClass("equip__slot--divine");
+    expect(document.querySelector(".divine-sparkles")).toBeNull();
 
     rerender(<EquipmentSlot slotName="Амулет" itemName="Оберег" rarity="epic" />);
-    expect(document.querySelector(".divine-sparkles")).toBeNull();
+    expect(screen.getByRole("button", { name: "Амулет: Оберег" })).toHaveClass("equip__slot--epic");
+    expect(screen.getByRole("button", { name: "Амулет: Оберег" })).not.toHaveClass("equip__slot--divine");
   });
 });

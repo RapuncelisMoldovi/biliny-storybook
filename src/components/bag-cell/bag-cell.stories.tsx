@@ -32,9 +32,8 @@ const meta = {
     docs: {
       description: {
         component:
-          "44 px bag cell, 8 px gutter, 14 columns. A filled cell carries a 2 px rarity frame and a 32 px item image; " +
-          "an empty cell is still a focusable 44 px target with a 1 px muted frame. Recommended adds the gold ring " +
-          "and the word «рекомендуется» to the accessible name. Colour is never the only rarity signal: the name carries the word.",
+          "44 px bag cell from the prototype, 8 px gutter, 14 columns. A filled cell carries a 2 px rarity frame, " +
+          "a diamond pip and a 32 px item image. Recommended pulses and adds «рекомендуется» to the accessible name.",
       },
     },
   },

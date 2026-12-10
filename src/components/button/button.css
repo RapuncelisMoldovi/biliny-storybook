@@ -1,4 +1,6 @@
 .btn {
+  position: relative;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -7,7 +9,7 @@
   padding: 0 16px;
   border: 1px solid var(--border);
   border-radius: var(--r-button);
-  background: var(--panel-2);
+  background: var(--iron-btn);
   color: var(--text);
   font-family: var(--sans);
   font-size: var(--fs-14);
@@ -22,9 +24,26 @@
     transform 80ms var(--ease);
 }
 
+.btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, var(--divine-sheen-soft), transparent);
+  transform: skewX(-24deg);
+  transition: left 440ms var(--ease);
+  pointer-events: none;
+}
+
+.btn:hover::before {
+  left: 150%;
+}
+
 .btn:hover {
-  border-color: var(--hover-border);
-  background: var(--hover);
+  border-color: var(--gold-bright);
+  background: var(--iron-btn-hover);
 }
 
 .btn:active {
@@ -36,17 +55,17 @@
   outline-offset: 2px;
 }
 
-.btn:disabled {
-  border-color: var(--line);
-  background: var(--disabled-bg);
-  color: var(--disabled-text);
+.btn:disabled,
+.btn:disabled:hover {
+  opacity: 0.4;
   cursor: not-allowed;
   transform: none;
 }
 
-.btn:disabled:hover {
-  border-color: var(--line);
-  background: var(--disabled-bg);
+.btn--primary:disabled,
+.btn--gold:disabled {
+  opacity: 0.36;
+  filter: grayscale(0.8);
 }
 
 .btn--sm {
@@ -79,25 +98,17 @@
   color: var(--text);
 }
 
-.btn--primary {
-  border-color: var(--blood-border);
-  background: var(--primary);
-  color: var(--primary-text);
-}
-
-.btn--primary:hover {
-  border-color: var(--blood-border);
-  background: var(--primary-hover);
-}
-
+.btn--primary,
 .btn--gold {
-  border-color: var(--gold);
-  background: var(--hover);
-  color: var(--gold-bright);
+  border-color: var(--gold-bright);
+  background: var(--gold-btn);
+  color: var(--parchment);
 }
 
+.btn--primary:hover,
 .btn--gold:hover {
-  background: var(--gold-hover);
+  border-color: var(--gold-bright);
+  background: var(--gold-btn-hover);
 }
 
 .btn--blue {
@@ -146,8 +157,9 @@
 
 /* Frozen states for the gallery: hover and focus cannot be screenshotted otherwise. */
 .btn.is-hover {
-  border-color: var(--hover-border);
-  background: var(--hover);
+  border-color: var(--gold-bright);
+  background: var(--iron-btn-hover);
+  color: var(--text);
 }
 
 .btn.is-focus {

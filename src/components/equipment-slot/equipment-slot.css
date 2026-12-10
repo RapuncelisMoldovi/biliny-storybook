@@ -49,27 +49,24 @@
   border-style: dashed;
 }
 
-.equip__slot--solid {
-  border-color: var(--green-fill);
+.equip__slot:not(.equip__slot--empty)::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 8px;
+  height: 8px;
+  background: currentColor;
+  border: 1px solid var(--mask);
+  transform: rotate(45deg);
 }
 
-.equip__slot--rare {
-  border-color: var(--blue-fill);
-}
-
-.equip__slot--epic {
-  border-color: var(--purple);
-}
-
-.equip__slot--legendary {
-  border-color: var(--orange);
-  box-shadow: 0 0 0 1px var(--glow-legendary);
-}
-
-.equip__slot--divine {
-  border-color: var(--gold-bright);
-  box-shadow: 0 0 12px var(--glow-gold);
-}
+.equip__slot--common { color: var(--rarity-common); border-color: var(--rarity-common); }
+.equip__slot--solid { color: var(--rarity-solid); border-color: var(--rarity-solid); box-shadow: inset 0 0 12px var(--rarity-solid); }
+.equip__slot--rare { color: var(--rarity-rare); border-color: var(--rarity-rare); box-shadow: inset 0 0 16px var(--rarity-rare); }
+.equip__slot--epic { color: var(--rarity-epic); border-color: var(--rarity-epic); box-shadow: inset 0 0 16px var(--rarity-epic); }
+.equip__slot--legendary { color: var(--rarity-legend); border-color: var(--rarity-legend); box-shadow: inset 0 0 20px var(--rarity-legend); }
+.equip__slot--divine { color: var(--rarity-divine); border-color: var(--rarity-divine); box-shadow: inset 0 0 20px var(--rarity-divine), 0 0 12px var(--rarity-divine); }
 
 
 

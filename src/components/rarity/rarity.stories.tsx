@@ -9,14 +9,12 @@ const meta = {
     docs: {
       description: {
         component:
-          "Rarity is the colour of the item frame: bronze, green, blue, purple, orange, gold. There is no badge, " +
-          "diamond or dot inside the frame — the border does the whole job. The tier name stays in the slot's " +
-          "accessible name and in the item tooltip. The divine frame carries a slow travelling light, three motes " +
-          "of dust and one small star; all three stop under reduced motion.",
+          "Rarity is the frame colour plus a diamond pip, taken from the forged prototype. " +
+          "Divine is a warm inset glow. The tier name stays in the accessible name.",
       },
     },
   },
-  args: { rarity: "rare", size: 56, radius: 8 },
+  args: { rarity: "rare", size: 56, radius: 0 },
   argTypes: {
     rarity: { control: "select", options: Object.keys(RARITIES) },
     size: { control: { type: "range", min: 24, max: 96, step: 4 } },
@@ -29,7 +27,7 @@ type Story = StoryObj<typeof meta>;
 
 export const Rare: Story = {};
 
-/** The sacred frame: a 9 s turn of light, dust rising, one star. Watch for a full cycle. */
+/** The sacred frame: an inset glow and a diamond pip, as on the prototype. */
 export const Divine: Story = {
   args: { rarity: "divine", size: 56 },
 };

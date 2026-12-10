@@ -24,9 +24,8 @@ const meta = {
     docs: {
       description: {
         component:
-          "One of ten gear slots: 56 px, a 2 px rarity border, a 48 px painted silhouette and a 16 px caption line. " +
-          "An empty slot repeats the silhouette at 70% opacity, 30% grayscale and 1.15 brightness behind a dashed frame. " +
-          "The item name lives in the accessible name; the selected state is the gold frame the player sees after a click.",
+          "One of ten gear slots from the prototype: 56 px, a 2 px rarity border, a diamond pip, a 48 px painted silhouette " +
+          "and a 16 px caption. An empty slot is dashed and dims the silhouette. The selected state is the gold frame.",
       },
     },
   },

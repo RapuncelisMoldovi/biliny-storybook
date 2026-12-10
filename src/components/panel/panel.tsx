@@ -8,7 +8,7 @@ export type PanelProps = {
   label?: string;
 };
 
-/** The base surface: `--panel` fill, 1 px `--line`, radius 8. No padding by default. */
+/** Forged surface: iron edge, four rivets, cut corners. No padding by default. */
 export function Panel({ children, className, label }: PanelProps) {
   return (
     <section className={["panel", className].filter(Boolean).join(" ")} aria-label={label}>

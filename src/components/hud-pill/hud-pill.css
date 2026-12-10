@@ -1,0 +1,19 @@
+.hud-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  background: var(--bar-bg);
+  color: var(--text);
+  font-size: var(--fs-14);
+}
+
+.hud-pill__label {
+  color: var(--muted);
+}
+
+.hud-pill b {
+  color: var(--gold-bright);
+  font-weight: 700;
+}
