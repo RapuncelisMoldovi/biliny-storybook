@@ -70,7 +70,7 @@
           "template": [
             "const Variants = () => row(\n  <>\n    <Button>Обычная</Button>\n    <Button variant=\"primary\">Главная</Button>\n    <Button variant=\"gold\">Ультимативная</Button>\n    <Button variant=\"blue\">Молитва</Button>\n    <Button variant=\"ghost\">Тихая</Button>\n  </>,\n);"
           ],
-          "description": "Default is the workhorse; primary is the single main action; gold marks the ultimate; blue marks a prayer; ghost is quiet."
+          "description": "Iron is the ordinary action. Primary and gold share the confirming gold fill from the prototype."
         },
         "components-button--states": {
           "id": "components-button--states",

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-knot-divider": {
+      "id": "components-knot-divider",
+      "name": "KnotDivider",
+      "path": "./src/components/knot-divider/knot-divider.stories.tsx",
+      "import": "import { KnotDivider } from './knot-divider';",
+      "stories": {
+        "components-knot-divider--default": {
+          "id": "components-knot-divider--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <div style={{ width: 320 }}>\n    <KnotDivider />\n  </div>\n);",
+          "template": [
+            "const Default = () => (\n  <div style={{ width: 320 }}>\n    <KnotDivider />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

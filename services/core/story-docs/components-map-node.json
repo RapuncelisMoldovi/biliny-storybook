@@ -1,0 +1,223 @@
+{
+  "components": {
+    "components-map-node": {
+      "id": "components-map-node",
+      "name": "MapNode",
+      "path": "./src/components/map-node/map-node.stories.tsx",
+      "import": "import { MapNode } from './map-node';",
+      "stories": {
+        "components-map-node--idle": {
+          "id": "components-map-node--idle",
+          "name": "Idle",
+          "snippet": "const Idle = () => (\n  <MapNode name=\"Заброшенная весь\" sub=\"вылазка\" state=\"idle\" />\n);",
+          "template": [
+            "const Idle = () => (\n  <MapNode",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Заброшенная весь\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": " sub=\"вылазка\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"idle\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "sub",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-map-node--current": {
+          "id": "components-map-node--current",
+          "name": "Current",
+          "snippet": "const Current = () => (\n  <MapNode name=\"Острог\" sub=\"ты здесь\" state=\"current\" glyph=\"⌂\" />\n);",
+          "template": [
+            "const Current = () => (\n  <MapNode",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Острог\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": " sub=\"ты здесь\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"current\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": " glyph=\"⌂\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "sub",
+                "state",
+                "glyph"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-map-node--selected": {
+          "id": "components-map-node--selected",
+          "name": "Selected",
+          "snippet": "const Selected = () => (\n  <MapNode name=\"Заброшенная весь\" sub=\"вылазка\" state=\"selected\" />\n);",
+          "template": [
+            "const Selected = () => (\n  <MapNode",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Заброшенная весь\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": " sub=\"вылазка\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"selected\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "sub",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-map-node--locked": {
+          "id": "components-map-node--locked",
+          "name": "Locked",
+          "snippet": "const Locked = () => (\n  <MapNode name=\"Курган\" sub=\"нужен 6-й уровень\" state=\"locked\" />\n);",
+          "template": [
+            "const Locked = () => (\n  <MapNode",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Курган\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": " sub=\"нужен 6-й уровень\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"locked\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "sub",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-map-node--later": {
+          "id": "components-map-node--later",
+          "name": "Later",
+          "snippet": "const Later = () => <MapNode name=\"Поле\" sub=\"экран позже\" state=\"later\" />;",
+          "template": [
+            "const Later = () => <MapNode",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Поле\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": " sub=\"экран позже\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"later\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "sub",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-map-node--all-states": {
+          "id": "components-map-node--all-states",
+          "name": "All States",
+          "snippet": "const AllStates = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 24 }}>\n    <MapNode name=\"Тихий бор\" state=\"idle\" />\n    <MapNode name=\"Острог\" sub=\"ты здесь\" state=\"current\" />\n    <MapNode name=\"Заброшенная весь\" state=\"selected\" />\n    <MapNode name=\"Курган\" sub=\"нужен 6-й уровень\" state=\"locked\" />\n    <MapNode name=\"Поле\" sub=\"экран позже\" state=\"later\" />\n  </div>\n);",
+          "template": [
+            "const AllStates = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 24 }}>\n    <MapNode name=\"Тихий бор\" state=\"idle\" />\n    <MapNode name=\"Острог\" sub=\"ты здесь\" state=\"current\" />\n    <MapNode name=\"Заброшенная весь\" state=\"selected\" />\n    <MapNode name=\"Курган\" sub=\"нужен 6-й уровень\" state=\"locked\" />\n    <MapNode name=\"Поле\" sub=\"экран позже\" state=\"later\" />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

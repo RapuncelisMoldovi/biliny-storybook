@@ -26,7 +26,7 @@
     "components-bag-cell": {
       "id": "components-bag-cell",
       "name": "BagCell",
-      "description": "44 px square with an 8 px gutter. A filled cell carries a 2 px rarity frame and a\n32 px item image; an empty cell keeps the 1 px muted frame. Recommended adds the\ngold ring, never a second badge.",
+      "description": "44 px square. The border and the diamond pip carry rarity, and a filled cell\nshows the painted item. Recommended pulses until the player equips it.",
       "docgen": {
         "$ref": "../services/core/docgen/components-bag-cell.json#/components/components-bag-cell"
       },
@@ -53,6 +53,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/components-button.json#/components/components-button"
+      }
+    },
+    "components-carved-frame": {
+      "id": "components-carved-frame",
+      "name": "CarvedFrame",
+      "description": "The heavy frame around a map or a hero doll. Corners are rivets, not a generated portrait.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-carved-frame.json#/components/components-carved-frame"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-carved-frame.json#/components/components-carved-frame"
       }
     },
     "components-chip": {
@@ -88,6 +99,17 @@
         "$ref": "../services/core/story-docs/components-filter-chip.json#/components/components-filter-chip"
       }
     },
+    "components-hud-pill": {
+      "id": "components-hud-pill",
+      "name": "HudPill",
+      "description": "A square resource plaque in the top bar: Силы, сребро, уровень.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-hud-pill.json#/components/components-hud-pill"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-hud-pill.json#/components/components-hud-pill"
+      }
+    },
     "components-icon": {
       "id": "components-icon",
       "name": "Icon",
@@ -110,6 +132,17 @@
         "$ref": "../services/core/story-docs/components-item-card.json#/components/components-item-card"
       }
     },
+    "components-knot-divider": {
+      "id": "components-knot-divider",
+      "name": "KnotDivider",
+      "description": "A forged rule: a fading gold line with a diamond in the middle.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-knot-divider.json#/components/components-knot-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-knot-divider.json#/components/components-knot-divider"
+      }
+    },
     "components-log-line": {
       "id": "components-log-line",
       "name": "LogLine",
@@ -121,10 +154,21 @@
         "$ref": "../services/core/story-docs/components-log-line.json#/components/components-log-line"
       }
     },
+    "components-map-node": {
+      "id": "components-map-node",
+      "name": "MapNode",
+      "description": "Diamond pin from the Заречье map. The label sits under the pin.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-map-node.json#/components/components-map-node"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-map-node.json#/components/components-map-node"
+      }
+    },
     "components-panel": {
       "id": "components-panel",
       "name": "Panel",
-      "description": "The base surface: `--panel` fill, 1 px `--line`, radius 8. No padding by default.",
+      "description": "Forged surface: iron edge, four rivets, cut corners. No padding by default.",
       "docgen": {
         "$ref": "../services/core/docgen/components-panel.json#/components/components-panel"
       },
@@ -135,7 +179,7 @@
     "components-rarity-frame": {
       "id": "components-rarity-frame",
       "name": "RarityFrame",
-      "description": "Rarity lives in the frame colour, not in a badge inside it. The divine tier adds\na slow travelling light on the border, three motes of dust and a single star —\nall CSS, all off under reduced motion.",
+      "description": "Rarity lives in the frame colour and the diamond pip, as on the forged prototype.\nDivine is a warm inset glow, not a travelling light.",
       "docgen": {
         "$ref": "../services/core/docgen/components-rarity-frame.json#/components/components-rarity-frame"
       },
@@ -185,6 +229,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/components-stepper.json#/components/components-stepper"
+      }
+    },
+    "components-toast": {
+      "id": "components-toast",
+      "name": "Toast",
+      "description": "Rectangular notice from the prototype: info, good, bad.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-toast.json#/components/components-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-toast.json#/components/components-toast"
       }
     },
     "foundations-color": {

@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-carved-frame": {
+      "id": "components-carved-frame",
+      "name": "CarvedFrame",
+      "path": "./src/components/carved-frame/carved-frame.stories.tsx",
+      "import": "import { CarvedFrame } from './carved-frame';",
+      "stories": {
+        "components-carved-frame--default": {
+          "id": "components-carved-frame--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div style={{ width: 480 }}>\n  <CarvedFrame label=\"Рамка\">Свободная карта Заречья</CarvedFrame>\n</div>;",
+          "template": [
+            "const Default = () => <div style={{ width: 480 }}>\n  <CarvedFrame",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Рамка\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Свободная карта Заречья"
+            },
+            "</CarvedFrame>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

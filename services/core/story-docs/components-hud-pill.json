@@ -1,0 +1,117 @@
+{
+  "components": {
+    "components-hud-pill": {
+      "id": "components-hud-pill",
+      "name": "HudPill",
+      "path": "./src/components/hud-pill/hud-pill.stories.tsx",
+      "import": "import { HudPill } from './hud-pill';",
+      "stories": {
+        "components-hud-pill--stamina": {
+          "id": "components-hud-pill--stamina",
+          "name": "Stamina",
+          "snippet": "const Stamina = () => <HudPill label=\"Силы\" value=\"14/20\" />;",
+          "template": [
+            "const Stamina = () => <HudPill",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Силы\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"14/20\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hud-pill--purse": {
+          "id": "components-hud-pill--purse",
+          "name": "Purse",
+          "snippet": "const Purse = () => <HudPill label=\"Сребро\" value=\"2 зл 50 ср\" />;",
+          "template": [
+            "const Purse = () => <HudPill",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Сребро\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"2 зл 50 ср\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hud-pill--level": {
+          "id": "components-hud-pill--level",
+          "name": "Level",
+          "snippet": "const Level = () => <HudPill label=\"Уровень\" value=\"5\" />;",
+          "template": [
+            "const Level = () => <HudPill",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Уровень\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"5\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hud-pill--row": {
+          "id": "components-hud-pill--row",
+          "name": "Row",
+          "snippet": "const Row = () => (\n  <div className=\"sb-row\">\n    <HudPill label=\"Силы\" value=\"14/20\" />\n    <HudPill label=\"Сребро\" value=\"2 зл 50 ср\" />\n    <HudPill label=\"Уровень\" value=\"5\" />\n  </div>\n);",
+          "template": [
+            "const Row = () => (\n  <div className=\"sb-row\">\n    <HudPill label=\"Силы\" value=\"14/20\" />\n    <HudPill label=\"Сребро\" value=\"2 зл 50 ср\" />\n    <HudPill label=\"Уровень\" value=\"5\" />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

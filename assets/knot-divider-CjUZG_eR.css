@@ -1,0 +1,1 @@
+.knot{align-items:center;gap:8px;width:100%;margin:8px 0;display:flex}.knot:before,.knot:after{content:"";background:linear-gradient(90deg, transparent, var(--gold), transparent);flex:1;height:1px}.knot span{border:1px solid var(--gold);background:var(--bg);width:8px;height:8px;transform:rotate(45deg)}

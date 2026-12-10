@@ -9,7 +9,7 @@
         "components-rarity-frame--rare": {
           "id": "components-rarity-frame--rare",
           "name": "Rare",
-          "snippet": "const Rare = () => <RarityFrame rarity=\"rare\" size={56} radius={8} />;",
+          "snippet": "const Rare = () => <RarityFrame rarity=\"rare\" size={56} radius={0} />;",
           "template": [
             "const Rare = () => <RarityFrame",
             {
@@ -27,7 +27,7 @@
             {
               "kind": "attr",
               "arg": "radius",
-              "text": " radius={8}",
+              "text": " radius={0}",
               "space": " "
             },
             {
@@ -48,7 +48,7 @@
         "components-rarity-frame--divine": {
           "id": "components-rarity-frame--divine",
           "name": "Divine",
-          "snippet": "const Divine = () => <RarityFrame rarity=\"divine\" size={56} radius={8} />;",
+          "snippet": "const Divine = () => <RarityFrame rarity=\"divine\" size={56} radius={0} />;",
           "template": [
             "const Divine = () => <RarityFrame",
             {
@@ -66,7 +66,7 @@
             {
               "kind": "attr",
               "arg": "radius",
-              "text": " radius={8}",
+              "text": " radius={0}",
               "space": " "
             },
             {
@@ -83,7 +83,7 @@
             },
             " />;"
           ],
-          "description": "The sacred frame: a 9 s turn of light, dust rising, one star. Watch for a full cycle."
+          "description": "The sacred frame: an inset glow and a diamond pip, as on the prototype."
         },
         "components-rarity-frame--divine-at-bag-size": {
           "id": "components-rarity-frame--divine-at-bag-size",

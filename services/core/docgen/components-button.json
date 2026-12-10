@@ -65,7 +65,7 @@
                 }
               ]
             },
-            "description": "The one main action is `primary`; `gold` is reserved for the ultimate.",
+            "description": "`primary` and `gold` share the confirming gold fill from the prototype.",
             "defaultValue": null,
             "parent": {
               "name": "ButtonProps",
@@ -339,7 +339,7 @@
         },
         "variant": {
           "name": "variant",
-          "description": "The one main action is `primary`; `gold` is reserved for the ultimate.",
+          "description": "`primary` and `gold` share the confirming gold fill from the prototype.",
           "type": {
             "required": false,
             "raw": "\"default\" | \"primary\" | \"gold\" | \"blue\" | \"ghost\"",

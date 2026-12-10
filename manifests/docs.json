@@ -17,7 +17,7 @@
         "$ref": "../services/addon-docs/mdx/foundations-overview--docs.json#/components/foundations-overview--docs/docs/foundations-overview--docs"
       },
       "title": "Foundations/Overview",
-      "summary": "# Былины · Storybook The single browsable reference for the visual language of «Былины». E..."
+      "summary": "# Былины · Storybook The browsable mirror of the design base. The base is the clickable pr..."
     }
   }
 }

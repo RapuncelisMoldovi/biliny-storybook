@@ -1,0 +1,85 @@
+{
+  "components": {
+    "components-carved-frame": {
+      "id": "components-carved-frame",
+      "path": "./src/components/carved-frame/carved-frame.stories.tsx",
+      "name": "CarvedFrame",
+      "description": "The heavy frame around a map or a hero doll. Corners are rivets, not a generated portrait.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CarvedFrame",
+        "exportName": "CarvedFrame",
+        "filePath": "src/components/carved-frame/carved-frame.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CarvedFrameProps",
+              "fileName": "src/components/carved-frame/carved-frame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/carved-frame/carved-frame.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CarvedFrameProps",
+              "fileName": "src/components/carved-frame/carved-frame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/carved-frame/carved-frame.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

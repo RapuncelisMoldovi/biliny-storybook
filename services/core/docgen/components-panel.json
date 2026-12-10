@@ -4,7 +4,7 @@
       "id": "components-panel",
       "path": "./src/components/panel/panel.stories.tsx",
       "name": "Panel",
-      "description": "The base surface: `--panel` fill, 1 px `--line`, radius 8. No padding by default.",
+      "description": "Forged surface: iron edge, four rivets, cut corners. No padding by default.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "Panel",

@@ -1,0 +1,118 @@
+{
+  "components": {
+    "components-toast": {
+      "id": "components-toast",
+      "name": "Toast",
+      "path": "./src/components/toast/toast.stories.tsx",
+      "import": "import { Toast } from './toast';",
+      "stories": {
+        "components-toast--info": {
+          "id": "components-toast--info",
+          "name": "Info",
+          "snippet": "const Info = () => (\n  <Toast tone=\"info\">\n    Журнал сказаний откроется в следующей главе.\n  </Toast>\n);",
+          "template": [
+            "const Info = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Журнал сказаний откроется в следующей главе.",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "components-toast--good": {
+          "id": "components-toast--good",
+          "name": "Good",
+          "snippet": "const Good = () => <Toast tone=\"good\">Шелом кованый надет.</Toast>;",
+          "template": [
+            "const Good = () => <Toast",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"good\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Шелом кованый надет."
+            },
+            "</Toast>;"
+          ]
+        },
+        "components-toast--bad": {
+          "id": "components-toast--bad",
+          "name": "Bad",
+          "snippet": "const Bad = () => <Toast tone=\"bad\">Не хватает Духа.</Toast>;",
+          "template": [
+            "const Bad = () => <Toast",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"bad\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Не хватает Духа."
+            },
+            "</Toast>;"
+          ]
+        },
+        "components-toast--tones": {
+          "id": "components-toast--tones",
+          "name": "Tones",
+          "snippet": "const Tones = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <Toast>Тактильный звук включён.</Toast>\n    <Toast tone=\"good\">Продано на 40 сребреников.</Toast>\n    <Toast tone=\"bad\">Нужен 6-й уровень.</Toast>\n  </div>\n);",
+          "template": [
+            "const Tones = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <Toast>Тактильный звук включён.</Toast>\n    <Toast tone=\"good\">Продано на 40 сребреников.</Toast>\n    <Toast tone=\"bad\">Нужен 6-й уровень.</Toast>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

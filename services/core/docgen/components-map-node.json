@@ -1,0 +1,184 @@
+{
+  "components": {
+    "components-map-node": {
+      "id": "components-map-node",
+      "path": "./src/components/map-node/map-node.stories.tsx",
+      "name": "MapNode",
+      "description": "Diamond pin from the Заречье map. The label sits under the pin.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapNode",
+        "exportName": "MapNode",
+        "filePath": "src/components/map-node/map-node.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          },
+          "sub": {
+            "name": "sub",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"idle\" | \"current\" | \"selected\" | \"locked\" | \"later\"",
+              "value": [
+                {
+                  "value": "\"idle\""
+                },
+                {
+                  "value": "\"current\""
+                },
+                {
+                  "value": "\"selected\""
+                },
+                {
+                  "value": "\"locked\""
+                },
+                {
+                  "value": "\"later\""
+                }
+              ]
+            },
+            "description": "Prototype pin: idle, the hero's current point, the selected point, locked, or later.",
+            "defaultValue": {
+              "value": "\"idle\""
+            },
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          },
+          "glyph": {
+            "name": "glyph",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"◆\""
+            },
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "sub": {
+          "name": "sub",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "Prototype pin: idle, the hero's current point, the selected point, locked, or later.",
+          "type": {
+            "required": false,
+            "raw": "\"idle\" | \"current\" | \"selected\" | \"locked\" | \"later\"",
+            "name": "enum",
+            "value": [
+              "idle",
+              "current",
+              "selected",
+              "locked",
+              "later"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"idle\" | \"current\" | \"selected\" | \"locked\" | \"later\""
+            },
+            "defaultValue": {
+              "summary": "\"idle\""
+            }
+          }
+        },
+        "glyph": {
+          "name": "glyph",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"◆\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

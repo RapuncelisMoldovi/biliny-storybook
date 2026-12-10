@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-knot-divider": {
+      "id": "components-knot-divider",
+      "path": "./src/components/knot-divider/knot-divider.stories.tsx",
+      "name": "KnotDivider",
+      "description": "A forged rule: a fading gold line with a diamond in the middle.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "KnotDivider",
+        "exportName": "KnotDivider",
+        "filePath": "src/components/knot-divider/knot-divider.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

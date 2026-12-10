@@ -1,0 +1,85 @@
+{
+  "components": {
+    "components-hud-pill": {
+      "id": "components-hud-pill",
+      "path": "./src/components/hud-pill/hud-pill.stories.tsx",
+      "name": "HudPill",
+      "description": "A square resource plaque in the top bar: Силы, сребро, уровень.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HudPill",
+        "exportName": "HudPill",
+        "filePath": "src/components/hud-pill/hud-pill.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HudPillProps",
+              "fileName": "src/components/hud-pill/hud-pill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hud-pill/hud-pill.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HudPillProps",
+              "fileName": "src/components/hud-pill/hud-pill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hud-pill/hud-pill.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

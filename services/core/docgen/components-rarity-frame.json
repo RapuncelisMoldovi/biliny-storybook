@@ -4,7 +4,7 @@
       "id": "components-rarity-frame",
       "path": "./src/components/rarity/rarity.stories.tsx",
       "name": "RarityFrame",
-      "description": "Rarity lives in the frame colour, not in a badge inside it. The divine tier adds\na slow travelling light on the border, three motes of dust and a single star —\nall CSS, all off under reduced motion.",
+      "description": "Rarity lives in the frame colour and the diamond pip, as on the forged prototype.\nDivine is a warm inset glow, not a travelling light.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "RarityFrame",
@@ -80,7 +80,7 @@
             },
             "description": "Frame corner radius; defaults to the panel radius.",
             "defaultValue": {
-              "value": "8"
+              "value": "0"
             },
             "parent": {
               "name": "RarityFrameProps",
@@ -222,7 +222,7 @@
               "summary": "number"
             },
             "defaultValue": {
-              "summary": "8"
+              "summary": "0"
             }
           }
         },

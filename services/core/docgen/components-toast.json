@@ -1,0 +1,107 @@
+{
+  "components": {
+    "components-toast": {
+      "id": "components-toast",
+      "path": "./src/components/toast/toast.stories.tsx",
+      "name": "Toast",
+      "description": "Rectangular notice from the prototype: info, good, bad.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Toast",
+        "exportName": "Toast",
+        "filePath": "src/components/toast/toast.tsx",
+        "props": {
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"info\" | \"good\" | \"bad\"",
+              "value": [
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"good\""
+                },
+                {
+                  "value": "\"bad\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"info\""
+            },
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/toast/toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toast/toast.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/toast/toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toast/toast.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"info\" | \"good\" | \"bad\"",
+            "name": "enum",
+            "value": [
+              "info",
+              "good",
+              "bad"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"info\" | \"good\" | \"bad\""
+            },
+            "defaultValue": {
+              "summary": "\"info\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
