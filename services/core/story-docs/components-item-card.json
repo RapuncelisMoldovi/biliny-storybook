@@ -9,7 +9,7 @@
         "components-item-card--common": {
           "id": "components-item-card--common",
           "name": "Common",
-          "snippet": "const Common = () => (\n  <ItemCard\n    title=\"Меч железный\"\n    rarity=\"common\"\n    meta=\"Оружие · ур. 1\"\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}\n  >\n    <>+10% к урону. Тяжёлый, но надёжный.</>\n  </ItemCard>\n);",
+          "snippet": "const Common = () => (\n  <ItemCard\n    title=\"Меч железный\"\n    rarity=\"common\"\n    meta=\"Оружие · ур. 1\"\n    actions={<>\n      <Button size=\"lg\" wide variant=\"gold\">\n        Надеть\n      </Button>\n      <Button size=\"lg\" wide>\n        Продать\n      </Button>\n    </>}\n  >\n    <>+10% к урону. Тяжёлый, но надёжный.</>\n  </ItemCard>\n);",
           "template": [
             "const Common = () => (\n  <ItemCard",
             {
@@ -33,7 +33,7 @@
             {
               "kind": "attr",
               "arg": "actions",
-              "text": "\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}",
+              "text": "\n    actions={<>\n      <Button size=\"lg\" wide variant=\"gold\">\n        Надеть\n      </Button>\n      <Button size=\"lg\" wide>\n        Продать\n      </Button>\n    </>}",
               "space": "\n    "
             },
             {
@@ -63,7 +63,7 @@
         "components-item-card--legendary": {
           "id": "components-item-card--legendary",
           "name": "Legendary",
-          "snippet": "const Legendary = () => (\n  <ItemCard\n    title=\"Клинок Перуна\"\n    rarity=\"legendary\"\n    meta=\"Оружие · ур. 8\"\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}\n  >\n    <>+45% к урону. При критическом ударе бьёт молнией.</>\n  </ItemCard>\n);",
+          "snippet": "const Legendary = () => (\n  <ItemCard\n    title=\"Клинок Перуна\"\n    rarity=\"legendary\"\n    meta=\"Оружие · ур. 8\"\n    actions={<>\n      <Button size=\"lg\" wide variant=\"gold\">\n        Надеть\n      </Button>\n      <Button size=\"lg\" wide>\n        Продать\n      </Button>\n    </>}\n  >\n    <>+45% к урону. При критическом ударе бьёт молнией.</>\n  </ItemCard>\n);",
           "template": [
             "const Legendary = () => (\n  <ItemCard",
             {
@@ -87,7 +87,7 @@
             {
               "kind": "attr",
               "arg": "actions",
-              "text": "\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}",
+              "text": "\n    actions={<>\n      <Button size=\"lg\" wide variant=\"gold\">\n        Надеть\n      </Button>\n      <Button size=\"lg\" wide>\n        Продать\n      </Button>\n    </>}",
               "space": "\n    "
             },
             {
@@ -117,7 +117,7 @@
         "components-item-card--divine": {
           "id": "components-item-card--divine",
           "name": "Divine",
-          "snippet": "const Divine = () => (\n  <ItemCard\n    title=\"Оберег Сварога\"\n    rarity=\"divine\"\n    meta=\"Амулет · ур. 10\"\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}\n  >\n    <>+60% к защите. Раз в бой полностью восстанавливает дух.</>\n  </ItemCard>\n);",
+          "snippet": "const Divine = () => (\n  <ItemCard\n    title=\"Оберег Сварога\"\n    rarity=\"divine\"\n    meta=\"Амулет · ур. 10\"\n    actions={<>\n      <Button size=\"lg\" wide variant=\"gold\">\n        Надеть\n      </Button>\n      <Button size=\"lg\" wide>\n        Продать\n      </Button>\n    </>}\n  >\n    <>+60% к защите. Раз в бой полностью восстанавливает дух.</>\n  </ItemCard>\n);",
           "template": [
             "const Divine = () => (\n  <ItemCard",
             {
@@ -141,7 +141,7 @@
             {
               "kind": "attr",
               "arg": "actions",
-              "text": "\n    actions={<>\n      <Button size=\"sm\" wide variant=\"primary\">\n        Надеть\n      </Button>\n      <Button size=\"sm\" wide variant=\"ghost\">\n        Продать · 40 ср\n      </Button>\n    </>}",
+              "text": "\n    actions={<>\n      <Button size=\"lg\" wide variant=\"gold\">\n        Надеть\n      </Button>\n      <Button size=\"lg\" wide>\n        Продать\n      </Button>\n    </>}",
               "space": "\n    "
             },
             {

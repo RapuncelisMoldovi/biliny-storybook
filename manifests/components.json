@@ -113,7 +113,7 @@
     "components-icon": {
       "id": "components-icon",
       "name": "Icon",
-      "description": "Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is\ndecorative by default so a screen reader hears the number once, not the noun twice.",
+      "description": "Painted coin icons kept for the prototype. Gold and silver are the only painted\nicons in the gallery; the prototype still draws the purse as a diamond and text.",
       "docgen": {
         "$ref": "../services/core/docgen/components-icon.json#/components/components-icon"
       },
@@ -255,7 +255,7 @@
     "foundations-icons": {
       "id": "foundations-icons",
       "name": "Icons",
-      "description": "Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is\ndecorative by default so a screen reader hears the number once, not the noun twice.",
+      "description": "Painted coin icons kept for the prototype. Gold and silver are the only painted\nicons in the gallery; the prototype still draws the purse as a diamond and text.",
       "docgen": {
         "$ref": "../services/core/docgen/foundations-icons.json#/components/foundations-icons"
       },

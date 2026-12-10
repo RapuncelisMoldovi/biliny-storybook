@@ -28,7 +28,7 @@
                 }
               ]
             },
-            "description": "Visual size. Height is fixed: 32, 44 or 52.",
+            "description": "Compact, ordinary, or the taller modal action. Padding follows the prototype.",
             "defaultValue": null,
             "parent": {
               "name": "ButtonProps",
@@ -46,26 +46,58 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"default\" | \"primary\" | \"gold\" | \"blue\" | \"ghost\"",
+              "raw": "\"default\" | \"gold\" | \"primary\"",
               "value": [
                 {
                   "value": "\"default\""
                 },
                 {
-                  "value": "\"primary\""
-                },
-                {
                   "value": "\"gold\""
                 },
                 {
-                  "value": "\"blue\""
-                },
-                {
-                  "value": "\"ghost\""
+                  "value": "\"primary\""
                 }
               ]
             },
-            "description": "`primary` and `gold` share the confirming gold fill from the prototype.",
+            "description": "Iron is the workhorse. Gold confirms. `primary` is the same gold button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "square": {
+            "name": "square",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "32 px square, as the item-card close control.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "display": {
+            "name": "display",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Cinzel and wide tracking, as «Путешествие» in the header.",
             "defaultValue": null,
             "parent": {
               "name": "ButtonProps",
@@ -320,7 +352,7 @@
       "argTypes": {
         "size": {
           "name": "size",
-          "description": "Visual size. Height is fixed: 32, 44 or 52.",
+          "description": "Compact, ordinary, or the taller modal action. Padding follows the prototype.",
           "type": {
             "required": false,
             "raw": "\"sm\" | \"md\" | \"lg\"",
@@ -339,22 +371,46 @@
         },
         "variant": {
           "name": "variant",
-          "description": "`primary` and `gold` share the confirming gold fill from the prototype.",
+          "description": "Iron is the workhorse. Gold confirms. `primary` is the same gold button.",
           "type": {
             "required": false,
-            "raw": "\"default\" | \"primary\" | \"gold\" | \"blue\" | \"ghost\"",
+            "raw": "\"default\" | \"gold\" | \"primary\"",
             "name": "enum",
             "value": [
               "default",
-              "primary",
               "gold",
-              "blue",
-              "ghost"
+              "primary"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"default\" | \"primary\" | \"gold\" | \"blue\" | \"ghost\""
+              "summary": "\"default\" | \"gold\" | \"primary\""
+            }
+          }
+        },
+        "square": {
+          "name": "square",
+          "description": "32 px square, as the item-card close control.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "display": {
+          "name": "display",
+          "description": "Cinzel and wide tracking, as «Путешествие» in the header.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         },

@@ -132,7 +132,7 @@
                 }
               ]
             },
-            "description": "Painted icon key, 24 px on screen.",
+            "description": "Prototype mark: ⚔️ 🏹 🔮 🛡️ ❤️.",
             "defaultValue": null,
             "parent": {
               "name": "StatRowProps",
@@ -277,7 +277,7 @@
         },
         "icon": {
           "name": "icon",
-          "description": "Painted icon key, 24 px on screen.",
+          "description": "Prototype mark: ⚔️ 🏹 🔮 🛡️ ❤️.",
           "type": {
             "required": false,
             "raw": "\"agi\" | \"mind\" | \"str\" | \"vit\" | \"will\"",

@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/41 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">6/41 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/41 without API description</a><span class="filter-pill ok" aria-disabled="true">145 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">3/145 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/41 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">6/41 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/41 without API description</a><span class="filter-pill ok" aria-disabled="true">146 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">3/146 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -1512,9 +1512,9 @@ value: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Button</h2>
       <div class="badges">
-        <label for="c-6-components-button-props" class="badge ok as-toggle">14 prop types</label>
+        <label for="c-6-components-button-props" class="badge ok as-toggle">16 prop types</label>
         <label for="c-6-components-button-info" class="badge info as-toggle">1 info</label>
-        <label for="c-6-components-button-stories" class="badge ok as-toggle">9 stories</label>
+        <label for="c-6-components-button-stories" class="badge ok as-toggle">11 stories</label>
         
         
       </div>
@@ -1548,7 +1548,7 @@ value: number</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">14 prop types</span>
+              <span class="badge ok">16 prop types</span>
             </div>
             <pre><code>Component: src\components\button\button.tsx::Button</code></pre>
             <pre><code>Props:</code></pre>
@@ -1559,6 +1559,11 @@ children?: ReactNode
 className?: string
 
 disabled?: boolean
+
+/**
+ * Cinzel and wide tracking, as «Путешествие» in the header.
+ */
+display?: boolean
 
 /**
  * Renders an anchor, so Ctrl-click and middle-click survive.
@@ -1578,9 +1583,14 @@ onClick?: MouseEventHandler&lt;HTMLElement&gt;
 pending?: boolean
 
 /**
- * Visual size. Height is fixed: 32, 44 or 52.
+ * Compact, ordinary, or the taller modal action. Padding follows the prototype.
  */
 size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot;
+
+/**
+ * 32 px square, as the item-card close control.
+ */
+square?: boolean
 
 style?: CSSProperties
 
@@ -1589,9 +1599,9 @@ title?: string
 type?: &quot;button&quot; | &quot;submit&quot;
 
 /**
- * `primary` and `gold` share the confirming gold fill from the prototype.
+ * Iron is the workhorse. Gold confirms. `primary` is the same gold button.
  */
-variant?: &quot;default&quot; | &quot;primary&quot; | &quot;gold&quot; | &quot;blue&quot; | &quot;ghost&quot;
+variant?: &quot;default&quot; | &quot;gold&quot; | &quot;primary&quot;
 
 /**
  * Fills the container width.
@@ -1614,70 +1624,129 @@ wide?: boolean</code></pre>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Default</span>
+                <span class="ex-name">Iron</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Default = () =&gt; &lt;Button size=&quot;md&quot; variant=&quot;default&quot;&gt;В бой&lt;/Button&gt;;</code></pre>
+              <pre><code>const Iron = () =&gt; &lt;Button size=&quot;md&quot; variant=&quot;default&quot;&gt;Отмена&lt;/Button&gt;;</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Sizes</span>
+                <span class="ex-name">Gold</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              <div class="hint">S 32 · M 44 · L 52. Height is fixed; padding and font step with it.</div>
-              <pre><code>const Sizes = () =&gt; row(
+              
+              <pre><code>const Gold = () =&gt; &lt;Button size=&quot;md&quot; variant=&quot;gold&quot;&gt;Да, подтвердить&lt;/Button&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Confirm</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">The confirm dialog: iron cancels, gold confirms.</div>
+              <pre><code>const Confirm = () =&gt; row(
   &lt;&gt;
-    &lt;Button size=&quot;sm&quot;&gt;Малое S&lt;/Button&gt;
-    &lt;Button size=&quot;md&quot;&gt;Среднее M&lt;/Button&gt;
-    &lt;Button size=&quot;lg&quot;&gt;Большое L&lt;/Button&gt;
+    &lt;Button&gt;Отмена&lt;/Button&gt;
+    &lt;Button variant=&quot;gold&quot;&gt;Да, подтвердить&lt;/Button&gt;
   &lt;/&gt;,
 );</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Sizes × variants</span>
+                <span class="ex-name">Item Actions</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              <div class="hint">Every size works with every variant. Two variants at three sizes, as a sanity check.</div>
-              <pre><code>const SizesAndVariants = () =&gt; {
-  const variants = [&quot;primary&quot;, &quot;gold&quot;] as const;
-  const sizes = [&quot;sm&quot;, &quot;md&quot;, &quot;lg&quot;] as const;
-  return (
-    &lt;div className=&quot;sb-col&quot;&gt;
-      {variants.map((variant) =&gt; (
-        &lt;div className=&quot;sb-row&quot; key={variant}&gt;
-          {sizes.map((size) =&gt; (
-            &lt;Button key={size} variant={variant} size={size}&gt;
-              {size} {variant}
-            &lt;/Button&gt;
-          ))}
-        &lt;/div&gt;
-      ))}
-    &lt;/div&gt;
-  );
-};</code></pre>
+              <div class="hint">Item card: gold wears the item, iron sells it.</div>
+              <pre><code>const ItemActions = () =&gt; (
+  &lt;div className=&quot;sb-row&quot; style={{ width: 360 }}&gt;
+    &lt;Button variant=&quot;gold&quot; size=&quot;lg&quot; wide&gt;
+      Надеть
+    &lt;/Button&gt;
+    &lt;Button size=&quot;lg&quot; wide&gt;
+      Продать
+    &lt;/Button&gt;
+  &lt;/div&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Variants</span>
+                <span class="ex-name">Travel</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              <div class="hint">Iron is the ordinary action. Primary and gold share the confirming gold fill from the prototype.</div>
-              <pre><code>const Variants = () =&gt; row(
+              <div class="hint">Header return. Cinzel, wide tracking, an amber mark.</div>
+              <pre><code>const Travel = () =&gt; (
+  &lt;Button size=&quot;md&quot; variant=&quot;default&quot; display icon=&quot;◄&quot;&gt;
+    Путешествие
+  &lt;/Button&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Sound</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Sound = () =&gt; (
+  &lt;Button size=&quot;sm&quot; variant=&quot;default&quot; icon=&quot;🔊&quot;&gt;
+    Звук: ВКЛ
+  &lt;/Button&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Close</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Close = () =&gt; (
+  &lt;Button size=&quot;md&quot; variant=&quot;default&quot; square aria-label=&quot;Закрыть&quot;&gt;
+    ×
+  &lt;/Button&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Respec</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Respec = () =&gt; (
+  &lt;div style={{ width: 360 }}&gt;
+    &lt;Button wide icon=&quot;↺&quot;&gt;
+      Сброс характеристик — 1 златник
+    &lt;/Button&gt;
+  &lt;/div&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Disabled = () =&gt; row(
   &lt;&gt;
-    &lt;Button&gt;Обычная&lt;/Button&gt;
-    &lt;Button variant=&quot;primary&quot;&gt;Главная&lt;/Button&gt;
-    &lt;Button variant=&quot;gold&quot;&gt;Ультимативная&lt;/Button&gt;
-    &lt;Button variant=&quot;blue&quot;&gt;Молитва&lt;/Button&gt;
-    &lt;Button variant=&quot;ghost&quot;&gt;Тихая&lt;/Button&gt;
+    &lt;Button disabled&gt;Продать выбранное&lt;/Button&gt;
+    &lt;Button variant=&quot;gold&quot; disabled&gt;
+      Продать выбранное
+    &lt;/Button&gt;
   &lt;/&gt;,
 );</code></pre>
               
@@ -1688,53 +1757,15 @@ wide?: boolean</code></pre>
                 <span class="badge ok">story ok</span>
               </div>
               
-              <div class="hint">Hover and press are live; focus, disabled and pending are frozen here so they can be reviewed.</div>
+              <div class="hint">Frozen hover and focus, so the metal sheen and the gold ring can be reviewed.</div>
               <pre><code>const States = () =&gt; row(
   &lt;&gt;
-    &lt;Button&gt;Обычное&lt;/Button&gt;
     &lt;Button className=&quot;is-hover&quot;&gt;Наведение&lt;/Button&gt;
+    &lt;Button variant=&quot;gold&quot; className=&quot;is-hover&quot;&gt;
+      Наведение
+    &lt;/Button&gt;
     &lt;Button className=&quot;is-focus&quot;&gt;Фокус&lt;/Button&gt;
-    &lt;Button disabled&gt;Недоступно&lt;/Button&gt;
-    &lt;Button pending aria-label=&quot;Сохраняется&quot;&gt;
-      Сохраняется
-    &lt;/Button&gt;
   &lt;/&gt;,
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">With Icon</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              <div class="hint">A 16 px icon sits 8 px before the label; an icon-only button needs an aria-label.</div>
-              <pre><code>const WithIcon = () =&gt; row(
-  &lt;&gt;
-    &lt;Button icon=&quot;⚔&quot;&gt;В бой&lt;/Button&gt;
-    &lt;Button variant=&quot;primary&quot; icon=&quot;✦&quot;&gt;
-      Надеть
-    &lt;/Button&gt;
-    &lt;Button aria-label=&quot;Назад&quot; icon=&quot;←&quot; /&gt;
-  &lt;/&gt;,
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Width</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              <div class="hint">Wide fills its container; the default hugs its label.</div>
-              <pre><code>const Width = () =&gt; (
-  &lt;div className=&quot;sb-col sb-col--320&quot;&gt;
-    &lt;Button wide&gt;Лист героя&lt;/Button&gt;
-    &lt;Button variant=&quot;primary&quot; wide&gt;
-      Идти · 1 сила
-    &lt;/Button&gt;
-    &lt;Button&gt;Обычная&lt;/Button&gt;
-  &lt;/div&gt;
 );</code></pre>
               
             </div>
@@ -1744,38 +1775,16 @@ wide?: boolean</code></pre>
                 <span class="badge ok">story ok</span>
               </div>
               
-              <div class="hint">Navigation renders a real anchor, so Ctrl-click and middle-click keep working.</div>
-              <pre><code>const Link = () =&gt; row(
-  &lt;&gt;
-    &lt;Button href=&quot;#hero&quot; onClick={(event) =&gt; event.preventDefault()}&gt;
-      Лист героя
-    &lt;/Button&gt;
-    &lt;Button variant=&quot;ghost&quot; href=&quot;#travel&quot; onClick={(event) =&gt; event.preventDefault()}&gt;
-      Назад на карту
-    &lt;/Button&gt;
-  &lt;/&gt;,
-);</code></pre>
               
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Matrix</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              <div class="hint">The full 3 × 5 matrix in one frame — the only story that needs a custom render.</div>
-              <pre><code>const Matrix = () =&gt; (
-  &lt;div className=&quot;sb-col&quot;&gt;
-    {([&quot;sm&quot;, &quot;md&quot;, &quot;lg&quot;] as const).map((size) =&gt; (
-      &lt;div className=&quot;sb-row&quot; key={size}&gt;
-        {([&quot;default&quot;, &quot;primary&quot;, &quot;gold&quot;, &quot;blue&quot;, &quot;ghost&quot;] as const).map((variant) =&gt; (
-          &lt;Button key={variant} size={size} variant={variant}&gt;
-            {size} · {variant}
-          &lt;/Button&gt;
-        ))}
-      &lt;/div&gt;
-    ))}
-  &lt;/div&gt;
+              <pre><code>const Link = () =&gt; (
+  &lt;Button
+    size=&quot;md&quot;
+    variant=&quot;default&quot;
+    href=&quot;#shrine&quot;
+    onClick={(event) =&gt; event.preventDefault()}
+  &gt;
+    Капище ►
+  &lt;/Button&gt;
 );</code></pre>
               
             </div>
@@ -3189,15 +3198,15 @@ value: ReactNode</code></pre>
       <div class="badges">
         <label for="c-17-components-icon-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-17-components-icon-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-17-components-icon-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/components/icon/icon.stories.tsx">components-icon · ./src/components/icon/icon.stories.tsx</div>
     
-    <div class="hint">Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is
-decorative by default so a screen reader hears the number once, not the noun twice.</div>
+    <div class="hint">Painted coin icons kept for the prototype. Gold and silver are the only painted
+icons in the gallery; the prototype still draws the purse as a diamond and text.</div>
     
   </div>
 
@@ -3226,7 +3235,7 @@ decorative by default so a screen reader hears the number once, not the noun twi
  */
 label?: string
 
-name: &quot;gold&quot; | &quot;silver&quot; | &quot;heart&quot;
+name: &quot;gold&quot; | &quot;silver&quot;
 
 /**
  * Height and width; the source is 64 px and always downscaled, never stretched.
@@ -3269,16 +3278,6 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Heart</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Heart = () =&gt; &lt;Icon name=&quot;heart&quot; size={32} /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
                 <span class="ex-name">Set</span>
                 <span class="badge ok">story ok</span>
               </div>
@@ -3310,16 +3309,13 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
               
               <pre><code>const Sizes = () =&gt; (
   &lt;div className=&quot;sb-col&quot; style={{ gap: 16 }}&gt;
-    &lt;div className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
-      {[16, 20, 24, 32].map((size) =&gt; (
-        &lt;Icon key={`gold-${size}`} name=&quot;gold&quot; size={size as 16 | 20 | 24 | 32} /&gt;
-      ))}
-    &lt;/div&gt;
-    &lt;div className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
-      {[16, 20, 24, 32].map((size) =&gt; (
-        &lt;Icon key={`heart-${size}`} name=&quot;heart&quot; size={size as 16 | 20 | 24 | 32} /&gt;
-      ))}
-    &lt;/div&gt;
+    {([&quot;gold&quot;, &quot;silver&quot;] as const).map((name) =&gt; (
+      &lt;div key={name} className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
+        {[16, 20, 24, 32].map((size) =&gt; (
+          &lt;Icon key={`${name}-${size}`} name={name} size={size as 16 | 20 | 24 | 32} /&gt;
+        ))}
+      &lt;/div&gt;
+    ))}
   &lt;/div&gt;
 );</code></pre>
               
@@ -3331,7 +3327,7 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
               </div>
               
               
-              <pre><code>const Labelled = () =&gt; &lt;Icon name=&quot;heart&quot; size={24} label=&quot;Здоровье&quot; /&gt;;</code></pre>
+              <pre><code>const Labelled = () =&gt; &lt;Icon name=&quot;silver&quot; size={24} label=&quot;Сребро&quot; /&gt;;</code></pre>
               
             </div>
         </div>
@@ -3363,8 +3359,8 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
     </div>
     <div class="meta" title="./src/foundations/icons.stories.tsx">foundations-icons · ./src/foundations/icons.stories.tsx</div>
     
-    <div class="hint">Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is
-decorative by default so a screen reader hears the number once, not the noun twice.</div>
+    <div class="hint">Painted coin icons kept for the prototype. Gold and silver are the only painted
+icons in the gallery; the prototype still draws the purse as a diamond and text.</div>
     
   </div>
 
@@ -3393,7 +3389,7 @@ decorative by default so a screen reader hears the number once, not the noun twi
  */
 label?: string
 
-name: &quot;gold&quot; | &quot;silver&quot; | &quot;heart&quot;
+name: &quot;gold&quot; | &quot;silver&quot;
 
 /**
  * Height and width; the source is 64 px and always downscaled, never stretched.
@@ -3437,16 +3433,14 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
       ))}
     &lt;/div&gt;
     &lt;div className=&quot;sb-row&quot; style={{ gap: 16, paddingTop: 8 }}&gt;
-      &lt;Icon name=&quot;heart&quot; size={16} /&gt;
-      &lt;span className=&quot;muted&quot;&gt;Здоровье&lt;/span&gt;
       &lt;Icon name=&quot;gold&quot; size={16} /&gt;
       &lt;span className=&quot;muted&quot;&gt;2&lt;/span&gt;
       &lt;Icon name=&quot;silver&quot; size={16} /&gt;
       &lt;span className=&quot;muted&quot;&gt;50&lt;/span&gt;
     &lt;/div&gt;
     &lt;p className=&quot;muted&quot; style={{ fontSize: 12, maxWidth: 420 }}&gt;
-      16 px рядом со шкалой и ценой; 64 px исходник всегда уменьшается, не растягивается. Иконка декоративная,
-      если рядом уже есть подпись или число.
+      64 px исходник всегда уменьшается. В прототипе кошель пока рисуется ромбом и текстом «2 зл 50 ср»; эти две
+      монеты переедут туда отдельно.
     &lt;/p&gt;
   &lt;/div&gt;
 );</code></pre>
@@ -3454,35 +3448,34 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Glyph Fallback</span>
+                <span class="ex-name">Marks</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const GlyphFallback = () =&gt; (
+              <pre><code>const Marks = () =&gt; (
   &lt;div className=&quot;sb-col&quot; style={{ gap: 16 }}&gt;
-    &lt;div className=&quot;sb-row&quot; style={{ gap: 16 }}&gt;
-      {GLYPHS.map((glyph) =&gt; (
+    &lt;div className=&quot;sb-row&quot; style={{ gap: 8 }}&gt;
+      {MARKS.map((mark) =&gt; (
         &lt;span
-          key={glyph}
+          key={mark}
           style={{
             display: &quot;inline-flex&quot;,
             alignItems: &quot;center&quot;,
             justifyContent: &quot;center&quot;,
-            width: 48,
-            height: 48,
+            width: 32,
+            height: 32,
             border: &quot;1px solid var(--line)&quot;,
-            borderRadius: 8,
-            fontSize: 18,
+            fontSize: 16,
             color: &quot;var(--gold-bright)&quot;,
           }}
         &gt;
-          {glyph}
+          {mark}
         &lt;/span&gt;
       ))}
     &lt;/div&gt;
-    &lt;p className=&quot;muted&quot; style={{ fontSize: 12 }}&gt;
-      Глифы — временная замена остальному набору. Постоянные иконки рисуются на сетке 16×16, штрих 1.5, цвет currentColor.
+    &lt;p className=&quot;muted&quot; style={{ fontSize: 12, maxWidth: 420 }}&gt;
+      Знаки прототипа: шапка, характеристики, умения и тосты. Это текст, не отдельный набор картинок.
     &lt;/p&gt;
   &lt;/div&gt;
 );</code></pre>
@@ -3585,11 +3578,11 @@ import { ItemCard } from './item-card';</code></pre>
     rarity=&quot;common&quot;
     meta=&quot;Оружие · ур. 1&quot;
     actions={&lt;&gt;
-      &lt;Button size=&quot;sm&quot; wide variant=&quot;primary&quot;&gt;
+      &lt;Button size=&quot;lg&quot; wide variant=&quot;gold&quot;&gt;
         Надеть
       &lt;/Button&gt;
-      &lt;Button size=&quot;sm&quot; wide variant=&quot;ghost&quot;&gt;
-        Продать · 40 ср
+      &lt;Button size=&quot;lg&quot; wide&gt;
+        Продать
       &lt;/Button&gt;
     &lt;/&gt;}
   &gt;
@@ -3611,11 +3604,11 @@ import { ItemCard } from './item-card';</code></pre>
     rarity=&quot;legendary&quot;
     meta=&quot;Оружие · ур. 8&quot;
     actions={&lt;&gt;
-      &lt;Button size=&quot;sm&quot; wide variant=&quot;primary&quot;&gt;
+      &lt;Button size=&quot;lg&quot; wide variant=&quot;gold&quot;&gt;
         Надеть
       &lt;/Button&gt;
-      &lt;Button size=&quot;sm&quot; wide variant=&quot;ghost&quot;&gt;
-        Продать · 40 ср
+      &lt;Button size=&quot;lg&quot; wide&gt;
+        Продать
       &lt;/Button&gt;
     &lt;/&gt;}
   &gt;
@@ -3637,11 +3630,11 @@ import { ItemCard } from './item-card';</code></pre>
     rarity=&quot;divine&quot;
     meta=&quot;Амулет · ур. 10&quot;
     actions={&lt;&gt;
-      &lt;Button size=&quot;sm&quot; wide variant=&quot;primary&quot;&gt;
+      &lt;Button size=&quot;lg&quot; wide variant=&quot;gold&quot;&gt;
         Надеть
       &lt;/Button&gt;
-      &lt;Button size=&quot;sm&quot; wide variant=&quot;ghost&quot;&gt;
-        Продать · 40 ср
+      &lt;Button size=&quot;lg&quot; wide&gt;
+        Продать
       &lt;/Button&gt;
     &lt;/&gt;}
   &gt;
@@ -6133,7 +6126,7 @@ allocated?: string
 description: string
 
 /**
- * Painted icon key, 24 px on screen.
+ * Prototype mark: ⚔️ 🏹 🔮 🛡️ ❤️.
  */
 icon?: &quot;agi&quot; | &quot;mind&quot; | &quot;str&quot; | &quot;vit&quot; | &quot;will&quot;
 

@@ -4,7 +4,7 @@
       "id": "foundations-icons",
       "path": "./src/foundations/icons.stories.tsx",
       "name": "Icons",
-      "description": "Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is\ndecorative by default so a screen reader hears the number once, not the noun twice.",
+      "description": "Painted coin icons kept for the prototype. Gold and silver are the only painted\nicons in the gallery; the prototype still draws the purse as a diamond and text.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "Icon",
@@ -16,16 +16,13 @@
             "required": true,
             "type": {
               "name": "enum",
-              "raw": "\"gold\" | \"silver\" | \"heart\"",
+              "raw": "\"gold\" | \"silver\"",
               "value": [
                 {
                   "value": "\"gold\""
                 },
                 {
                   "value": "\"silver\""
-                },
-                {
-                  "value": "\"heart\""
                 }
               ]
             },
@@ -105,17 +102,16 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "\"gold\" | \"silver\" | \"heart\"",
+            "raw": "\"gold\" | \"silver\"",
             "name": "enum",
             "value": [
               "gold",
-              "silver",
-              "heart"
+              "silver"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"gold\" | \"silver\" | \"heart\""
+              "summary": "\"gold\" | \"silver\""
             }
           }
         },

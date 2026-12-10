@@ -6,12 +6,12 @@
       "path": "./src/components/button/button.stories.tsx",
       "import": "import { Button } from './button';",
       "stories": {
-        "components-button--default": {
-          "id": "components-button--default",
-          "name": "Default",
-          "snippet": "const Default = () => <Button size=\"md\" variant=\"default\">В бой</Button>;",
+        "components-button--iron": {
+          "id": "components-button--iron",
+          "name": "Iron",
+          "snippet": "const Iron = () => <Button size=\"md\" variant=\"default\">Отмена</Button>;",
           "template": [
-            "const Default = () => <Button",
+            "const Iron = () => <Button",
             {
               "kind": "attr",
               "arg": "size",
@@ -40,82 +40,302 @@
             {
               "kind": "text",
               "arg": "children",
-              "text": "В бой"
+              "text": "Отмена"
             },
             "</Button>;"
           ]
         },
-        "components-button--sizes": {
-          "id": "components-button--sizes",
-          "name": "Sizes",
-          "snippet": "const Sizes = () => row(\n  <>\n    <Button size=\"sm\">Малое S</Button>\n    <Button size=\"md\">Среднее M</Button>\n    <Button size=\"lg\">Большое L</Button>\n  </>,\n);",
+        "components-button--gold": {
+          "id": "components-button--gold",
+          "name": "Gold",
+          "snippet": "const Gold = () => <Button size=\"md\" variant=\"gold\">Да, подтвердить</Button>;",
           "template": [
-            "const Sizes = () => row(\n  <>\n    <Button size=\"sm\">Малое S</Button>\n    <Button size=\"md\">Среднее M</Button>\n    <Button size=\"lg\">Большое L</Button>\n  </>,\n);"
-          ],
-          "description": "S 32 · M 44 · L 52. Height is fixed; padding and font step with it."
+            "const Gold = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"gold\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Да, подтвердить"
+            },
+            "</Button>;"
+          ]
         },
-        "components-button--sizes-and-variants": {
-          "id": "components-button--sizes-and-variants",
-          "name": "Sizes × variants",
-          "snippet": "const SizesAndVariants = () => {\n  const variants = [\"primary\", \"gold\"] as const;\n  const sizes = [\"sm\", \"md\", \"lg\"] as const;\n  return (\n    <div className=\"sb-col\">\n      {variants.map((variant) => (\n        <div className=\"sb-row\" key={variant}>\n          {sizes.map((size) => (\n            <Button key={size} variant={variant} size={size}>\n              {size} {variant}\n            </Button>\n          ))}\n        </div>\n      ))}\n    </div>\n  );\n};",
+        "components-button--confirm": {
+          "id": "components-button--confirm",
+          "name": "Confirm",
+          "snippet": "const Confirm = () => row(\n  <>\n    <Button>Отмена</Button>\n    <Button variant=\"gold\">Да, подтвердить</Button>\n  </>,\n);",
           "template": [
-            "const SizesAndVariants = () => {\n  const variants = [\"primary\", \"gold\"] as const;\n  const sizes = [\"sm\", \"md\", \"lg\"] as const;\n  return (\n    <div className=\"sb-col\">\n      {variants.map((variant) => (\n        <div className=\"sb-row\" key={variant}>\n          {sizes.map((size) => (\n            <Button key={size} variant={variant} size={size}>\n              {size} {variant}\n            </Button>\n          ))}\n        </div>\n      ))}\n    </div>\n  );\n};"
+            "const Confirm = () => row(\n  <>\n    <Button>Отмена</Button>\n    <Button variant=\"gold\">Да, подтвердить</Button>\n  </>,\n);"
           ],
-          "description": "Every size works with every variant. Two variants at three sizes, as a sanity check."
+          "description": "The confirm dialog: iron cancels, gold confirms."
         },
-        "components-button--variants": {
-          "id": "components-button--variants",
-          "name": "Variants",
-          "snippet": "const Variants = () => row(\n  <>\n    <Button>Обычная</Button>\n    <Button variant=\"primary\">Главная</Button>\n    <Button variant=\"gold\">Ультимативная</Button>\n    <Button variant=\"blue\">Молитва</Button>\n    <Button variant=\"ghost\">Тихая</Button>\n  </>,\n);",
+        "components-button--item-actions": {
+          "id": "components-button--item-actions",
+          "name": "Item Actions",
+          "snippet": "const ItemActions = () => (\n  <div className=\"sb-row\" style={{ width: 360 }}>\n    <Button variant=\"gold\" size=\"lg\" wide>\n      Надеть\n    </Button>\n    <Button size=\"lg\" wide>\n      Продать\n    </Button>\n  </div>\n);",
           "template": [
-            "const Variants = () => row(\n  <>\n    <Button>Обычная</Button>\n    <Button variant=\"primary\">Главная</Button>\n    <Button variant=\"gold\">Ультимативная</Button>\n    <Button variant=\"blue\">Молитва</Button>\n    <Button variant=\"ghost\">Тихая</Button>\n  </>,\n);"
+            "const ItemActions = () => (\n  <div className=\"sb-row\" style={{ width: 360 }}>\n    <Button variant=\"gold\" size=\"lg\" wide>\n      Надеть\n    </Button>\n    <Button size=\"lg\" wide>\n      Продать\n    </Button>\n  </div>\n);"
           ],
-          "description": "Iron is the ordinary action. Primary and gold share the confirming gold fill from the prototype."
+          "description": "Item card: gold wears the item, iron sells it."
+        },
+        "components-button--travel": {
+          "id": "components-button--travel",
+          "name": "Travel",
+          "snippet": "const Travel = () => (\n  <Button size=\"md\" variant=\"default\" display icon=\"◄\">\n    Путешествие\n  </Button>\n);",
+          "template": [
+            "const Travel = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "display",
+              "text": " display",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"◄\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "display",
+                "icon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Путешествие",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Header return. Cinzel, wide tracking, an amber mark."
+        },
+        "components-button--sound": {
+          "id": "components-button--sound",
+          "name": "Sound",
+          "snippet": "const Sound = () => (\n  <Button size=\"sm\" variant=\"default\" icon=\"🔊\">\n    Звук: ВКЛ\n  </Button>\n);",
+          "template": [
+            "const Sound = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"🔊\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "icon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Звук: ВКЛ",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "components-button--close": {
+          "id": "components-button--close",
+          "name": "Close",
+          "snippet": "const Close = () => (\n  <Button size=\"md\" variant=\"default\" square aria-label=\"Закрыть\">\n    ×\n  </Button>\n);",
+          "template": [
+            "const Close = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "square",
+              "text": " square",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Закрыть\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "square",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    ×",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "components-button--respec": {
+          "id": "components-button--respec",
+          "name": "Respec",
+          "snippet": "const Respec = () => (\n  <div style={{ width: 360 }}>\n    <Button wide icon=\"↺\">\n      Сброс характеристик — 1 златник\n    </Button>\n  </div>\n);",
+          "template": [
+            "const Respec = () => (\n  <div style={{ width: 360 }}>\n    <Button wide icon=\"↺\">\n      Сброс характеристик — 1 златник\n    </Button>\n  </div>\n);"
+          ]
+        },
+        "components-button--disabled": {
+          "id": "components-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => row(\n  <>\n    <Button disabled>Продать выбранное</Button>\n    <Button variant=\"gold\" disabled>\n      Продать выбранное\n    </Button>\n  </>,\n);",
+          "template": [
+            "const Disabled = () => row(\n  <>\n    <Button disabled>Продать выбранное</Button>\n    <Button variant=\"gold\" disabled>\n      Продать выбранное\n    </Button>\n  </>,\n);"
+          ]
         },
         "components-button--states": {
           "id": "components-button--states",
           "name": "States",
-          "snippet": "const States = () => row(\n  <>\n    <Button>Обычное</Button>\n    <Button className=\"is-hover\">Наведение</Button>\n    <Button className=\"is-focus\">Фокус</Button>\n    <Button disabled>Недоступно</Button>\n    <Button pending aria-label=\"Сохраняется\">\n      Сохраняется\n    </Button>\n  </>,\n);",
+          "snippet": "const States = () => row(\n  <>\n    <Button className=\"is-hover\">Наведение</Button>\n    <Button variant=\"gold\" className=\"is-hover\">\n      Наведение\n    </Button>\n    <Button className=\"is-focus\">Фокус</Button>\n  </>,\n);",
           "template": [
-            "const States = () => row(\n  <>\n    <Button>Обычное</Button>\n    <Button className=\"is-hover\">Наведение</Button>\n    <Button className=\"is-focus\">Фокус</Button>\n    <Button disabled>Недоступно</Button>\n    <Button pending aria-label=\"Сохраняется\">\n      Сохраняется\n    </Button>\n  </>,\n);"
+            "const States = () => row(\n  <>\n    <Button className=\"is-hover\">Наведение</Button>\n    <Button variant=\"gold\" className=\"is-hover\">\n      Наведение\n    </Button>\n    <Button className=\"is-focus\">Фокус</Button>\n  </>,\n);"
           ],
-          "description": "Hover and press are live; focus, disabled and pending are frozen here so they can be reviewed."
-        },
-        "components-button--with-icon": {
-          "id": "components-button--with-icon",
-          "name": "With Icon",
-          "snippet": "const WithIcon = () => row(\n  <>\n    <Button icon=\"⚔\">В бой</Button>\n    <Button variant=\"primary\" icon=\"✦\">\n      Надеть\n    </Button>\n    <Button aria-label=\"Назад\" icon=\"←\" />\n  </>,\n);",
-          "template": [
-            "const WithIcon = () => row(\n  <>\n    <Button icon=\"⚔\">В бой</Button>\n    <Button variant=\"primary\" icon=\"✦\">\n      Надеть\n    </Button>\n    <Button aria-label=\"Назад\" icon=\"←\" />\n  </>,\n);"
-          ],
-          "description": "A 16 px icon sits 8 px before the label; an icon-only button needs an aria-label."
-        },
-        "components-button--width": {
-          "id": "components-button--width",
-          "name": "Width",
-          "snippet": "const Width = () => (\n  <div className=\"sb-col sb-col--320\">\n    <Button wide>Лист героя</Button>\n    <Button variant=\"primary\" wide>\n      Идти · 1 сила\n    </Button>\n    <Button>Обычная</Button>\n  </div>\n);",
-          "template": [
-            "const Width = () => (\n  <div className=\"sb-col sb-col--320\">\n    <Button wide>Лист героя</Button>\n    <Button variant=\"primary\" wide>\n      Идти · 1 сила\n    </Button>\n    <Button>Обычная</Button>\n  </div>\n);"
-          ],
-          "description": "Wide fills its container; the default hugs its label."
+          "description": "Frozen hover and focus, so the metal sheen and the gold ring can be reviewed."
         },
         "components-button--link": {
           "id": "components-button--link",
           "name": "Link",
-          "snippet": "const Link = () => row(\n  <>\n    <Button href=\"#hero\" onClick={(event) => event.preventDefault()}>\n      Лист героя\n    </Button>\n    <Button variant=\"ghost\" href=\"#travel\" onClick={(event) => event.preventDefault()}>\n      Назад на карту\n    </Button>\n  </>,\n);",
+          "snippet": "const Link = () => (\n  <Button\n    size=\"md\"\n    variant=\"default\"\n    href=\"#shrine\"\n    onClick={(event) => event.preventDefault()}\n  >\n    Капище ►\n  </Button>\n);",
           "template": [
-            "const Link = () => row(\n  <>\n    <Button href=\"#hero\" onClick={(event) => event.preventDefault()}>\n      Лист героя\n    </Button>\n    <Button variant=\"ghost\" href=\"#travel\" onClick={(event) => event.preventDefault()}>\n      Назад на карту\n    </Button>\n  </>,\n);"
-          ],
-          "description": "Navigation renders a real anchor, so Ctrl-click and middle-click keep working."
-        },
-        "components-button--matrix": {
-          "id": "components-button--matrix",
-          "name": "Matrix",
-          "snippet": "const Matrix = () => (\n  <div className=\"sb-col\">\n    {([\"sm\", \"md\", \"lg\"] as const).map((size) => (\n      <div className=\"sb-row\" key={size}>\n        {([\"default\", \"primary\", \"gold\", \"blue\", \"ghost\"] as const).map((variant) => (\n          <Button key={variant} size={size} variant={variant}>\n            {size} · {variant}\n          </Button>\n        ))}\n      </div>\n    ))}\n  </div>\n);",
-          "template": [
-            "const Matrix = () => (\n  <div className=\"sb-col\">\n    {([\"sm\", \"md\", \"lg\"] as const).map((size) => (\n      <div className=\"sb-row\" key={size}>\n        {([\"default\", \"primary\", \"gold\", \"blue\", \"ghost\"] as const).map((variant) => (\n          <Button key={variant} size={size} variant={variant}>\n            {size} · {variant}\n          </Button>\n        ))}\n      </div>\n    ))}\n  </div>\n);"
-          ],
-          "description": "The full 3 × 5 matrix in one frame — the only story that needs a custom render."
+            "const Link = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#shrine\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={(event) => event.preventDefault()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "href",
+                "onClick",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Капище ►",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
         }
       }
     }

@@ -1,0 +1,15 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-CNTZuhmv.js";import{n,t as r}from"./button-1-yqT2MB.js";import{r as i,t as a}from"./rarity-BuUZ7scI.js";function o({title:e,rarity:t,meta:n,children:r,actions:i}){return(0,s.jsxs)(`div`,{className:`item-card item-card--${t}`,role:`dialog`,"aria-label":e,children:[(0,s.jsx)(`h4`,{className:`item-card__title`,children:e}),(0,s.jsxs)(`p`,{className:`item-card__meta`,children:[(0,s.jsx)(`span`,{className:`item-card__rarity`,children:a[t].name}),n?(0,s.jsxs)(`span`,{className:`dim`,children:[` · `,n]}):null]}),(0,s.jsx)(`div`,{className:`item-card__body`,children:r}),i?(0,s.jsx)(`div`,{className:`item-card__actions`,children:i}):null]})}var s;function c(){return(c=e((()=>{i(),s=t()})))()}var l,u,d,f,p,m,h;function g(){return(g=e((()=>{n(),c(),l=t(),u={title:`Components/Item card`,component:o,tags:[`autodocs`],parameters:{docs:{description:{component:`The item tooltip. Opens on hover and on focus, clamps inside its column and stays open while the pointer is inside it. The action buttons are the only interactive part.`}}},args:{title:`Меч железный`,rarity:`common`,meta:`Оружие · ур. 1`,children:(0,l.jsx)(l.Fragment,{children:`+10% к урону. Тяжёлый, но надёжный.`}),actions:(0,l.jsxs)(l.Fragment,{children:[(0,l.jsx)(r,{size:`lg`,wide:!0,variant:`gold`,children:`Надеть`}),(0,l.jsx)(r,{size:`lg`,wide:!0,children:`Продать`})]})}},d={},f={args:{title:`Клинок Перуна`,rarity:`legendary`,meta:`Оружие · ур. 8`,children:(0,l.jsx)(l.Fragment,{children:`+45% к урону. При критическом ударе бьёт молнией.`})}},p={args:{title:`Оберег Сварога`,rarity:`divine`,meta:`Амулет · ур. 10`,children:(0,l.jsx)(l.Fragment,{children:`+60% к защите. Раз в бой полностью восстанавливает дух.`})}},m={args:{actions:void 0,rarity:`rare`,title:`Пряжа Мокоши`}},h=[`Common`,`Legendary`,`Divine`,`WithoutActions`],d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{}`,...d.parameters?.docs?.source}}},f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  args: {
+    title: "Клинок Перуна",
+    rarity: "legendary",
+    meta: "Оружие · ур. 8",
+    children: <>+45% к урону. При критическом ударе бьёт молнией.</>,
+  },
+}`,...f.parameters?.docs?.source}}},p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{
+  args: {
+    title: "Оберег Сварога",
+    rarity: "divine",
+    meta: "Амулет · ур. 10",
+    children: <>+60% к защите. Раз в бой полностью восстанавливает дух.</>,
+  },
+}`,...p.parameters?.docs?.source},description:{story:`The sacred frame: the same border light as the slot, at card scale.`,...p.parameters?.docs?.description}}},m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{ args: { actions: undefined, rarity: "rare", title: "Пряжа Мокоши" } }`,...m.parameters?.docs?.source}}}})))()}g();export{d as Common,p as Divine,f as Legendary,m as WithoutActions,h as __namedExportsOrder,u as default};

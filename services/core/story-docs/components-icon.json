@@ -70,38 +70,6 @@
             " />;"
           ]
         },
-        "components-icon--heart": {
-          "id": "components-icon--heart",
-          "name": "Heart",
-          "snippet": "const Heart = () => <Icon name=\"heart\" size={32} />;",
-          "template": [
-            "const Heart = () => <Icon",
-            {
-              "kind": "attr",
-              "arg": "name",
-              "text": " name=\"heart\"",
-              "space": " "
-            },
-            {
-              "kind": "attr",
-              "arg": "size",
-              "text": " size={32}",
-              "space": " "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "name",
-                "size"
-              ],
-              "separator": " ",
-              "text": "",
-              "space": " "
-            },
-            " />;"
-          ]
-        },
         "components-icon--set": {
           "id": "components-icon--set",
           "name": "Set",
@@ -113,21 +81,21 @@
         "components-icon--sizes": {
           "id": "components-icon--sizes",
           "name": "Sizes",
-          "snippet": "const Sizes = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {[16, 20, 24, 32].map((size) => (\n        <Icon key={`gold-${size}`} name=\"gold\" size={size as 16 | 20 | 24 | 32} />\n      ))}\n    </div>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {[16, 20, 24, 32].map((size) => (\n        <Icon key={`heart-${size}`} name=\"heart\" size={size as 16 | 20 | 24 | 32} />\n      ))}\n    </div>\n  </div>\n);",
+          "snippet": "const Sizes = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    {([\"gold\", \"silver\"] as const).map((name) => (\n      <div key={name} className=\"sb-row\" style={{ gap: 16 }}>\n        {[16, 20, 24, 32].map((size) => (\n          <Icon key={`${name}-${size}`} name={name} size={size as 16 | 20 | 24 | 32} />\n        ))}\n      </div>\n    ))}\n  </div>\n);",
           "template": [
-            "const Sizes = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {[16, 20, 24, 32].map((size) => (\n        <Icon key={`gold-${size}`} name=\"gold\" size={size as 16 | 20 | 24 | 32} />\n      ))}\n    </div>\n    <div className=\"sb-row\" style={{ gap: 16 }}>\n      {[16, 20, 24, 32].map((size) => (\n        <Icon key={`heart-${size}`} name=\"heart\" size={size as 16 | 20 | 24 | 32} />\n      ))}\n    </div>\n  </div>\n);"
+            "const Sizes = () => (\n  <div className=\"sb-col\" style={{ gap: 16 }}>\n    {([\"gold\", \"silver\"] as const).map((name) => (\n      <div key={name} className=\"sb-row\" style={{ gap: 16 }}>\n        {[16, 20, 24, 32].map((size) => (\n          <Icon key={`${name}-${size}`} name={name} size={size as 16 | 20 | 24 | 32} />\n        ))}\n      </div>\n    ))}\n  </div>\n);"
           ]
         },
         "components-icon--labelled": {
           "id": "components-icon--labelled",
           "name": "Labelled",
-          "snippet": "const Labelled = () => <Icon name=\"heart\" size={24} label=\"Здоровье\" />;",
+          "snippet": "const Labelled = () => <Icon name=\"silver\" size={24} label=\"Сребро\" />;",
           "template": [
             "const Labelled = () => <Icon",
             {
               "kind": "attr",
               "arg": "name",
-              "text": " name=\"heart\"",
+              "text": " name=\"silver\"",
               "space": " "
             },
             {
@@ -139,7 +107,7 @@
             {
               "kind": "attr",
               "arg": "label",
-              "text": " label=\"Здоровье\"",
+              "text": " label=\"Сребро\"",
               "space": " "
             },
             {

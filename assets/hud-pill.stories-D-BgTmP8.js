@@ -1,0 +1,9 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-CNTZuhmv.js";function n({label:e,value:t}){return(0,r.jsxs)(`div`,{className:`hud-pill`,children:[(0,r.jsx)(`span`,{className:`hud-pill__label`,children:e}),(0,r.jsx)(`b`,{className:`num`,children:t})]})}var r;function i(){return(i=e((()=>{r=t()})))()}var a,o,s,c,l,u,d;function f(){return(f=e((()=>{i(),a=t(),o={title:`Components/HUD pill`,component:n,tags:[`autodocs`],args:{label:`Силы`,value:`14/20`}},s={},c={args:{label:`Сребро`,value:`2 зл 50 ср`}},l={args:{label:`Уровень`,value:`5`}},u={render:()=>(0,a.jsxs)(`div`,{className:`sb-row`,children:[(0,a.jsx)(n,{label:`Силы`,value:`14/20`}),(0,a.jsx)(n,{label:`Сребро`,value:`2 зл 50 ср`}),(0,a.jsx)(n,{label:`Уровень`,value:`5`})]})},d=[`Stamina`,`Purse`,`Level`,`Row`],s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{}`,...s.parameters?.docs?.source}}},c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{ args: { label: "Сребро", value: "2 зл 50 ср" } }`,...c.parameters?.docs?.source}}},l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{ args: { label: "Уровень", value: "5" } }`,...l.parameters?.docs?.source}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  render: () => (
+    <div className="sb-row">
+      <HudPill label="Силы" value="14/20" />
+      <HudPill label="Сребро" value="2 зл 50 ср" />
+      <HudPill label="Уровень" value="5" />
+    </div>
+  ),
+}`,...u.parameters?.docs?.source}}}})))()}f();export{l as Level,c as Purse,u as Row,s as Stamina,d as __namedExportsOrder,o as default};
