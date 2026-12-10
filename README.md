@@ -29,7 +29,7 @@ npm run build-storybook
 | Foundations | 7 pages | `src/foundations` |
 | Primitives | 22 components | `src/components/*` |
 | Patterns | 13 compositions | `src/patterns/*` |
-| Stories | 130 | co-located with their component |
+| Stories | 131 | co-located with their component |
 
 The gallery is components and patterns only. Working screens live in the game repository's `mockups/`
 and client; no screen copy is kept here.

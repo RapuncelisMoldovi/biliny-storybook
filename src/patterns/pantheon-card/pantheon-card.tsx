@@ -25,7 +25,7 @@ export function PantheonCard({ god, boon, prayers, selected = false, locked = fa
       </div>
       <Button
         size="sm"
-        variant={selected ? "ghost" : "primary"}
+        variant={selected ? "default" : "gold"}
         disabled={locked}
         onClick={onSelect}
         style={{ marginTop: 8 }}

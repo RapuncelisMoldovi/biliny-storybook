@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { STAT_MARK } from "../assets/stats";
 import { Icon, ICON_NAMES, type IconName } from "../components/icon/icon";
 
 const meta = {
@@ -7,9 +8,8 @@ const meta = {
     docs: {
       description: {
         component:
-          "Three painted icons carry the purse and health: gold, silver and a heart. They are 64 px sources shown at " +
-          "16 px beside a bar or a price, never stretched. Everything else is still a glyph on a 16 px box in the " +
-          "current text colour; an icon-only control needs an accessible name, and a decorative icon is hidden from the tree.",
+          "Gold and silver are the only painted icons, kept so they can move into the prototype. " +
+          "Everything else on the prototype is a text mark: stats, skills, the header and the toasts.",
       },
     },
   },
@@ -19,7 +19,7 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-const GLYPHS = ["⚔", "✦", "←", "▲", "▣", "✋", "◈", "⚡", "♥", "◤", "Ⅱ", "▽"];
+const MARKS = ["◄", "🔊", "⚡", "⚔", "↺", "×", ...Object.values(STAT_MARK), "➜", "◆", "✹", "❖", "✦", "☾", "✚", "◍", "↩"];
 
 export const Painted: Story = {
   render: () => (
@@ -38,46 +38,43 @@ export const Painted: Story = {
         ))}
       </div>
       <div className="sb-row" style={{ gap: 16, paddingTop: 8 }}>
-        <Icon name="heart" size={16} />
-        <span className="muted">Здоровье</span>
         <Icon name="gold" size={16} />
         <span className="muted">2</span>
         <Icon name="silver" size={16} />
         <span className="muted">50</span>
       </div>
       <p className="muted" style={{ fontSize: 12, maxWidth: 420 }}>
-        16 px рядом со шкалой и ценой; 64 px исходник всегда уменьшается, не растягивается. Иконка декоративная,
-        если рядом уже есть подпись или число.
+        64 px исходник всегда уменьшается. В прототипе кошель пока рисуется ромбом и текстом «2 зл 50 ср»; эти две
+        монеты переедут туда отдельно.
       </p>
     </div>
   ),
 };
 
-export const GlyphFallback: Story = {
+export const Marks: Story = {
   render: () => (
     <div className="sb-col" style={{ gap: 16 }}>
-      <div className="sb-row" style={{ gap: 16 }}>
-        {GLYPHS.map((glyph) => (
+      <div className="sb-row" style={{ gap: 8 }}>
+        {MARKS.map((mark) => (
           <span
-            key={glyph}
+            key={mark}
             style={{
               display: "inline-flex",
               alignItems: "center",
               justifyContent: "center",
-              width: 48,
-              height: 48,
+              width: 32,
+              height: 32,
               border: "1px solid var(--line)",
-              borderRadius: 8,
-              fontSize: 18,
+              fontSize: 16,
               color: "var(--gold-bright)",
             }}
           >
-            {glyph}
+            {mark}
           </span>
         ))}
       </div>
-      <p className="muted" style={{ fontSize: 12 }}>
-        Глифы — временная замена остальному набору. Постоянные иконки рисуются на сетке 16×16, штрих 1.5, цвет currentColor.
+      <p className="muted" style={{ fontSize: 12, maxWidth: 420 }}>
+        Знаки прототипа: шапка, характеристики, умения и тосты. Это текст, не отдельный набор картинок.
       </p>
     </div>
   ),

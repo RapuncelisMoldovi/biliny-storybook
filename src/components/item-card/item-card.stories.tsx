@@ -22,11 +22,11 @@ const meta = {
     children: <>+10% к урону. Тяжёлый, но надёжный.</>,
     actions: (
       <>
-        <Button size="sm" wide variant="primary">
+        <Button size="lg" wide variant="gold">
           Надеть
         </Button>
-        <Button size="sm" wide variant="ghost">
-          Продать · 40 ср
+        <Button size="lg" wide>
+          Продать
         </Button>
       </>
     ),

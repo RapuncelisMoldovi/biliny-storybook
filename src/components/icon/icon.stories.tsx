@@ -9,9 +9,8 @@ const meta = {
     docs: {
       description: {
         component:
-          "Painted 64 px sources shown at 16, 20, 24 or 32. Gold and silver mark the purse, the heart marks health " +
-          "next to its bar. The icons are decorative by default: the pill, row or bar already carries the name, so a " +
-          "screen reader does not hear «Здоровье» twice.",
+          "Painted 64 px coins, shown at 16, 20, 24 or 32. Gold and silver are kept here so they can move into " +
+          "the prototype later. The prototype itself marks health and stats with text, not a painted heart.",
       },
     },
   },
@@ -29,8 +28,6 @@ type Story = StoryObj<typeof meta>;
 export const Gold: Story = {};
 
 export const Silver: Story = { args: { name: "silver" } };
-
-export const Heart: Story = { args: { name: "heart" } };
 
 export const Set: Story = {
   render: () => (
@@ -53,20 +50,17 @@ export const Set: Story = {
 export const Sizes: Story = {
   render: () => (
     <div className="sb-col" style={{ gap: 16 }}>
-      <div className="sb-row" style={{ gap: 16 }}>
-        {[16, 20, 24, 32].map((size) => (
-          <Icon key={`gold-${size}`} name="gold" size={size as 16 | 20 | 24 | 32} />
-        ))}
-      </div>
-      <div className="sb-row" style={{ gap: 16 }}>
-        {[16, 20, 24, 32].map((size) => (
-          <Icon key={`heart-${size}`} name="heart" size={size as 16 | 20 | 24 | 32} />
-        ))}
-      </div>
+      {(["gold", "silver"] as const).map((name) => (
+        <div key={name} className="sb-row" style={{ gap: 16 }}>
+          {[16, 20, 24, 32].map((size) => (
+            <Icon key={`${name}-${size}`} name={name} size={size as 16 | 20 | 24 | 32} />
+          ))}
+        </div>
+      ))}
     </div>
   ),
 };
 
 export const Labelled: Story = {
-  args: { name: "heart", size: 24, label: "Здоровье" },
+  args: { name: "silver", size: 24, label: "Сребро" },
 };

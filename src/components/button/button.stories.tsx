@@ -9,24 +9,22 @@ const meta = {
     docs: {
       description: {
         component:
-          "Forged button from the prototype. Iron is the workhorse; gold confirms (К вылазке, Надеть). " +
-          "Hover lifts and flashes a sheen. Disabled fades to 40% opacity; a gold button also greys out. " +
-          "With `href` it renders a real anchor.",
+          "The two forged buttons from the prototype. Iron (btn-slavic) is the ordinary action. " +
+          "Gold confirms: «Да, подтвердить», «Надеть». Hover lifts the button and runs a metal sheen. " +
+          "A disabled iron button fades to 40%. A disabled gold button fades to 36% and greys out.",
       },
     },
   },
   argTypes: {
-    size: { control: "inline-radio", options: ["sm", "md", "lg"], description: "Fixed height: 32, 44 or 52." },
-    variant: {
-      control: "select",
-      options: ["default", "primary", "gold", "blue", "ghost"],
-      description: "Default is the workhorse; primary is the single main action.",
-    },
+    size: { control: "inline-radio", options: ["sm", "md", "lg"] },
+    variant: { control: "inline-radio", options: ["default", "gold", "primary"] },
     disabled: { control: "boolean" },
-    pending: { control: "boolean", description: "Async action in flight; keeps focus, blocks the pointer." },
+    pending: { control: "boolean" },
     wide: { control: "boolean" },
+    square: { control: "boolean" },
+    display: { control: "boolean" },
   },
-  args: { children: "В бой", size: "md", variant: "default" },
+  args: { children: "Отмена", size: "md", variant: "default" },
   tags: ["autodocs"],
 } satisfies Meta<typeof Button>;
 
@@ -35,122 +33,85 @@ type Story = StoryObj<typeof meta>;
 
 const row = (children: ReactNode) => <div className="sb-row">{children}</div>;
 
-export const Default: Story = {};
+export const Iron: Story = {};
 
-/** S 32 · M 44 · L 52. Height is fixed; padding and font step with it. */
-export const Sizes: Story = {
+export const Gold: Story = { args: { children: "Да, подтвердить", variant: "gold" } };
+
+/** The confirm dialog: iron cancels, gold confirms. */
+export const Confirm: Story = {
   render: () => row(
     <>
-      <Button size="sm">Малое S</Button>
-      <Button size="md">Среднее M</Button>
-      <Button size="lg">Большое L</Button>
+      <Button>Отмена</Button>
+      <Button variant="gold">Да, подтвердить</Button>
     </>,
   ),
 };
 
-/** Every size works with every variant. Two variants at three sizes, as a sanity check. */
-export const SizesAndVariants: Story = {
-  name: "Sizes × variants",
-  render: () => {
-    const variants = ["primary", "gold"] as const;
-    const sizes = ["sm", "md", "lg"] as const;
-    return (
-      <div className="sb-col">
-        {variants.map((variant) => (
-          <div className="sb-row" key={variant}>
-            {sizes.map((size) => (
-              <Button key={size} variant={variant} size={size}>
-                {size} {variant}
-              </Button>
-            ))}
-          </div>
-        ))}
-      </div>
-    );
-  },
+/** Item card: gold wears the item, iron sells it. */
+export const ItemActions: Story = {
+  render: () => (
+    <div className="sb-row" style={{ width: 360 }}>
+      <Button variant="gold" size="lg" wide>
+        Надеть
+      </Button>
+      <Button size="lg" wide>
+        Продать
+      </Button>
+    </div>
+  ),
 };
 
-/** Iron is the ordinary action. Primary and gold share the confirming gold fill from the prototype. */
-export const Variants: Story = {
+/** Header return. Cinzel, wide tracking, an amber mark. */
+export const Travel: Story = {
+  args: { children: "Путешествие", display: true, icon: "◄" },
+};
+
+export const Sound: Story = {
+  args: { children: "Звук: ВКЛ", size: "sm", icon: "🔊" },
+};
+
+export const Close: Story = {
+  args: { children: "×", square: true, "aria-label": "Закрыть" },
+};
+
+export const Respec: Story = {
+  render: () => (
+    <div style={{ width: 360 }}>
+      <Button wide icon="↺">
+        Сброс характеристик — 1 златник
+      </Button>
+    </div>
+  ),
+};
+
+export const Disabled: Story = {
   render: () => row(
     <>
-      <Button>Обычная</Button>
-      <Button variant="primary">Главная</Button>
-      <Button variant="gold">Ультимативная</Button>
-      <Button variant="blue">Молитва</Button>
-      <Button variant="ghost">Тихая</Button>
+      <Button disabled>Продать выбранное</Button>
+      <Button variant="gold" disabled>
+        Продать выбранное
+      </Button>
     </>,
   ),
 };
 
-/** Hover and press are live; focus, disabled and pending are frozen here so they can be reviewed. */
+/** Frozen hover and focus, so the metal sheen and the gold ring can be reviewed. */
 export const States: Story = {
   render: () => row(
     <>
-      <Button>Обычное</Button>
       <Button className="is-hover">Наведение</Button>
+      <Button variant="gold" className="is-hover">
+        Наведение
+      </Button>
       <Button className="is-focus">Фокус</Button>
-      <Button disabled>Недоступно</Button>
-      <Button pending aria-label="Сохраняется">
-        Сохраняется
-      </Button>
     </>,
   ),
 };
 
-/** A 16 px icon sits 8 px before the label; an icon-only button needs an aria-label. */
-export const WithIcon: Story = {
-  render: () => row(
-    <>
-      <Button icon="⚔">В бой</Button>
-      <Button variant="primary" icon="✦">
-        Надеть
-      </Button>
-      <Button aria-label="Назад" icon="←" />
-    </>,
-  ),
-};
-
-/** Wide fills its container; the default hugs its label. */
-export const Width: Story = {
-  render: () => (
-    <div className="sb-col sb-col--320">
-      <Button wide>Лист героя</Button>
-      <Button variant="primary" wide>
-        Идти · 1 сила
-      </Button>
-      <Button>Обычная</Button>
-    </div>
-  ),
-};
-
-/** Navigation renders a real anchor, so Ctrl-click and middle-click keep working. */
 export const Link: Story = {
-  render: () => row(
-    <>
-      <Button href="#hero" onClick={(event) => event.preventDefault()}>
-        Лист героя
-      </Button>
-      <Button variant="ghost" href="#travel" onClick={(event) => event.preventDefault()}>
-        Назад на карту
-      </Button>
-    </>,
-  ),
-};
-
-/** The full 3 × 5 matrix in one frame — the only story that needs a custom render. */
-export const Matrix: Story = {
-  render: () => (
-    <div className="sb-col">
-      {(["sm", "md", "lg"] as const).map((size) => (
-        <div className="sb-row" key={size}>
-          {(["default", "primary", "gold", "blue", "ghost"] as const).map((variant) => (
-            <Button key={variant} size={size} variant={variant}>
-              {size} · {variant}
-            </Button>
-          ))}
-        </div>
-      ))}
-    </div>
-  ),
+  args: {
+    children: "Капище ►",
+    href: "#shrine",
+    onClick: (event) => event.preventDefault(),
+  },
 };

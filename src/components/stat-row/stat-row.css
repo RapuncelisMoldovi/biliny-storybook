@@ -10,10 +10,14 @@
 }
 
 .stat-row__icon {
+  display: inline-flex;
   flex: 0 0 24px;
+  align-items: center;
+  justify-content: center;
   width: 24px;
   height: 24px;
-  object-fit: contain;
+  font-size: var(--fs-18);
+  line-height: 1;
 }
 
 .stat-row__name {

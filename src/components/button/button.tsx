@@ -2,13 +2,17 @@ import type { CSSProperties, MouseEventHandler, ReactNode } from "react";
 import "./button.css";
 
 export type ButtonSize = "sm" | "md" | "lg";
-export type ButtonVariant = "default" | "primary" | "gold" | "blue" | "ghost";
+export type ButtonVariant = "default" | "gold" | "primary";
 
 export type ButtonProps = {
-  /** Visual size. Height is fixed: 32, 44 or 52. */
+  /** Compact, ordinary, or the taller modal action. Padding follows the prototype. */
   size?: ButtonSize;
-  /** `primary` and `gold` share the confirming gold fill from the prototype. */
+  /** Iron is the workhorse. Gold confirms. `primary` is the same gold button. */
   variant?: ButtonVariant;
+  /** 32 px square, as the item-card close control. */
+  square?: boolean;
+  /** Cinzel and wide tracking, as «Путешествие» in the header. */
+  display?: boolean;
   /** Optional 16 px glyph, decorative by default. */
   icon?: ReactNode;
   /** Fills the container width. */
@@ -32,6 +36,8 @@ const classes = (props: ButtonProps) =>
     "btn",
     `btn--${props.size ?? "md"}`,
     props.variant && props.variant !== "default" ? `btn--${props.variant}` : "",
+    props.square ? "btn--square" : "",
+    props.display ? "btn--display" : "",
     props.wide ? "btn--wide" : "",
     props.className ?? "",
   ]

@@ -23,7 +23,7 @@ export function MerchantOffer({ name, rarity, meta, price, affordable = true, on
       <span className="merchant-offer__price num">
         <Icon name="silver" size={20} /> {price} ср
       </span>
-      <Button size="sm" variant={affordable ? "primary" : "ghost"} disabled={!affordable} onClick={onBuy}>
+      <Button size="sm" variant={affordable ? "gold" : "default"} disabled={!affordable} onClick={onBuy}>
         {affordable ? "Купить" : "Не хватает"}
       </Button>
     </div>

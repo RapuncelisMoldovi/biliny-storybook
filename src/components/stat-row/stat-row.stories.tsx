@@ -9,7 +9,7 @@ const meta = {
     docs: {
       description: {
         component:
-          "One stat with its 24 px painted icon, its effect, its class profile, its value and the point stepper. " +
+          "One stat with the prototype mark, its effect, its class profile, its value and the point stepper. " +
           "44 px tall, name 88, value 28. The row never decides what a point does — it reports an intent upward.",
       },
     },

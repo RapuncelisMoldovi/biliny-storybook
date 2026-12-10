@@ -46,8 +46,8 @@ export function StatBlock({ stats, derived, freePoints = 0, onAdd, onRespec }: S
         </div>
       ))}
 
-      <Button className="respec" variant="ghost" onClick={onRespec} style={{ marginTop: 16 }}>
-        Сбросить характеристики
+      <Button className="respec" wide icon="↺" onClick={onRespec} style={{ marginTop: 16 }}>
+        Сброс характеристик — 1 златник
       </Button>
     </div>
   );

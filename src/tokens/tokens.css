@@ -71,6 +71,15 @@
   --iron-btn-hover:linear-gradient(180deg, #3a2c1f 0%, #221912 100%);
   --gold-btn:linear-gradient(180deg, #a87932 0%, #6b4919 52%, #4d330f 100%);
   --gold-btn-hover:linear-gradient(180deg, #c28e3e 0%, #805921 52%, #5e3f14 100%);
+  --btn-iron-border:#59442e;
+  --btn-gold-border:#ecc46c;
+  --btn-iron-hover-text:#ffffff;
+  --btn-sheen:rgba(255, 236, 179, 0.18);
+  --btn-iron-shadow:inset 0 1px 0 rgba(232, 220, 200, 0.12), 0 3px 10px rgba(0, 0, 0, 0.65);
+  --btn-iron-shadow-hover:inset 0 1px 0 rgba(232, 188, 96, 0.28), 0 0 16px rgba(201, 151, 63, 0.28);
+  --btn-gold-shadow:inset 0 0 0 1px rgba(36, 23, 8, 0.7), inset 0 1px 0 rgba(255, 240, 195, 0.45), 0 5px 16px rgba(0, 0, 0, 0.75);
+  --btn-gold-shadow-hover:inset 0 1px 0 rgba(255, 245, 210, 0.65), 0 0 22px rgba(232, 188, 96, 0.5);
+  --btn-gold-text-shadow:0 1px 3px rgba(0, 0, 0, 0.95);
   --parchment:#fff8e6;
   --rarity-common:#8f8b84;
   --rarity-solid:#4ea83c;

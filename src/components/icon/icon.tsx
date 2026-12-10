@@ -1,20 +1,17 @@
 import goldSource from "../../assets/icons/gold.png";
 import silverSource from "../../assets/icons/silver.png";
-import heartSource from "../../assets/icons/heart.png";
 import "./icon.css";
 
-export type IconName = "gold" | "silver" | "heart";
+export type IconName = "gold" | "silver";
 
 export const ICON_NAMES: Record<IconName, string> = {
   gold: "Золото",
   silver: "Сребро",
-  heart: "Здоровье",
 };
 
 const SOURCES: Record<IconName, string> = {
   gold: goldSource,
   silver: silverSource,
-  heart: heartSource,
 };
 
 export type IconSize = 16 | 20 | 24 | 32;
@@ -28,8 +25,8 @@ export type IconProps = {
 };
 
 /**
- * Painted coin and heart icons. At 16 px they sit beside a bar or a price; the image is
- * decorative by default so a screen reader hears the number once, not the noun twice.
+ * Painted coin icons kept for the prototype. Gold and silver are the only painted
+ * icons in the gallery; the prototype still draws the purse as a diamond and text.
  */
 export function Icon({ name, size = 16, label }: IconProps) {
   return (

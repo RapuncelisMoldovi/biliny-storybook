@@ -4,7 +4,6 @@ import { ArtSlot } from "../../components/art-slot/art-slot";
 import { Bar } from "../../components/bar/bar";
 import { Chip, type ChipTone } from "../../components/chip/chip";
 import { Button } from "../../components/button/button";
-import { Icon } from "../../components/icon/icon";
 
 export type HeroRailProps = {
   name: string;
@@ -31,9 +30,7 @@ export function HeroRail({ name, cls, level, hp, sp, statuses = [], prayers = []
             {cls} · ур. {level}
           </div>
           <div className="statline">
-            <span className="statline__label">
-              <Icon name="heart" size={16} /> Здоровье
-            </span>
+            <span className="statline__label">Здоровье</span>
             <b className="num">
               {hp.value}/{hp.max}
             </b>
@@ -71,7 +68,7 @@ export function HeroRail({ name, cls, level, hp, sp, statuses = [], prayers = []
           </div>
           <div className="prayers">
             {prayers.map((prayer) => (
-              <Button key={prayer.name} variant="blue" className="prayer">
+              <Button key={prayer.name} className="prayer">
                 {prayer.name}
                 <span className="prayer__meta">
                   {prayer.cost} духа · кд {prayer.cooldown}

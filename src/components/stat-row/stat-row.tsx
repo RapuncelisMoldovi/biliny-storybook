@@ -1,4 +1,4 @@
-import { STAT_ICON, type StatIcon } from "../../assets/stats";
+import { STAT_MARK, type StatIcon } from "../../assets/stats";
 import { Stepper } from "../stepper/stepper";
 import "./stat-row.css";
 
@@ -12,7 +12,7 @@ export type StatRowProps = {
   /** Most rows read «профиль · Ратник»; the shared stats drop the prefix. */
   profilePrefix?: boolean;
   value: number;
-  /** Painted icon key, 24 px on screen. */
+  /** Prototype mark: ⚔️ 🏹 🔮 🛡️ ❤️. */
   icon?: StatIcon;
   /** Points already spent here, e.g. «+2». */
   allocated?: string;
@@ -36,7 +36,11 @@ export function StatRow({
 }: StatRowProps) {
   return (
     <div className="stat-row">
-      {icon ? <img className="stat-row__icon" src={STAT_ICON[icon]} alt="" aria-hidden="true" /> : null}
+      {icon ? (
+        <span className="stat-row__icon" aria-hidden="true">
+          {STAT_MARK[icon]}
+        </span>
+      ) : null}
       <span className="stat-row__name">{name}</span>
       {allocated ? <span className="stat-row__alloc">{allocated}</span> : null}
       <span className="stat-row__desc">{description}</span>

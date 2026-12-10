@@ -11,8 +11,8 @@ describe("Icon", () => {
   });
 
   it("takes an accessible name when it stands alone", () => {
-    render(<Icon name="heart" label="Здоровье" />);
-    expect(screen.getByRole("img", { name: "Здоровье" })).toBeInTheDocument();
+    render(<Icon name="silver" label="Сребро" />);
+    expect(screen.getByRole("img", { name: "Сребро" })).toBeInTheDocument();
   });
 
   it("keeps the source square at every supported size", () => {
