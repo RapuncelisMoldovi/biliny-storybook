@@ -1,50 +1,56 @@
 {
   "perun": {
     "name": "Перун",
-    "passive": "damage+5%",
+    "domain": "гром и война",
+    "passive": { "damageDealt": 0.05 },
     "prayers": [
-      "grom",
-      "klyatva"
+      { "id": "grom", "name": "Громовой удар", "cost": 10, "cooldown": 3, "priority": 0, "effects": [{ "kind": "damage", "mult": 1.1, "magic": true }] },
+      { "id": "klyatva", "name": "Клятва", "cost": 10, "cooldown": 4, "priority": 0, "effects": [{ "kind": "buff", "stat": "damageDealt", "value": 0.3, "rounds": 3 }] }
     ]
   },
   "mokosh": {
     "name": "Мокошь",
-    "passive": "healing+15%",
+    "domain": "судьба и лечение",
+    "passive": { "healingReceived": 0.15 },
     "prayers": [
-      "pryazha",
-      "nit"
+      { "id": "pryazha", "name": "Пряжа", "cost": 8, "cooldown": 3, "priority": 0, "effects": [{ "kind": "heal", "value": 0.25 }] },
+      { "id": "nit", "name": "Нить судьбы", "cost": 10, "cooldown": 4, "priority": 0, "effects": [{ "kind": "cleanse" }, { "kind": "status", "status": "shield" }] }
     ]
   },
   "veles": {
     "name": "Велес",
-    "passive": "spirit+10",
+    "domain": "навь и хитрость",
+    "passive": { "spirit": 10 },
     "prayers": [
-      "shepot",
-      "sglaz"
+      { "id": "shepot", "name": "Навьий шёпот", "cost": 8, "cooldown": 3, "priority": 0, "effects": [{ "kind": "debuff", "stat": "damageDealt", "value": -0.25, "rounds": 3 }] },
+      { "id": "sglaz", "name": "Сглаз", "cost": 8, "cooldown": 3, "priority": 0, "effects": [{ "kind": "debuff", "stat": "damageTaken", "value": 0.2, "rounds": 3 }] }
     ]
   },
   "morana": {
     "name": "Морана",
-    "passive": "crit+5%",
+    "domain": "зима и смерть",
+    "passive": { "crit": 0.05 },
     "prayers": [
-      "stuzha",
-      "hlad"
+      { "id": "stuzha", "name": "Стужа", "cost": 10, "cooldown": 3, "priority": 0, "effects": [{ "kind": "damage", "mult": 0.9, "magic": true }, { "kind": "status", "status": "slow" }] },
+      { "id": "hlad", "name": "Хлад", "cost": 10, "cooldown": 4, "priority": 0, "effects": [{ "kind": "damage", "mult": 0.8, "magic": true }, { "kind": "heal", "value": 0.15 }] }
     ]
   },
   "svarog": {
     "name": "Сварог",
-    "passive": "armor+2",
+    "domain": "огонь и кузня",
+    "passive": { "armor": 2 },
     "prayers": [
-      "gorn",
-      "zakalka"
+      { "id": "gorn", "name": "Горн", "cost": 10, "cooldown": 3, "priority": 0, "effects": [{ "kind": "damage", "mult": 0.7, "magic": true }, { "kind": "status", "status": "burn" }] },
+      { "id": "zakalka", "name": "Закалка", "cost": 10, "cooldown": 4, "priority": 0, "effects": [{ "kind": "buff", "stat": "armor", "value": 6, "rounds": 3 }] }
     ]
   },
   "stribog": {
     "name": "Стрибог",
-    "passive": "priority+10",
+    "domain": "ветер и скорость",
+    "passive": { "priority": 10 },
     "prayers": [
-      "poryv",
-      "smerch"
+      { "id": "poryv", "name": "Порыв", "cost": 10, "cooldown": 3, "priority": 0, "effects": [{ "kind": "buff", "stat": "priority", "value": 15, "rounds": 2 }, { "kind": "buff", "stat": "dodge", "value": 0.2, "rounds": 2 }] },
+      { "id": "smerch", "name": "Смерч", "cost": 10, "cooldown": 3, "priority": 0, "effects": [{ "kind": "damage", "mult": 0.55, "hits": 2, "magic": true }] }
     ]
   }
 }

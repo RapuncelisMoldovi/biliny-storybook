@@ -10,7 +10,7 @@ const meta = {
           "Rarity is carried by the colour of the item frame — there is no badge, shape or gem inside it. " +
           "Bronze is ordinary, green is solid, blue is rare, purple is epic, orange is legendary, gold is divine. " +
           "The tier name stays in the accessible name and the item tooltip, so it is never colour alone. " +
-          "The divine frame is the only one that moves: a slow light walks the border, three motes rise and one star blooms.",
+          "Divine keeps that glow, and it is the only frame that moves: three sparks blink on a 6 s loop. Reduced motion leaves the glow.",
       },
     },
   },

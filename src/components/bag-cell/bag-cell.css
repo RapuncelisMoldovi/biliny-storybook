@@ -38,6 +38,7 @@
   background: currentColor;
   border: 1px solid var(--mask);
   transform: rotate(45deg);
+  z-index: 3;
 }
 
 .bag-cell--recommended {

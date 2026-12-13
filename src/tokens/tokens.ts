@@ -447,6 +447,146 @@ export const tokens = {
     "toast-bad": {
       "value": "#381416",
       "use": "danger toast"
+    },
+    "deity-accent": {
+      "value": "#e8bc60",
+      "use": "shrine stage accent, follows the god on screen"
+    },
+    "deity-secondary": {
+      "value": "#3b82f6",
+      "use": "shrine stage second stroke, follows the god on screen"
+    },
+    "deity-glow": {
+      "value": "rgba(59, 130, 246, 0.28)",
+      "use": "shrine portrait glow, follows the god on screen"
+    },
+    "deity-aura": {
+      "value": "rgba(37, 99, 235, 0.16)",
+      "use": "shrine page aura, follows the god on screen"
+    },
+    "deity-smoke": {
+      "value": "rgba(180, 205, 245, 0.14)",
+      "use": "shrine incense, follows the god on screen"
+    },
+    "perun-accent": {
+      "value": "#e8bc60",
+      "use": "Перун accent"
+    },
+    "perun-secondary": {
+      "value": "#3b82f6",
+      "use": "Перун secondary"
+    },
+    "perun-glow": {
+      "value": "rgba(59, 130, 246, 0.28)",
+      "use": "Перун glow"
+    },
+    "perun-aura": {
+      "value": "rgba(37, 99, 235, 0.16)",
+      "use": "Перун aura"
+    },
+    "perun-smoke": {
+      "value": "rgba(180, 205, 245, 0.14)",
+      "use": "Перун smoke"
+    },
+    "mokosh-accent": {
+      "value": "#5eead4",
+      "use": "Мокошь accent"
+    },
+    "mokosh-secondary": {
+      "value": "#10b981",
+      "use": "Мокошь secondary"
+    },
+    "mokosh-glow": {
+      "value": "rgba(16, 185, 129, 0.26)",
+      "use": "Мокошь glow"
+    },
+    "mokosh-aura": {
+      "value": "rgba(16, 185, 129, 0.15)",
+      "use": "Мокошь aura"
+    },
+    "mokosh-smoke": {
+      "value": "rgba(175, 235, 210, 0.14)",
+      "use": "Мокошь smoke"
+    },
+    "veles-accent": {
+      "value": "#a78bfa",
+      "use": "Велес accent"
+    },
+    "veles-secondary": {
+      "value": "#14b8a6",
+      "use": "Велес secondary"
+    },
+    "veles-glow": {
+      "value": "rgba(139, 92, 246, 0.28)",
+      "use": "Велес glow"
+    },
+    "veles-aura": {
+      "value": "rgba(109, 40, 217, 0.16)",
+      "use": "Велес aura"
+    },
+    "veles-smoke": {
+      "value": "rgba(195, 175, 245, 0.14)",
+      "use": "Велес smoke"
+    },
+    "morana-accent": {
+      "value": "#7dd3fc",
+      "use": "Морана accent"
+    },
+    "morana-secondary": {
+      "value": "#0284c7",
+      "use": "Морана secondary"
+    },
+    "morana-glow": {
+      "value": "rgba(56, 189, 248, 0.28)",
+      "use": "Морана glow"
+    },
+    "morana-aura": {
+      "value": "rgba(14, 165, 233, 0.16)",
+      "use": "Морана aura"
+    },
+    "morana-smoke": {
+      "value": "rgba(210, 238, 255, 0.16)",
+      "use": "Морана smoke"
+    },
+    "svarog-accent": {
+      "value": "#fb923c",
+      "use": "Сварог accent"
+    },
+    "svarog-secondary": {
+      "value": "#dc2626",
+      "use": "Сварог secondary"
+    },
+    "svarog-glow": {
+      "value": "rgba(234, 88, 12, 0.28)",
+      "use": "Сварог glow"
+    },
+    "svarog-aura": {
+      "value": "rgba(220, 38, 38, 0.16)",
+      "use": "Сварог aura"
+    },
+    "svarog-smoke": {
+      "value": "rgba(245, 185, 145, 0.16)",
+      "use": "Сварог smoke"
+    },
+    "stribog-accent": {
+      "value": "#cbd5e1",
+      "use": "Стрибог accent"
+    },
+    "stribog-secondary": {
+      "value": "#64748b",
+      "use": "Стрибог secondary"
+    },
+    "stribog-glow": {
+      "value": "rgba(148, 163, 184, 0.28)",
+      "use": "Стрибог glow"
+    },
+    "stribog-aura": {
+      "value": "rgba(100, 116, 139, 0.16)",
+      "use": "Стрибог aura"
+    },
+    "stribog-smoke": {
+      "value": "rgba(220, 228, 238, 0.16)",
+      "use": "Стрибог smoke"
     }
   },
   "space": {
@@ -479,6 +619,7 @@ export const tokens = {
     "16": "16px",
     "17": "17px",
     "18": "18px",
+    "24": "24px",
     "26": "26px",
     "28": "28px"
   },
@@ -490,15 +631,15 @@ export const tokens = {
   },
   "placeholder": {
     "opacity": {
-      "value": ".7",
+      "value": ".45",
       "use": "empty equipment silhouette"
     },
     "gray": {
-      "value": ".3",
+      "value": ".75",
       "use": "empty equipment silhouette"
     },
     "brightness": {
-      "value": "1.15",
+      "value": ".8",
       "use": "empty equipment silhouette"
     }
   }

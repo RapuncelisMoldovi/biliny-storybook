@@ -1,4 +1,5 @@
 import { GEAR_ART, type GearArt } from "../../assets/gear";
+import { DivineSparkles } from "../rarity/divine-sparkles";
 import type { Rarity } from "../rarity/rarity";
 import "./bag-cell.css";
 
@@ -44,6 +45,7 @@ export function BagCell({
       aria-label={recommended ? `${label}, рекомендуется` : label}
       onClick={onClick}
     >
+      {filled && rarity === "divine" ? <DivineSparkles /> : null}
       {filled ? (
         art ? (
           <img className="bag-cell__art" src={GEAR_ART[art]} alt="" aria-hidden="true" />

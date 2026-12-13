@@ -1,70 +1,88 @@
-import type { ReactNode } from "react";
+import { useId } from "react";
 import { Button } from "../../components/button/button";
+import { KnotDivider } from "../../components/knot-divider/knot-divider";
+import "../../components/panel/panel.css";
 import "./destination-card.css";
 
 export type DestinationFact = { label: string; value: string };
+
+export type DestinationKind = "available" | "current" | "locked" | "later";
 
 export type DestinationAction = {
   label: string;
   /** A real link when the action navigates; a button otherwise. */
   href?: string;
   onClick?: () => void;
-  disabled?: boolean;
 };
 
 export type DestinationCardProps = {
   name: string;
   summary: string;
-  /** The state line: current location, a locked destination or a future landmark. */
-  status?: { text: string; tone?: "current" | "muted" };
+  /** Available to raid, the hero's current point, locked by level, or a later landmark. */
+  kind?: DestinationKind;
+  /** The lock or "later" reason. It fills the badge and the disabled button. */
+  reason?: string;
   facts?: DestinationFact[];
-  action: DestinationAction;
-  /** The steady sentence under the action; it never repeats the summary. */
-  hint?: ReactNode;
+  /** The confirming action. Ignored while the place is locked or later. */
+  action?: DestinationAction;
+  /** Rectangular place art. A PNG stub until the painted plate exists. */
+  art?: string;
+};
+
+const BADGE: Record<DestinationKind, string> = {
+  available: "◆ Доступна для вылазки",
+  current: "◈ Текущая точка",
+  locked: "🔒",
+  later: "◇",
 };
 
 /**
- * The 280 px right column of the free map: what the selected destination is, what the
- * confirmation costs and the one action that confirms it. Selection alone never moves
- * the character — the action is the only control that does.
+ * The point card beside the Заречье map. Selection fills this card. The action is the
+ * only control that enters the place; choosing a pin never moves the hero.
  */
-export function DestinationCard({ name, summary, status, facts = [], action, hint }: DestinationCardProps) {
+export function DestinationCard({
+  name,
+  summary,
+  kind = "available",
+  reason,
+  facts = [],
+  action,
+  art,
+}: DestinationCardProps) {
+  const titleId = useId();
+  const closed = kind === "locked" || kind === "later";
+  const badge = closed ? `${BADGE[kind]} ${reason ?? ""}`.trim() : BADGE[kind];
+
   return (
-    <aside className="destination-card" aria-labelledby="destination-title">
-      <div className="cap">Точка пути</div>
-      <h2 id="destination-title">{name}</h2>
-
-      <div className="destination-card__body">
-        <p>{summary}</p>
-
-        {status ? (
-          <p className={status.tone === "muted" ? "status-note status-note--muted" : "status-note"}>{status.text}</p>
-        ) : null}
-
-        {facts.length ? (
-          <dl className="destination-facts">
-            {facts.map((fact) => (
-              <div key={fact.label}>
-                <dt>{fact.label}</dt>
-                <dd>{fact.value}</dd>
-              </div>
-            ))}
-          </dl>
-        ) : null}
-
-        <Button
-          size="lg"
-          variant="primary"
-          wide
-          href={action.disabled ? undefined : action.href}
-          disabled={action.disabled}
-          onClick={action.onClick}
-        >
-          {action.label}
-        </Button>
-      </div>
-
-      {hint ? <p className="destination-card__hint">{hint}</p> : null}
+    <aside className="panel destination-card" aria-labelledby={titleId}>
+      <p className="destination-card__kicker">Точка пути</p>
+      <h2 id={titleId}>{name}</h2>
+      <p className={`destination-card__badge destination-card__badge--${kind}`}>{badge}</p>
+      {art ? <img className="destination-card__art" src={art} alt="" width={512} height={256} /> : null}
+      <KnotDivider />
+      <p className="destination-card__summary">{summary}</p>
+      {facts.length ? (
+        <dl className="destination-facts">
+          {facts.map((fact) => (
+            <div key={fact.label}>
+              <dt>{fact.label}</dt>
+              <dd>{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
+      ) : null}
+      {closed ? (
+        <p className="destination-card__reason">{reason}. Выбрать другую точку можно без потери Сил.</p>
+      ) : null}
+      <Button
+        wide
+        variant={closed ? "default" : "gold"}
+        disabled={closed || undefined}
+        href={closed ? undefined : action?.href}
+        onClick={action?.onClick}
+      >
+        {closed ? reason : action?.label}
+      </Button>
     </aside>
   );
 }

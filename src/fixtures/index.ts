@@ -5,27 +5,27 @@ export const hero = {
   name: "Ведагор",
   cls: "Ратник",
   level: 5,
-  hp: { value: 170, max: 170 },
-  sp: { value: 25, max: 25 },
+  hp: { value: 140, max: 140 },
+  sp: { value: 30, max: 30 },
   gold: 2,
   silver: 50,
   forces: { value: 14, max: 20 },
-  damage: 14,
-  armor: "7 (26%)",
-  crit: "7.5%",
+  damage: 15,
+  armor: "0 (0%)",
+  crit: "10%",
   dodge: "3%",
 } as const;
 
 
 export const enemy = {
   name: "Упырь",
-  level: 2,
+  level: 1,
   kind: "нежить",
-  hp: { value: 38, max: 80 },
+  hp: { value: 27, max: 80 },
   round: 4,
   rounds: 7,
   habits: ["Укус", "Укус", "Вцепиться"],
-  current: 2,
+  current: 0,
 } as const;
 
 export const statuses = [
@@ -35,15 +35,15 @@ export const statuses = [
 ];
 
 export const prayers = [
-  { name: "Пряжа", cost: 10, cooldown: 3 },
-  { name: "Сглаз", cost: 8, cooldown: 3 },
+  { name: "Громовой удар", cost: 10, cooldown: 3 },
+  { name: "Пряжа", cost: 8, cooldown: 3 },
 ];
 
 export const logLines = [
-  { round: 1, tone: "neutral" as const, text: "Упырь укусил — 6. У тебя 104." },
-  { round: 2, tone: "neutral" as const, text: "Ты бьёшь Выпадом — 18. Упырь 62." },
-  { round: 3, tone: "bad" as const, text: "Упырь вцепился — кровотечение." },
-  { round: 4, tone: "neutral" as const, text: "Ты бьёшь Выпадом — 24. Упырь 38." },
+  { round: 1, tone: "neutral" as const, text: "Атака — 15. Упырь 65. Укус — 6; у тебя 134." },
+  { round: 2, tone: "neutral" as const, text: "Выпад — 23. Упырь 42. Укус — 6; у тебя 128. Дух 21." },
+  { round: 3, tone: "bad" as const, text: "Атака — 15. Упырь 27. Вцепиться — 6 и кровотечение на 3 раунда; у тебя 122." },
+  { round: 4, tone: "neutral" as const, text: "Атака — 15. Упырь 12. Укус — 6 и кровотечение — 2; у тебя 114." },
 ];
 
 export const combatSkills: SkillButtonProps[] = [
@@ -60,15 +60,15 @@ export const combatSkills: SkillButtonProps[] = [
     name: "Выпад",
     description: "Колющий удар с шагом вперёд: пробивает часть брони.",
     tone: "skill",
-    cost: "8",
-    meta: "8 духа · кд 2",
+    cost: "9",
+    meta: "9 духа · кд 2",
     glyph: "➜",
     group: "attack",
   },
   {
     id: "stance",
     name: "Стойка",
-    description: "Глухая защита до конца раунда: входящий урон ниже.",
+    description: "Глухая защита: два раунда подряд входящий физический урон ниже вдвое.",
     tone: "skill",
     cost: "кд 2",
     meta: "6 духа · кд 3",
@@ -78,8 +78,8 @@ export const combatSkills: SkillButtonProps[] = [
   },
   {
     id: "call",
-    name: "Клич",
-    description: "Поднимает боевой дух и усиливает следующий удар.",
+    name: "Боевой клич",
+    description: "Поднимает боевой дух: +40% к урону на 3 раунда.",
     tone: "skill",
     cost: "10",
     meta: "10 духа · кд 4",
@@ -88,38 +88,38 @@ export const combatSkills: SkillButtonProps[] = [
   },
   {
     id: "slash",
-    name: "Рассеч.",
+    name: "Рассечение",
     description: "Широкий удар, оставляет кровоточащую рану.",
     tone: "skill",
-    cost: "9",
-    meta: "9 духа · кд 2",
+    cost: "11",
+    meta: "11 духа · кд 3",
     glyph: "❖",
     group: "attack",
   },
   {
     id: "crush",
-    name: "Сокруш.",
+    name: "Сокрушение",
     description: "Обрушивает оружие на врага и оглушает его.",
     tone: "ultimate",
     cost: "20",
-    meta: "20 духа · кд 6",
+    meta: "20 духа · раз за бой, с 3-го раунда",
     glyph: "⚡",
     group: "attack",
   },
   {
     id: "prayer1",
     name: "Пряжа",
-    description: "Молитва Мокоши: путает удар врага.",
+    description: "Молитва Мокоши: лечит 25% здоровья.",
     tone: "prayer",
-    cost: "10",
-    meta: "10 духа · кд 3",
+    cost: "8",
+    meta: "8 духа · кд 3",
     glyph: "☾",
     group: "prayer",
   },
   {
     id: "prayer2",
     name: "Сглаз",
-    description: "Молитва: ослабляет врага до конца боя.",
+    description: "Молитва Велеса: враг получает +20% урона на 3 раунда.",
     tone: "prayer",
     cost: "8",
     meta: "8 духа · кд 3",
@@ -129,7 +129,7 @@ export const combatSkills: SkillButtonProps[] = [
   {
     id: "guard",
     name: "Защита",
-    description: "Прикрывается щитом и принимает удар на себя.",
+    description: "Прикрывается щитом до конца раунда: физический урон ниже вдвое, оглушение не сбивает с ног.",
     tone: "guard",
     glyph: "✚",
     group: "utility",
@@ -157,7 +157,7 @@ export const combatSkills: SkillButtonProps[] = [
 export const stats = [
   {
     name: "Сила",
-    description: "+5% к урону за очко",
+    description: "+2% к урону за очко, Ратнику +7%",
     profile: "Ратник",
     profilePrefix: true,
     value: 10,
@@ -182,7 +182,7 @@ export const stats = [
   },
   {
     name: "Воля",
-    description: "магрезист, дебаффы",
+    description: "магрезист и Дух",
     profile: "любому классу",
     profilePrefix: false,
     value: 5,
@@ -190,7 +190,7 @@ export const stats = [
   },
   {
     name: "Живучесть",
-    description: "+10 здоровья за очко",
+    description: "+7 здоровья за очко",
     profile: "любому классу",
     profilePrefix: false,
     value: 10,
@@ -200,12 +200,12 @@ export const stats = [
 ];
 
 export const derived = [
-  { name: "Здоровье", value: "170" },
-  { name: "Дух", value: "25" },
-  { name: "Урон", value: "14" },
+  { name: "Здоровье", value: "140" },
+  { name: "Дух", value: "30" },
+  { name: "Урон", value: "15" },
   { name: "Броня", value: "0 · снижение 0%" },
-  { name: "Крит", value: "7.5%" },
-  { name: "Уклонение", value: "3%" },
+  { name: "Крит", value: "10% · множитель 1,8" },
+  { name: "Уклонение · магрезист", value: "3% базовых · 10%" },
 ];
 
 export const bagItems = [

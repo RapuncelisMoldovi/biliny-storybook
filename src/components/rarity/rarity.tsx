@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
+import { DivineSparkles } from "./divine-sparkles";
 import "./rarity.css";
 
 export type Rarity = "common" | "solid" | "rare" | "epic" | "legendary" | "divine";
@@ -27,7 +28,7 @@ export type RarityFrameProps = {
 
 /**
  * Rarity lives in the frame colour and the diamond pip, as on the forged prototype.
- * Divine is a warm inset glow, not a travelling light.
+ * Divine keeps the warm inset glow. Three sparks blink on a 6 s loop.
  */
 export function RarityFrame({ rarity, size = 56, radius = 0, label, className, style, children }: RarityFrameProps) {
   return (
@@ -38,6 +39,7 @@ export function RarityFrame({ rarity, size = 56, radius = 0, label, className, s
       aria-label={label}
       aria-hidden={label ? undefined : true}
     >
+      {rarity === "divine" ? <DivineSparkles /> : null}
       {children}
     </span>
   );

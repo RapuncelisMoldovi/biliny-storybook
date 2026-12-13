@@ -27,6 +27,35 @@
   flex: 1;
 }
 
+.top__stats,
+.top__stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.top__stat {
+  color: var(--text);
+  font-size: var(--fs-14);
+  font-weight: 600;
+}
+
+.top__coin,
+.top__pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hud-diamond {
+  width: 4px;
+  height: 4px;
+  flex: 0 0 4px;
+  margin: 0 4px;
+  background: var(--gold-bright);
+  transform: rotate(45deg);
+}
+
 .action-bar {
   display: flex;
   flex: 0 0 88px;

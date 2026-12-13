@@ -6,8 +6,8 @@ const skill = {
   id: "lunge",
   name: "Выпад",
   description: "Колющий удар с шагом вперёд: пробивает часть брони.",
-  cost: "8",
-  meta: "8 духа · кд 2",
+  cost: "9",
+  meta: "9 духа · кд 2",
 };
 
 describe("SkillButton", () => {
@@ -18,7 +18,7 @@ describe("SkillButton", () => {
     expect(button).toHaveAttribute("aria-describedby", tooltip.id);
     expect(tooltip).toHaveTextContent("Выпад");
     expect(tooltip).toHaveTextContent("пробивает часть брони");
-    expect(tooltip).toHaveTextContent("8 духа · кд 2");
+    expect(tooltip).toHaveTextContent("9 духа · кд 2");
   });
 
   it("shows a labelled art placeholder until a PNG exists", () => {
@@ -47,6 +47,6 @@ describe("SkillButton", () => {
   it("puts the cost on a badge, not in the accessible name", () => {
     render(<SkillButton {...skill} />);
     expect(screen.getByRole("button", { name: "Выпад" })).toBeInTheDocument();
-    expect(document.querySelector(".skill__cost")).toHaveTextContent("8");
+    expect(document.querySelector(".skill__cost")).toHaveTextContent("9");
   });
 });

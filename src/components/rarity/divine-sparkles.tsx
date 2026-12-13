@@ -1,7 +1,6 @@
-/**
- * The dust inside a sacred frame. Three motes are enough: the light on the border
- * does the main work, the dust only proves the object is alive.
- */
+import "./divine-sparkles.css";
+
+/** Three sparks inside a divine frame. The frame itself stays a warm glow. */
 export function DivineSparkles() {
   return (
     <span className="divine-sparkles" aria-hidden="true">

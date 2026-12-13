@@ -1,0 +1,30 @@
+.divine-sparkles {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.divine-sparkles i {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--divine-spark);
+  box-shadow: 0 0 8px var(--divine-spark-glow);
+  opacity: 0;
+  animation: divine-spark 6s linear infinite;
+}
+
+.divine-sparkles i:nth-child(1) { top: 8px; right: 8px; }
+.divine-sparkles i:nth-child(2) { bottom: 12px; left: 16px; animation-delay: -2s; }
+.divine-sparkles i:nth-child(3) { top: 20px; left: 28px; animation-delay: -4s; }
+
+@keyframes divine-spark {
+  0%, 8%, 100% { opacity: 0; transform: scale(0.4); }
+  3% { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .divine-sparkles { display: none; }
+}

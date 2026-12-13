@@ -1,14 +1,15 @@
 {
   "source": {
     "repo": "D:/Biliny",
-    "commit": "bae6edb2c90d8ba73a90c14c34754b141031cada"
+    "commit": "23c96a2eb6cdb8661cd4ceaf146e01f7fea1fa93"
   },
   "files": {
-    "balance.json": "bb593e252963df302c9a80365e9e2342290fdecb8704d79b87778adae01dd663",
-    "classes.json": "1432b95f2208373b53ef7bb4387a6251bf2bd237ea13de5ea9e95a7439f43476",
-    "enemies.json": "e74fafc42f5b0c5c916355f75dfd193e2b2c321f6240e5ad4ca801db948400e3",
-    "gods.json": "18211572f6a2722441323a400d8b3b1f4a6d9c54fdd9e09477333c74575620d5",
-    "items.json": "91a351e9172db15c7f998c8b95efa86b63f56afef25193d15d39f073fcf3cd81",
-    "locations.json": "cfbcbe8835769eae3197a0cf277481e9b3ee3a526cfb950ce2cc057f14cdaaf3"
+    "balance.json": "03e04a0a8cc00803a7e5c7c78d0fcfc9fe90e162d73a7bd4e64555ea4fbe5142",
+    "classes.json": "4ce97ae2eea1b86988e3bc31b43dd8202adafd0581527638b522c9b86d469b1b",
+    "enemies.json": "fbccac20c0fb9bbfe48d2cdccdd599c7aaf08952055555cc7a87bfb2af84fd34",
+    "gods.json": "42aa98f2a857fbb74d6f7f8e8be4c837b8b5375800c9e0ebffb165e231a40fbc",
+    "items.json": "ef55e9822d6f326c400dbe9155c5b30204e39b64d3f3b2e010f8dc09c819965e",
+    "locations.json": "cfbcbe8835769eae3197a0cf277481e9b3ee3a526cfb950ce2cc057f14cdaaf3",
+    "progression.json": "f37cbb2edfd5215cf7bc12b81f9c5a4a6fe5542dace09a10a33b3e8ec3497bd2"
   }
 }

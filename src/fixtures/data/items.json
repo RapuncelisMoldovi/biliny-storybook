@@ -1,42 +1,21 @@
 {
-  "dagger_bone": {
-    "name": "Нож костяной",
-    "slot": "weapon",
-    "level": 1,
-    "rarity": "common",
-    "bonus": 0.05,
-    "price": 40
-  },
-  "sword_iron": {
-    "name": "Меч железный",
-    "slot": "weapon",
-    "level": 1,
-    "rarity": "common",
-    "bonus": 0.1,
-    "price": 100
-  },
-  "axe_heavy": {
-    "name": "Топор тяжёлый",
-    "slot": "weapon",
-    "level": 3,
-    "rarity": "solid",
-    "bonus": 0.15,
-    "price": 200
-  },
-  "bow_hunting": {
-    "name": "Лук охотничий",
-    "slot": "weapon",
-    "level": 1,
-    "rarity": "common",
-    "bonus": 0.1,
-    "price": 80
-  },
-  "staff_ash": {
-    "name": "Посох ясеневый",
-    "slot": "weapon",
-    "level": 1,
-    "rarity": "common",
-    "bonus": 0.1,
-    "price": 90
-  }
+  "dagger_bone": { "name": "Нож костяной", "slot": "weapon", "level": 1, "rarity": "common", "price": 40, "bonus": { "damage": 0.05 } },
+  "sword_iron": { "name": "Меч железный", "slot": "weapon", "level": 1, "rarity": "common", "price": 100, "bonus": { "damage": 0.10 } },
+  "axe_heavy": { "name": "Топор тяжёлый", "slot": "weapon", "level": 3, "rarity": "solid", "price": 200, "bonus": { "damage": 0.15 } },
+  "bow_hunting": { "name": "Лук охотничий", "slot": "weapon", "level": 1, "rarity": "common", "price": 80, "bonus": { "damage": 0.10 } },
+  "staff_ash": { "name": "Посох ясеневый", "slot": "weapon", "level": 1, "rarity": "common", "price": 90, "magicOnly": true, "bonus": { "damage": 0.10 } },
+  "chest_linen": { "name": "Рубаха льняная", "slot": "chest", "level": 1, "rarity": "common", "price": 50, "bonus": { "armor": 2 } },
+  "chest_chain": { "name": "Кольчуга", "slot": "chest", "level": 3, "rarity": "solid", "price": 300, "bonus": { "armor": 5 } },
+  "helm_leather": { "name": "Шапка кожаная", "slot": "helm", "level": 1, "rarity": "common", "price": 30, "bonus": { "armor": 1 } },
+  "helm_iron": { "name": "Шелом железный", "slot": "helm", "level": 3, "rarity": "solid", "price": 150, "bonus": { "armor": 2 } },
+  "legs_cloth": { "name": "Порты суконные", "slot": "legs", "level": 1, "rarity": "common", "price": 25, "bonus": { "armor": 1 } },
+  "legs_chain": { "name": "Кольчужные поножи", "slot": "legs", "level": 4, "rarity": "rare", "price": 220, "bonus": { "armor": 2 } },
+  "gloves_leather": { "name": "Рукавицы кожаные", "slot": "gloves", "level": 1, "rarity": "common", "price": 25, "bonus": { "armor": 1 } },
+  "boots_leather": { "name": "Сапоги кожаные", "slot": "boots", "level": 1, "rarity": "common", "price": 40, "bonus": { "armor": 1 } },
+  "belt_rope": { "name": "Пояс верёвочный", "slot": "belt", "level": 1, "rarity": "common", "price": 20, "bonus": { "armor": 1 } },
+  "ring_copper": { "name": "Кольцо медное", "slot": "ring", "level": 1, "rarity": "common", "price": 60, "bonus": { "health": 8 } },
+  "amulet_wormwood": { "name": "Амулет-полынь", "slot": "amulet", "level": 1, "rarity": "common", "price": 120, "bonus": { "spirit": 5 } },
+  "charm_fang": { "name": "Оберег-клык", "slot": "charm", "level": 2, "rarity": "solid", "price": 200, "bonus": { "crit": 0.03 } },
+  "potion_health": { "name": "Зелье здоровья", "slot": "consumable", "level": 1, "rarity": "common", "price": 15, "use": { "health": 30 } },
+  "potion_spirit": { "name": "Зелье духа", "slot": "consumable", "level": 1, "rarity": "common", "price": 20, "use": { "spirit": 20 } }
 }

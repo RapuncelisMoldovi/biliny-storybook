@@ -12,7 +12,7 @@ export type SkillButtonProps = {
   tone?: SkillTone;
   /** Badge in the corner: spirit cost, cooldown or charges. Omit for a free action. */
   cost?: string;
-  /** Small line under the description: «8 духа · кд 2», «1 заряд». */
+  /** Small line under the description: «9 духа · кд 2», «1 заряд». */
   meta?: string;
   /** PNG dropped in later; while absent the square shows a placeholder. */
   icon?: string;

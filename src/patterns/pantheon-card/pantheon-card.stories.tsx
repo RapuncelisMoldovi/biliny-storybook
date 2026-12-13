@@ -12,7 +12,7 @@ const meta = {
       },
     },
   },
-  args: { god: "Перун", boon: "Громовой удар: критический удар бьёт второго врага молнией.", prayers: ["Пряжа", "Сглаз"] },
+  args: { god: "Перун", boon: "+5% к урону", prayers: ["Громовой удар", "Клятва"] },
 } satisfies Meta<typeof PantheonCard>;
 
 export default meta;
@@ -22,4 +22,4 @@ export const Available: Story = {};
 
 export const Selected: Story = { args: { selected: true } };
 
-export const Locked: Story = { args: { locked: true, god: "Велес", boon: "Скрытый путь: первый раунд боя враг тебя не замечает." } };
+export const Locked: Story = { args: { locked: true, god: "Велес", boon: "+10 к максимуму Духа" } };

@@ -8,6 +8,12 @@
   background: transparent;
   color: var(--text);
   cursor: pointer;
+  transition: transform 200ms var(--ease);
+}
+
+.map-pin:hover,
+.map-pin.is-hover {
+  transform: translateY(-4px) scale(1.08);
 }
 
 .map-pin__diamond {
@@ -20,6 +26,7 @@
   background: linear-gradient(135deg, var(--panel-2), var(--bar-bg));
   box-shadow: inset 0 0 8px var(--glow-gold-soft);
   transform: rotate(45deg);
+  transition: transform 200ms var(--ease), box-shadow 200ms var(--ease), border-color 200ms var(--ease);
 }
 
 .map-pin__diamond > span {
@@ -30,25 +37,40 @@
   transform: rotate(-45deg);
 }
 
+.map-pin__label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--bar-bg);
+  border: 1px solid var(--line);
+}
+
 .map-pin__name {
-  font-family: var(--serif);
-  font-size: var(--fs-14);
-  font-weight: 700;
+  padding: 4px 8px;
+  font-family: var(--sans);
+  font-size: var(--fs-12);
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 .map-pin__sub {
-  color: var(--dim);
+  padding: 0 8px 4px;
+  color: var(--gold-bright);
   font-size: var(--fs-12);
+  white-space: nowrap;
 }
 
 .map-pin--current .map-pin__diamond {
   border-color: var(--gold-bright);
+  background: linear-gradient(135deg, var(--gold-hover), var(--bar-bg));
   box-shadow: 0 0 0 4px var(--glow-gold-soft), 0 0 20px var(--glow-gold);
+  animation: map-pin-pulse 2.4s var(--ease) infinite;
 }
 
 .map-pin--selected .map-pin__diamond {
   border-color: var(--gold-bright);
   box-shadow: 0 0 0 4px var(--glow-map-ring);
+  transform: rotate(45deg) scale(1.12);
 }
 
 .map-pin--locked .map-pin__diamond,
@@ -60,4 +82,26 @@
 .map-pin:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 4px;
+}
+
+@keyframes map-pin-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 4px var(--glow-gold-soft), 0 0 16px var(--glow-gold);
+  }
+  50% {
+    box-shadow: 0 0 0 8px var(--glow-map), 0 0 24px var(--glow-gold);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-pin,
+  .map-pin:hover,
+  .map-pin.is-hover {
+    transform: none;
+  }
+
+  .map-pin--current .map-pin__diamond {
+    animation: none;
+  }
 }

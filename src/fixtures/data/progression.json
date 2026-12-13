@@ -1,0 +1,22 @@
+{
+  "maxLevel": 10,
+  "pointsPerLevel": 2,
+  "xpToNext": [
+    100,
+    170,
+    250,
+    330,
+    380,
+    420,
+    950,
+    1250,
+    1750
+  ],
+  "skillUnlocks": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "ultimateUnlock": 7
+}

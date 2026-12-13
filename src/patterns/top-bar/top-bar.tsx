@@ -1,7 +1,5 @@
-import { Bar } from "../../components/bar/bar";
 import { BackLink } from "../../components/back-link/back-link";
-import { Icon, type IconName } from "../../components/icon/icon";
-import { ResourcePill } from "../../components/resource-pill/resource-pill";
+import { Icon } from "../../components/icon/icon";
 
 export type TopBarProps = {
   region: string;
@@ -15,15 +13,6 @@ export type TopBarProps = {
   back?: { href: string; label: string; retreat?: boolean };
 };
 
-function CoinPill({ icon, label, value }: { icon: IconName; label: string; value: number }) {
-  return (
-    <span className="resource-pill" aria-label={`${label}: ${value}`} title={label}>
-      <Icon name={icon} size={20} />
-      <b className="num">{value}</b>
-    </span>
-  );
-}
-
 /** The 56 px header: region, place, then forces, the purse and the level, right-aligned. */
 export function TopBar({ region, place, forces, gold, silver, level, back }: TopBarProps) {
   return (
@@ -32,16 +21,29 @@ export function TopBar({ region, place, forces, gold, silver, level, back }: Top
       <div className="top__region">{region}</div>
       <div className="top__place">· {place}</div>
       <div className="top__spacer" />
-      <ResourcePill label="Силы" value={`${forces.value}/${forces.max}`}>
-        <span style={{ width: 110 }}>
-          <Bar kind="forces" value={forces.value} max={forces.max} label={`Силы ${forces.value} из ${forces.max}`} />
+      <div className="top__stats">
+        <span className="top__stat" title="Запас сил для вылазок">
+          <span className="sr-only">Силы</span>
+          <span className="top__pair">
+            <span aria-hidden="true">⚡</span>
+            <b className="num">{forces.value}/{forces.max}</b>
+          </span>
         </span>
-      </ResourcePill>
-      <CoinPill icon="gold" label="Золото" value={gold} />
-      <CoinPill icon="silver" label="Сребро" value={silver} />
-      <span className="resource-pill">
-        <b className="num">ур. {level}</b>
-      </span>
+        <span className="hud-diamond" aria-hidden="true" />
+        <span className="top__stat" title="Кошель">
+          <span className="sr-only">Кошель</span>
+          <span className="top__coin">
+            <Icon name="gold" size={16} />
+            <b className="num">{gold}</b>
+          </span>
+          <span className="top__coin">
+            <Icon name="silver" size={16} />
+            <b className="num">{silver}</b>
+          </span>
+        </span>
+        <span className="hud-diamond" aria-hidden="true" />
+        <span className="top__stat" title="Уровень">ур. {level}</span>
+      </div>
     </header>
   );
 }

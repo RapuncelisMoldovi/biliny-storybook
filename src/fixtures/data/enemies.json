@@ -1,147 +1,285 @@
 {
   "upyr": {
     "name": "Упырь",
-    "hp": 80,
-    "damage": 8,
+    "role": "normal",
+    "anchorLevel": 1,
+    "hp": 120,
+    "damage": 6.7,
     "type": "physical",
     "armor": 0,
     "agility": 4,
     "xp": 25,
     "silver": 15,
     "habit": [
-      "Укус",
-      "Укус",
-      "Вцепиться"
+      {
+        "name": "Укус",
+        "action": "hit"
+      },
+      {
+        "name": "Укус",
+        "action": "hit"
+      },
+      {
+        "name": "Вцепиться",
+        "action": "hit",
+        "status": "bleed"
+      }
     ],
     "location": "loc_ves"
   },
   "pes": {
     "name": "Голодный пёс",
-    "hp": 60,
-    "damage": 7,
+    "role": "normal",
+    "anchorLevel": 2,
+    "hp": 101,
+    "damage": 5.8,
     "type": "physical",
     "armor": 0,
     "agility": 8,
     "xp": 20,
     "silver": 10,
     "habit": [
-      "Укус",
-      "Рывок",
-      "Укус"
+      {
+        "name": "Укус",
+        "action": "hit"
+      },
+      {
+        "name": "Рывок",
+        "action": "hit",
+        "mult": 2.2,
+        "priority": 15
+      },
+      {
+        "name": "Укус",
+        "action": "hit"
+      }
     ],
     "location": "loc_ves"
   },
   "vedma": {
     "name": "Ведьма-знахарка",
-    "hp": 130,
-    "damage": 10,
+    "role": "elite",
+    "anchorLevel": 3,
+    "hp": 136,
+    "damage": 13.8,
     "type": "magic",
     "armor": 2,
     "agility": 6,
     "xp": 45,
     "silver": 35,
     "habit": [
-      "Порча",
-      "Отвар",
-      "Огонь"
+      {
+        "name": "Порча",
+        "action": "status",
+        "status": "hex"
+      },
+      {
+        "name": "Отвар",
+        "action": "heal",
+        "value": 0.15
+      },
+      {
+        "name": "Огонь",
+        "action": "hit",
+        "mult": 1.6,
+        "status": "burn"
+      }
     ],
     "location": "loc_ves"
   },
   "leshiy": {
     "name": "Леший",
-    "hp": 170,
-    "damage": 12,
+    "role": "normal",
+    "anchorLevel": 3,
+    "hp": 88,
+    "damage": 12.5,
     "type": "physical",
     "armor": 3,
     "agility": 7,
     "xp": 55,
     "silver": 30,
     "habit": [
-      "Замах",
-      "Хватка",
-      "Лесная тень"
+      {
+        "name": "Замах",
+        "action": "wait"
+      },
+      {
+        "name": "Хватка",
+        "action": "hit",
+        "mult": 2.5,
+        "status": "stun"
+      },
+      {
+        "name": "Лесная тень",
+        "action": "buff",
+        "stat": "dodge",
+        "value": 0.5,
+        "rounds": 1,
+        "priority": 20
+      }
     ],
     "location": "loc_bor"
   },
   "volk": {
     "name": "Волк-оборотень",
-    "hp": 150,
-    "damage": 14,
+    "role": "normal",
+    "anchorLevel": 5,
+    "hp": 127,
+    "damage": 12.9,
     "type": "physical",
     "armor": 2,
     "agility": 10,
     "xp": 60,
     "silver": 30,
     "habit": [
-      "Рывок",
-      "Укус",
-      "Вой"
+      {
+        "name": "Рывок",
+        "action": "hit",
+        "mult": 2,
+        "priority": 15
+      },
+      {
+        "name": "Укус",
+        "action": "hit"
+      },
+      {
+        "name": "Вой",
+        "action": "status",
+        "status": "fear"
+      }
     ],
     "location": "loc_bor"
   },
   "mavka": {
     "name": "Мавка",
-    "hp": 130,
-    "damage": 11,
+    "role": "elite",
+    "anchorLevel": 6,
+    "hp": 168,
+    "damage": 22.5,
     "type": "magic",
     "armor": 0,
     "agility": 9,
     "xp": 65,
     "silver": 40,
     "habit": [
-      "Морок",
-      "Поцелуй",
-      "Взгляд"
+      {
+        "name": "Морок",
+        "action": "status",
+        "status": "fear"
+      },
+      {
+        "name": "Поцелуй",
+        "action": "heal",
+        "value": 0.12
+      },
+      {
+        "name": "Взгляд",
+        "action": "hit",
+        "mult": 1.2,
+        "status": "stun"
+      },
+      {
+        "name": "Коса",
+        "action": "hit"
+      }
     ],
     "location": "loc_bor"
   },
   "vityaz": {
     "name": "Костяной витязь",
-    "hp": 180,
-    "damage": 16,
+    "role": "normal",
+    "anchorLevel": 6,
+    "hp": 136,
+    "damage": 14.4,
     "type": "physical",
     "armor": 6,
     "agility": 5,
     "xp": 100,
     "silver": 60,
     "habit": [
-      "Тяжёлый удар",
-      "Стойка",
-      "Тяжёлый удар"
+      {
+        "name": "Тяжёлый удар",
+        "action": "hit",
+        "mult": 1.5
+      },
+      {
+        "name": "Стойка",
+        "action": "buff",
+        "stat": "physicalCut",
+        "value": 0.5,
+        "rounds": 1,
+        "priority": 20
+      },
+      {
+        "name": "Тяжёлый удар",
+        "action": "hit",
+        "mult": 1.5
+      }
     ],
     "location": "loc_kurgan"
   },
   "navya": {
     "name": "Навья",
-    "hp": 160,
-    "damage": 15,
+    "role": "normal",
+    "anchorLevel": 8,
+    "hp": 153,
+    "damage": 21.2,
     "type": "magic",
     "armor": 2,
     "agility": 8,
     "xp": 110,
     "silver": 50,
     "habit": [
-      "Порча",
-      "Взмах",
-      "Растворение"
+      {
+        "name": "Порча",
+        "action": "status",
+        "status": "hex"
+      },
+      {
+        "name": "Взмах",
+        "action": "hit",
+        "mult": 1.6
+      },
+      {
+        "name": "Растворение",
+        "action": "buff",
+        "stat": "dodge",
+        "value": 0.5,
+        "rounds": 1,
+        "priority": 20
+      }
     ],
     "location": "loc_kurgan"
   },
   "knyaz": {
     "name": "Князь Нави",
-    "hp": 280,
-    "damage": 12,
+    "role": "boss",
+    "anchorLevel": 10,
+    "hp": 327,
+    "damage": 11.9,
     "type": "magic",
     "armor": 5,
     "agility": 6,
     "xp": 130,
     "silver": 110,
     "habit": [
-      "Рёв",
-      "Удар тьмы",
-      "Вихрь"
+      {
+        "name": "Рёв",
+        "action": "status",
+        "status": "fear"
+      },
+      {
+        "name": "Удар тьмы",
+        "action": "hit",
+        "mult": 1.8
+      },
+      {
+        "name": "Вихрь",
+        "action": "hit",
+        "mult": 0.9,
+        "hits": 2
+      }
     ],
-    "location": "loc_kurgan",
-    "boss": true
+    "location": "loc_kurgan"
   }
 }

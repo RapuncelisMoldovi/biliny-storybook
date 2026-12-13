@@ -21,8 +21,8 @@ const meta = {
     name: "Выпад",
     description: "Колющий удар с шагом вперёд: пробивает часть брони.",
     tone: "skill",
-    cost: "8",
-    meta: "8 духа · кд 2",
+    cost: "9",
+    meta: "9 духа · кд 2",
     glyph: "➜",
   },
   argTypes: {
@@ -46,11 +46,11 @@ export const TooltipOpen: Story = {
 export const Ultimate: Story = {
   args: {
     id: "crush",
-    name: "Сокруш.",
+    name: "Сокрушение",
     description: "Обрушивает оружие на врага и оглушает его.",
     tone: "ultimate",
     cost: "20",
-    meta: "20 духа · кд 6",
+    meta: "20 духа · раз за бой, с 3-го раунда",
     glyph: "⚡",
   },
 };
@@ -59,10 +59,10 @@ export const Prayer: Story = {
   args: {
     id: "prayer1",
     name: "Пряжа",
-    description: "Молитва Мокоши: путает удар врага.",
+    description: "Молитва Мокоши: лечит 25% здоровья.",
     tone: "prayer",
-    cost: "10",
-    meta: "10 духа · кд 3",
+    cost: "8",
+    meta: "8 духа · кд 3",
     glyph: "☾",
   },
 };
@@ -71,7 +71,7 @@ export const Disabled: Story = {
   args: {
     id: "stance",
     name: "Стойка",
-    description: "Глухая защита до конца раунда: входящий урон ниже.",
+    description: "Глухая защита: два раунда подряд входящий физический урон ниже вдвое.",
     cost: "кд 2",
     meta: "6 духа · кд 3",
     glyph: "◆",

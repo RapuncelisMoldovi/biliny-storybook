@@ -17,7 +17,7 @@ export type BackLinkProps = {
 export function BackLink({ href, label, title, retreat = false }: BackLinkProps) {
   return (
     <a className="back-link" href={href} aria-label={label} title={title ?? label} data-retreat={retreat || undefined}>
-      <span aria-hidden="true">←</span>
+      <span aria-hidden="true">◄</span>
     </a>
   );
 }

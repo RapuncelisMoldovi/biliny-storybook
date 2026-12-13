@@ -1,0 +1,31 @@
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 8px 12px;
+  list-style: none;
+  background: var(--bar-bg);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-size: var(--fs-12);
+}
+
+.map-legend li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.map-legend__mark--current {
+  color: var(--gold-bright);
+}
+
+.map-legend__mark--open {
+  color: var(--green);
+}
+
+.map-legend__mark--later {
+  color: var(--muted);
+}

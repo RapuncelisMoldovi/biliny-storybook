@@ -40,11 +40,47 @@ export const Palette: Story = {
             {token.value}
           </code>
           <span className="muted" style={{ width: 120 }}>
-            {token.contrast}
+            {token.contrast ?? "—"}
           </span>
           <span className="dim" style={{ fontSize: 12 }}>
             {token.use}
           </span>
+        </div>
+      ))}
+    </div>
+  ),
+};
+
+const GOD_IDS = ["perun", "mokosh", "veles", "morana", "svarog", "stribog"] as const;
+const GOD_NAMES: Record<(typeof GOD_IDS)[number], string> = {
+  perun: "Перун",
+  mokosh: "Мокошь",
+  veles: "Велес",
+  morana: "Морана",
+  svarog: "Сварог",
+  stribog: "Стрибог",
+};
+const GOD_LAYERS = ["accent", "secondary", "glow", "aura", "smoke"] as const;
+
+export const GodPalettes: Story = {
+  name: "God palettes",
+  render: () => (
+    <div className="sb-col" style={{ gap: 16 }}>
+      {GOD_IDS.map((id) => (
+        <div key={id} className="sb-row" style={{ gap: 12, alignItems: "center" }}>
+          <span style={{ width: 96 }}>{GOD_NAMES[id]}</span>
+          {GOD_LAYERS.map((layer) => (
+            <span
+              key={layer}
+              title={`${id} ${layer}`}
+              style={{
+                width: 48,
+                height: 48,
+                border: "1px solid var(--line)",
+                background: `var(--${id}-${layer})`,
+              }}
+            />
+          ))}
         </div>
       ))}
     </div>

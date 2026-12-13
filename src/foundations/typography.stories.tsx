@@ -32,15 +32,15 @@ export const Scale: Story = {
       </div>
       <div>
         <p className="cap">Основной текст · Inter 14 / 400</p>
-        <p>Упырь вцепился — кровотечение. Следующий раунд он отдыхает.</p>
+        <p>Упырь вцепился — кровотечение на три раунда.</p>
       </div>
       <div>
         <p className="cap">Значение · Cormorant Garamond 16 / 700</p>
-        <p style={{ fontFamily: "var(--serif)", fontSize: 16, fontWeight: 700 }}>38 / 80</p>
+        <p style={{ fontFamily: "var(--serif)", fontSize: 16, fontWeight: 700 }}>27 / 80</p>
       </div>
       <div>
         <p className="cap">Второстепенное · Inter 12 / 400</p>
-        <p className="muted">ур. 2 · нежить · привычка: вцепиться</p>
+        <p className="muted">ур. 1 · нежить · привычка: вцепиться</p>
       </div>
       <div>
         <p className="cap">Журнал · Consolas 12 / 400</p>

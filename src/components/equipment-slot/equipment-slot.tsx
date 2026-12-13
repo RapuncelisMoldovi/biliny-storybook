@@ -1,4 +1,5 @@
 import { GEAR_ART, type GearArt } from "../../assets/gear";
+import { DivineSparkles } from "../rarity/divine-sparkles";
 import type { Rarity } from "../rarity/rarity";
 import "./equipment-slot.css";
 
@@ -48,6 +49,7 @@ export function EquipmentSlot({
         aria-pressed={selected ? true : undefined}
         data-rarity={empty ? undefined : rarity}
       >
+        {!empty && rarity === "divine" ? <DivineSparkles /> : null}
         {art ? (
           <img
             className={empty ? "equip__art equip__art--empty" : "equip__art"}

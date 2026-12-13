@@ -16,7 +16,7 @@ const meta = {
       },
     },
   },
-  args: { ...hero, statuses, prayers, footnotes: ["Покровители: Перун · Мокошь", "Ранги: Выпад 2 · Стойка 1 · Клич 1"] },
+  args: { ...hero, statuses, prayers, footnotes: ["Покровители: Перун · Мокошь", "Ранги: Выпад 2 · Рассечение 2 · Стойка 2"] },
 } satisfies Meta<typeof HeroRail>;
 
 export default meta;
@@ -25,5 +25,5 @@ type Story = StoryObj<typeof meta>;
 export const Combat: Story = {};
 
 export const Travel: Story = {
-  args: { statuses: [], prayers: [], footnotes: ["Урон 14 · Броня 7 (26%)", "Крит 7.5% · Уклонение 3%"] },
+  args: { statuses: [], prayers: [], footnotes: ["Урон 15 · Броня 0 (0%)", "Крит 10% · Магрезист 10%"] },
 };

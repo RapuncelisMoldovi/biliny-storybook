@@ -9,8 +9,8 @@ const meta = {
     docs: {
       description: {
         component:
-          "Painted 64 px coins, shown at 16, 20, 24 or 32. Gold and silver are kept here so they can move into " +
-          "the prototype later. The prototype itself marks health and stats with text, not a painted heart.",
+          "Painted 64 px coins, shown at 16, 20, 24 or 32. The prototype purse uses the same files at 16 px: " +
+          "gold beside «зл», silver beside «ср». Health and stats stay text marks.",
       },
     },
   },

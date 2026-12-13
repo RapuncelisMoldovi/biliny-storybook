@@ -59,6 +59,7 @@
   background: currentColor;
   border: 1px solid var(--mask);
   transform: rotate(45deg);
+  z-index: 3;
 }
 
 .equip__slot--common { color: var(--rarity-common); border-color: var(--rarity-common); }
