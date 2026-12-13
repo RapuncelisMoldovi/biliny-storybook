@@ -1,19 +1,52 @@
 import { Button } from "../../components/button/button";
 import { Icon, type IconName } from "../../components/icon/icon";
 
+export type ResultsOutcome = "win" | "loss" | "fled" | "cap";
+
+export type ResultsLootCard = {
+  id: string;
+  name: string;
+  meta: string;
+  equipped?: boolean;
+};
+
 export type ResultsProps = {
-  outcome: "win" | "loss";
+  outcome: ResultsOutcome;
+  subtitle?: string;
   rows: { label: string; value: string; icon?: IconName }[];
   loot?: string[];
+  lootCards?: ResultsLootCard[];
   levelUp?: boolean;
+  onEquipLoot?: (id: string) => void;
   onContinue?: () => void;
 };
 
+const TITLES: Record<ResultsOutcome, { heading: string; button: string; aria: string }> = {
+  win: { heading: "Вылазка окончена", button: "Вернуться на карту", aria: "Итоги вылазки" },
+  loss: { heading: "Ты пал", button: "Вернуться на карту", aria: "Поражение" },
+  fled: { heading: "Отход с тропы", button: "Вернуться на карту", aria: "Отход" },
+  cap: { heading: "Бой оборван на 25-м раунде", button: "Вернуться на карту", aria: "Лимит раундов" },
+};
+
 /** What the expedition paid out: experience, silver, loot and the next step. */
-export function ResultsSummary({ outcome, rows, loot = [], levelUp = false, onContinue }: ResultsProps) {
+export function ResultsSummary({
+  outcome,
+  subtitle,
+  rows,
+  loot = [],
+  lootCards = [],
+  levelUp = false,
+  onEquipLoot,
+  onContinue,
+}: ResultsProps) {
+  const copy = TITLES[outcome];
+
   return (
-    <section className="results" aria-label={outcome === "win" ? "Итоги вылазки" : "Поражение"}>
-      <h2>{outcome === "win" ? "Вылазка окончена" : "Ты пал"}</h2>
+    <section className="results" aria-label={copy.aria}>
+      <div>
+        <h2>{copy.heading}</h2>
+        {subtitle ? <p className="muted results__subtitle">{subtitle}</p> : null}
+      </div>
       {levelUp ? <p className="stat-block__free">Новый уровень! Свободных очков: 1</p> : null}
       <div className="results__rows">
         {rows.map((row) => (
@@ -26,7 +59,29 @@ export function ResultsSummary({ outcome, rows, loot = [], levelUp = false, onCo
           </div>
         ))}
       </div>
-      {loot.length ? (
+      {lootCards.length ? (
+        <>
+          <div className="cap">Добыча (уже в мешке)</div>
+          <div className="results__loot-grid">
+            {lootCards.map((item) => (
+              <div className="results__loot-card" key={item.id}>
+                <div>
+                  <div className="results__loot-name">{item.name}</div>
+                  <div className="dim results__loot-meta">{item.meta}</div>
+                </div>
+                <Button
+                  size="sm"
+                  variant={item.equipped ? "default" : "gold"}
+                  disabled={item.equipped}
+                  onClick={() => onEquipLoot?.(item.id)}
+                >
+                  {item.equipped ? "Надето" : "Надеть"}
+                </Button>
+              </div>
+            ))}
+          </div>
+        </>
+      ) : loot.length ? (
         <>
           <div className="cap">Добыча</div>
           <ul className="sb-col" style={{ gap: 4 }}>
@@ -37,7 +92,7 @@ export function ResultsSummary({ outcome, rows, loot = [], levelUp = false, onCo
         </>
       ) : null}
       <Button variant="primary" size="lg" onClick={onContinue}>
-        {outcome === "win" ? "В Острог" : "Попробовать снова"}
+        {copy.button}
       </Button>
     </section>
   );

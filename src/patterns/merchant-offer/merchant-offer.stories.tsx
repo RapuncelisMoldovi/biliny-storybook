@@ -8,7 +8,8 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component: "A single offer row. When silver is short the button stays visible and says so, instead of disappearing.",
+        component:
+          "A single offer row for Микула's shop: buying from stock or selling loot from the bag for 40% of price. Unavailable actions stay visible and name the reason.",
       },
     },
   },
@@ -28,3 +29,13 @@ type Story = StoryObj<typeof meta>;
 export const Affordable: Story = {};
 
 export const TooExpensive: Story = { args: { affordable: false } };
+
+export const BagFull: Story = { args: { bagFull: true } };
+
+export const SellFromBag: Story = {
+  args: {
+    mode: "sell",
+    price: 80,
+    meta: "Оружие · скупка 40% от 200 ср",
+  },
+};

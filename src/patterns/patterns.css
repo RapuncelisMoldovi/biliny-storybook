@@ -495,3 +495,35 @@
   margin-left: auto;
   margin-right: 8px;
 }
+
+.merchant-offer__meta,
+.results__loot-meta {
+  font-size: var(--fs-12);
+}
+
+.results__subtitle {
+  margin-top: 4px;
+  font-size: var(--fs-14);
+}
+
+.results__loot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.results__loot-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: var(--bar-bg);
+}
+
+.results__loot-name {
+  color: var(--text);
+  font-size: var(--fs-14);
+  font-weight: 700;
+}

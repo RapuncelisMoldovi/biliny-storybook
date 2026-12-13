@@ -1,0 +1,132 @@
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+}
+
+.auth-card__frame {
+  padding: 24px;
+}
+
+.auth-card__head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.auth-card__kicker {
+  margin: 0;
+  color: var(--gold);
+  font-size: var(--fs-12);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.auth-card__head h1 {
+  margin: 0;
+  color: var(--gold-bright);
+  font-family: var(--display);
+  font-size: var(--fs-26);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.auth-card__subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-14);
+  line-height: 1.45;
+}
+
+.auth-card__spacer {
+  margin: 16px 0;
+}
+
+.auth-card__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  background: var(--bar-bg);
+}
+
+.auth-card__tab {
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--fs-13);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-card__tab[aria-selected="true"] {
+  border-color: var(--border);
+  background: var(--panel-2);
+  color: var(--gold-bright);
+}
+
+.auth-card__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.auth-card__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.auth-card__label {
+  color: var(--gold);
+  font-size: var(--fs-12);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.auth-card__input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  background: var(--bar-bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: var(--fs-14);
+}
+
+.auth-card__input::placeholder {
+  color: var(--dim);
+}
+
+.auth-card__hint {
+  color: var(--dim);
+  font-size: var(--fs-12);
+}
+
+.auth-card__error {
+  padding: 8px 12px;
+  border: 1px solid var(--blood-border);
+  background: var(--toast-bad);
+  color: var(--primary-text);
+  font-size: var(--fs-12);
+}
+
+.auth-card__demo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.auth-card__demo-note {
+  margin: 0;
+  color: var(--dim);
+  font-size: var(--fs-12);
+  text-align: center;
+}
