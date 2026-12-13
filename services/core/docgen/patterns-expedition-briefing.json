@@ -1,0 +1,383 @@
+{
+  "components": {
+    "patterns-expedition-briefing": {
+      "id": "patterns-expedition-briefing",
+      "path": "./src/patterns/expedition-briefing/expedition-briefing.stories.tsx",
+      "name": "ExpeditionBriefing",
+      "description": "Pre-expedition briefing showing all three enemies, entry cost, and bonus.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ExpeditionBriefing",
+        "exportName": "ExpeditionBriefing",
+        "filePath": "src/patterns/expedition-briefing/expedition-briefing.tsx",
+        "props": {
+          "locationName": {
+            "name": "locationName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "levelBand": {
+            "name": "levelBand",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "art": {
+            "name": "art",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "fights": {
+            "name": "fights",
+            "required": true,
+            "type": {
+              "name": "BriefingEnemy[]",
+              "element": {
+                "name": "BriefingEnemy"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "entryCost": {
+            "name": "entryCost",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "forces": {
+            "name": "forces",
+            "required": true,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "bonusLabel": {
+            "name": "bonusLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "potionsCount": {
+            "name": "potionsCount",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "onStart": {
+            "name": "onStart",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          },
+          "onBack": {
+            "name": "onBack",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBriefingProps",
+              "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-briefing/expedition-briefing.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "locationName": {
+          "name": "locationName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "levelBand": {
+          "name": "levelBand",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "art": {
+          "name": "art",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "fights": {
+          "name": "fights",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "BriefingEnemy[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BriefingEnemy"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BriefingEnemy[]"
+            }
+          }
+        },
+        "entryCost": {
+          "name": "entryCost",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "forces": {
+          "name": "forces",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            }
+          }
+        },
+        "bonusLabel": {
+          "name": "bonusLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "potionsCount": {
+          "name": "potionsCount",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onStart": {
+          "name": "onStart",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onBack": {
+          "name": "onBack",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

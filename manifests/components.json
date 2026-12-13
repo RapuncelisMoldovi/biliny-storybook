@@ -336,6 +336,17 @@
         "$ref": "../services/core/story-docs/patterns-action-bar.json#/components/patterns-action-bar"
       }
     },
+    "patterns-auth-card": {
+      "id": "patterns-auth-card",
+      "name": "AuthCard",
+      "description": "Entry and registration card mirrored from `prototype/screens/auth.html`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-auth-card.json#/components/patterns-auth-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-auth-card.json#/components/patterns-auth-card"
+      }
+    },
     "patterns-bag-grid": {
       "id": "patterns-bag-grid",
       "name": "BagGrid",
@@ -345,6 +356,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/patterns-bag-grid.json#/components/patterns-bag-grid"
+      }
+    },
+    "patterns-character-creation": {
+      "id": "patterns-character-creation",
+      "name": "CharacterCreate",
+      "description": "Character creation pattern mirrored from `prototype/screens/create.html`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-character-creation.json#/components/patterns-character-creation"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-character-creation.json#/components/patterns-character-creation"
       }
     },
     "patterns-combat-log": {
@@ -380,6 +402,28 @@
         "$ref": "../services/core/story-docs/patterns-enemy-card.json#/components/patterns-enemy-card"
       }
     },
+    "patterns-expedition-breather": {
+      "id": "patterns-expedition-breather",
+      "name": "ExpeditionBreather",
+      "description": "Breather screen between expedition fights (+15% HP, +10 Духа, optional shared potion).",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-expedition-breather.json#/components/patterns-expedition-breather"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-expedition-breather.json#/components/patterns-expedition-breather"
+      }
+    },
+    "patterns-expedition-briefing": {
+      "id": "patterns-expedition-briefing",
+      "name": "ExpeditionBriefing",
+      "description": "Pre-expedition briefing showing all three enemies, entry cost, and bonus.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-expedition-briefing.json#/components/patterns-expedition-briefing"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-expedition-briefing.json#/components/patterns-expedition-briefing"
+      }
+    },
     "patterns-hero-rail": {
       "id": "patterns-hero-rail",
       "name": "HeroRail",
@@ -394,7 +438,7 @@
     "patterns-merchant-offer": {
       "id": "patterns-merchant-offer",
       "name": "MerchantOffer",
-      "description": "One row of the merchant's stock. The row's border carries the rarity colour.",
+      "description": "One row of the merchant's stock or bag sale. The row's border carries the rarity colour.",
       "docgen": {
         "$ref": "../services/core/docgen/patterns-merchant-offer.json#/components/patterns-merchant-offer"
       },
@@ -466,6 +510,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/patterns-top-bar.json#/components/patterns-top-bar"
+      }
+    },
+    "screens-острог": {
+      "id": "screens-острог",
+      "name": "OstrogScreen",
+      "description": "Острог Заречья: safe city hub mirrored from `prototype/screens/ostrog.html`.\nDay/night panorama with six pins, 2:3 NPC portrait stage, hero rest card, and place list.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-3b39b3011824f478.json#/components/screens-острог"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-3b39b3011824f478.json#/components/screens-острог"
       }
     },
     "screens-капище": {

@@ -1,0 +1,140 @@
+{
+  "components": {
+    "patterns-auth-card": {
+      "id": "patterns-auth-card",
+      "name": "AuthCard",
+      "path": "./src/patterns/auth-card/auth-card.stories.tsx",
+      "import": "import { AuthCard } from './auth-card';",
+      "stories": {
+        "patterns-auth-card--login": {
+          "id": "patterns-auth-card--login",
+          "name": "Login",
+          "snippet": "const Login = () => <AuthCard />;",
+          "template": [
+            "const Login = () => <AuthCard",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-auth-card--register": {
+          "id": "patterns-auth-card--register",
+          "name": "Register",
+          "snippet": "const Register = () => <AuthCard mode=\"register\" nickname=\"Добромир\" />;",
+          "template": [
+            "const Register = () => <AuthCard",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"register\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": " nickname=\"Добромир\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "nickname"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-auth-card--validation-error": {
+          "id": "patterns-auth-card--validation-error",
+          "name": "Validation Error",
+          "snippet": "const ValidationError = () => (\n  <AuthCard\n    mode=\"register\"\n    nickname=\"ab\"\n    error=\"Никнейм должен содержать от 3 до 20 символов, а пароль — не короче 8 символов.\"\n  />\n);",
+          "template": [
+            "const ValidationError = () => (\n  <AuthCard",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n    mode=\"register\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"ab\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"Никнейм должен содержать от 3 до 20 символов, а пароль — не короче 8 символов.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "nickname",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-auth-card--pending": {
+          "id": "patterns-auth-card--pending",
+          "name": "Pending",
+          "snippet": "const Pending = () => <AuthCard mode=\"login\" nickname=\"Ведагор\" pending />;",
+          "template": [
+            "const Pending = () => <AuthCard",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"login\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": " nickname=\"Ведагор\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pending",
+              "text": " pending",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "nickname",
+                "pending"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

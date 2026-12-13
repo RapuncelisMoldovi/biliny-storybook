@@ -1,0 +1,345 @@
+{
+  "components": {
+    "patterns-expedition-breather": {
+      "id": "patterns-expedition-breather",
+      "path": "./src/patterns/expedition-breather/expedition-breather.stories.tsx",
+      "name": "ExpeditionBreather",
+      "description": "Breather screen between expedition fights (+15% HP, +10 Духа, optional shared potion).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ExpeditionBreather",
+        "exportName": "ExpeditionBreather",
+        "filePath": "src/patterns/expedition-breather/expedition-breather.tsx",
+        "props": {
+          "fightDone": {
+            "name": "fightDone",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "totalFights": {
+            "name": "totalFights",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "hp": {
+            "name": "hp",
+            "required": true,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "sp": {
+            "name": "sp",
+            "required": true,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "nextEnemyName": {
+            "name": "nextEnemyName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "nextEnemyMeta": {
+            "name": "nextEnemyMeta",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "potionsLeft": {
+            "name": "potionsLeft",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "onDrinkPotion": {
+            "name": "onDrinkPotion",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "onAbort": {
+            "name": "onAbort",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          },
+          "onNextFight": {
+            "name": "onNextFight",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpeditionBreatherProps",
+              "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/expedition-breather/expedition-breather.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "fightDone": {
+          "name": "fightDone",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "totalFights": {
+          "name": "totalFights",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "hp": {
+          "name": "hp",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            }
+          }
+        },
+        "sp": {
+          "name": "sp",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            }
+          }
+        },
+        "nextEnemyName": {
+          "name": "nextEnemyName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "nextEnemyMeta": {
+          "name": "nextEnemyMeta",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "potionsLeft": {
+          "name": "potionsLeft",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onDrinkPotion": {
+          "name": "onDrinkPotion",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onAbort": {
+          "name": "onAbort",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onNextFight": {
+          "name": "onNextFight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

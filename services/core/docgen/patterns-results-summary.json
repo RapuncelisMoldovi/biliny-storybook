@@ -16,15 +16,40 @@
             "required": true,
             "type": {
               "name": "enum",
-              "raw": "\"win\" | \"loss\"",
+              "raw": "\"win\" | \"loss\" | \"fled\" | \"cap\"",
               "value": [
                 {
                   "value": "\"win\""
                 },
                 {
                   "value": "\"loss\""
+                },
+                {
+                  "value": "\"fled\""
+                },
+                {
+                  "value": "\"cap\""
                 }
               ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResultsProps",
+              "fileName": "src/patterns/results-summary/results-summary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/results-summary/results-summary.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "string"
             },
             "description": "",
             "defaultValue": null,
@@ -85,6 +110,30 @@
               }
             ]
           },
+          "lootCards": {
+            "name": "lootCards",
+            "required": false,
+            "type": {
+              "name": "ResultsLootCard[]",
+              "element": {
+                "name": "ResultsLootCard"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "ResultsProps",
+              "fileName": "src/patterns/results-summary/results-summary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/results-summary/results-summary.tsx"
+              }
+            ]
+          },
           "levelUp": {
             "name": "levelUp",
             "required": false,
@@ -95,6 +144,25 @@
             "defaultValue": {
               "value": "false"
             },
+            "parent": {
+              "name": "ResultsProps",
+              "fileName": "src/patterns/results-summary/results-summary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/results-summary/results-summary.tsx"
+              }
+            ]
+          },
+          "onEquipLoot": {
+            "name": "onEquipLoot",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
             "parent": {
               "name": "ResultsProps",
               "fileName": "src/patterns/results-summary/results-summary.tsx"
@@ -133,16 +201,31 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "\"win\" | \"loss\"",
+            "raw": "\"win\" | \"loss\" | \"fled\" | \"cap\"",
             "name": "enum",
             "value": [
               "win",
-              "loss"
+              "loss",
+              "fled",
+              "cap"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"win\" | \"loss\""
+              "summary": "\"win\" | \"loss\" | \"fled\" | \"cap\""
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
             }
           }
         },
@@ -184,6 +267,27 @@
             }
           }
         },
+        "lootCards": {
+          "name": "lootCards",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ResultsLootCard[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ResultsLootCard"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ResultsLootCard[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
         "levelUp": {
           "name": "levelUp",
           "description": "",
@@ -197,6 +301,20 @@
             },
             "defaultValue": {
               "summary": "false"
+            }
+          }
+        },
+        "onEquipLoot": {
+          "name": "onEquipLoot",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
             }
           }
         },

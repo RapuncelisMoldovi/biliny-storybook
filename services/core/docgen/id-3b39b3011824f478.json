@@ -1,0 +1,498 @@
+{
+  "components": {
+    "screens-острог": {
+      "id": "screens-острог",
+      "path": "./src/screens/ostrog/ostrog-screen.stories.tsx",
+      "name": "OstrogScreen",
+      "description": "Острог Заречья: safe city hub mirrored from `prototype/screens/ostrog.html`.\nDay/night panorama with six pins, 2:3 NPC portrait stage, hero rest card, and place list.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "OstrogScreen",
+        "exportName": "OstrogScreen",
+        "filePath": "src/screens/ostrog/ostrog-screen.tsx",
+        "props": {
+          "mood": {
+            "name": "mood",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"night\" | \"day\"",
+              "value": [
+                {
+                  "value": "\"night\""
+                },
+                {
+                  "value": "\"day\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.mood"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "selectedPlace": {
+            "name": "selectedPlace",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"healer\" | \"merchant\" | \"priest\" | \"voevoda\" | \"tavern\" | \"arena\"",
+              "value": [
+                {
+                  "value": "\"healer\""
+                },
+                {
+                  "value": "\"merchant\""
+                },
+                {
+                  "value": "\"priest\""
+                },
+                {
+                  "value": "\"voevoda\""
+                },
+                {
+                  "value": "\"tavern\""
+                },
+                {
+                  "value": "\"arena\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.place"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "hp": {
+            "name": "hp",
+            "required": false,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.hp"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "sp": {
+            "name": "sp",
+            "required": false,
+            "type": {
+              "name": "{ value: number; max: number; }"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.sp"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "bagCount": {
+            "name": "bagCount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.bagCount"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "silverLabel": {
+            "name": "silverLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.silverLabel"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "freePoints": {
+            "name": "freePoints",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.freePoints"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "patronsLabel": {
+            "name": "patronsLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.patronsLabel"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "prayersLabel": {
+            "name": "prayersLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "DEFAULT_STATE.prayersLabel"
+            },
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "onOpenMerchant": {
+            "name": "onOpenMerchant",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "onOpenShrine": {
+            "name": "onOpenShrine",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          },
+          "onOpenHero": {
+            "name": "onOpenHero",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OstrogScreenProps",
+              "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/ostrog/ostrog-screen.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "mood": {
+          "name": "mood",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"night\" | \"day\"",
+            "name": "enum",
+            "value": [
+              "night",
+              "day"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"night\" | \"day\""
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.mood"
+            }
+          }
+        },
+        "selectedPlace": {
+          "name": "selectedPlace",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"healer\" | \"merchant\" | \"priest\" | \"voevoda\" | \"tavern\" | \"arena\"",
+            "name": "enum",
+            "value": [
+              "healer",
+              "merchant",
+              "priest",
+              "voevoda",
+              "tavern",
+              "arena"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"healer\" | \"merchant\" | \"priest\" | \"voevoda\" | \"tavern\" | \"arena\""
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.place"
+            }
+          }
+        },
+        "hp": {
+          "name": "hp",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.hp"
+            }
+          }
+        },
+        "sp": {
+          "name": "sp",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ value: number; max: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: number; max: number; }"
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.sp"
+            }
+          }
+        },
+        "bagCount": {
+          "name": "bagCount",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.bagCount"
+            }
+          }
+        },
+        "silverLabel": {
+          "name": "silverLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.silverLabel"
+            }
+          }
+        },
+        "freePoints": {
+          "name": "freePoints",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.freePoints"
+            }
+          }
+        },
+        "patronsLabel": {
+          "name": "patronsLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.patronsLabel"
+            }
+          }
+        },
+        "prayersLabel": {
+          "name": "prayersLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_STATE.prayersLabel"
+            }
+          }
+        },
+        "onOpenMerchant": {
+          "name": "onOpenMerchant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onOpenShrine": {
+          "name": "onOpenShrine",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onOpenHero": {
+          "name": "onOpenHero",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

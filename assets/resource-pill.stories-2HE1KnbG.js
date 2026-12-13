@@ -1,9 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-BkwZ5leC.js";import{n,t as r}from"./bar-efivTezU.js";function i({label:e,value:t,children:n}){return(0,a.jsxs)(`span`,{className:`resource-pill`,children:[(0,a.jsx)(`span`,{className:`cap`,children:e}),n,t?(0,a.jsx)(`b`,{className:`num`,children:t}):null]})}var a;function o(){return(o=e((()=>{a=t()})))()}var s,c,l,u,d,f;function p(){return(p=e((()=>{n(),o(),s=t(),c={title:`Components/Resource pill`,component:i,tags:[`autodocs`],parameters:{docs:{description:{component:`Header readout for forces, silver and level. Values are fixture numbers — the client never recalculates them.`}}},args:{label:`Сребро`,value:`2 зл 50 ср`}},l={},u={render:()=>(0,s.jsx)(i,{label:`Силы`,value:`14/20`,children:(0,s.jsx)(`span`,{style:{width:110},children:(0,s.jsx)(r,{kind:`forces`,value:14,max:20,label:`Силы 14 из 20`})})})},d={args:{label:`ур.`,value:`5`}},f=[`Silver`,`Forces`,`Level`],l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{}`,...l.parameters?.docs?.source}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
-  render: () => (
-    <ResourcePill label="Силы" value="14/20">
-      <span style={{ width: 110 }}>
-        <Bar kind="forces" value={14} max={20} label="Силы 14 из 20" />
-      </span>
-    </ResourcePill>
-  ),
-}`,...u.parameters?.docs?.source}}},d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{ args: { label: "ур.", value: "5" } }`,...d.parameters?.docs?.source}}}})))()}p();export{u as Forces,d as Level,l as Silver,f as __namedExportsOrder,c as default};

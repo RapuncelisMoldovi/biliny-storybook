@@ -104,6 +104,112 @@
             },
             "\n  />\n);"
           ]
+        },
+        "patterns-merchant-offer--bag-full": {
+          "id": "patterns-merchant-offer--bag-full",
+          "name": "Bag Full",
+          "snippet": "const BagFull = () => (\n  <MerchantOffer\n    name=\"Топор тяжёлый\"\n    rarity=\"solid\"\n    meta=\"Оружие · ур. 3 · +15%\"\n    price={200}\n    bagFull\n  />\n);",
+          "template": [
+            "const BagFull = () => (\n  <MerchantOffer",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Топор тяжёлый\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"solid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Оружие · ур. 3 · +15%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bagFull",
+              "text": "\n    bagFull",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "rarity",
+                "meta",
+                "price",
+                "bagFull"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-merchant-offer--sell-from-bag": {
+          "id": "patterns-merchant-offer--sell-from-bag",
+          "name": "Sell From Bag",
+          "snippet": "const SellFromBag = () => (\n  <MerchantOffer\n    name=\"Топор тяжёлый\"\n    rarity=\"solid\"\n    meta=\"Оружие · скупка 40% от 200 ср\"\n    price={80}\n    mode=\"sell\"\n  />\n);",
+          "template": [
+            "const SellFromBag = () => (\n  <MerchantOffer",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Топор тяжёлый\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rarity",
+              "text": "\n    rarity=\"solid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Оружие · скупка 40% от 200 ср\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "price",
+              "text": "\n    price={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n    mode=\"sell\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "rarity",
+                "meta",
+                "price",
+                "mode"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

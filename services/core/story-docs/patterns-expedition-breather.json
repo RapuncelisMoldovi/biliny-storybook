@@ -1,0 +1,147 @@
+{
+  "components": {
+    "patterns-expedition-breather": {
+      "id": "patterns-expedition-breather",
+      "name": "ExpeditionBreather",
+      "path": "./src/patterns/expedition-breather/expedition-breather.stories.tsx",
+      "import": "import { ExpeditionBreather } from './expedition-breather';",
+      "stories": {
+        "patterns-expedition-breather--after-first-fight": {
+          "id": "patterns-expedition-breather--after-first-fight",
+          "name": "After First Fight",
+          "snippet": "const AfterFirstFight = () => (\n  <ExpeditionBreather\n    fightDone={1}\n    totalFights={3}\n    hp={{ value: 112, max: 140 }}\n    sp={{ value: 26, max: 30 }}\n    nextEnemyName=\"Голодный пёс\"\n    nextEnemyMeta=\"обычный · 101 ХП · урон 5,8\"\n    potionsLeft={3}\n  />\n);",
+          "template": [
+            "const AfterFirstFight = () => (\n  <ExpeditionBreather",
+            {
+              "kind": "attr",
+              "arg": "fightDone",
+              "text": "\n    fightDone={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalFights",
+              "text": "\n    totalFights={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hp",
+              "text": "\n    hp={{ value: 112, max: 140 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sp",
+              "text": "\n    sp={{ value: 26, max: 30 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nextEnemyName",
+              "text": "\n    nextEnemyName=\"Голодный пёс\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nextEnemyMeta",
+              "text": "\n    nextEnemyMeta=\"обычный · 101 ХП · урон 5,8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "potionsLeft",
+              "text": "\n    potionsLeft={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fightDone",
+                "totalFights",
+                "hp",
+                "sp",
+                "nextEnemyName",
+                "nextEnemyMeta",
+                "potionsLeft"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-expedition-breather--no-potions-left": {
+          "id": "patterns-expedition-breather--no-potions-left",
+          "name": "No Potions Left",
+          "snippet": "const NoPotionsLeft = () => (\n  <ExpeditionBreather\n    fightDone={2}\n    totalFights={3}\n    hp={{ value: 78, max: 140 }}\n    sp={{ value: 18, max: 30 }}\n    nextEnemyName=\"Ведьма-знахарка\"\n    nextEnemyMeta=\"элита · 136 ХП · урон 13,8\"\n    potionsLeft={0}\n  />\n);",
+          "template": [
+            "const NoPotionsLeft = () => (\n  <ExpeditionBreather",
+            {
+              "kind": "attr",
+              "arg": "fightDone",
+              "text": "\n    fightDone={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalFights",
+              "text": "\n    totalFights={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hp",
+              "text": "\n    hp={{ value: 78, max: 140 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sp",
+              "text": "\n    sp={{ value: 18, max: 30 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nextEnemyName",
+              "text": "\n    nextEnemyName=\"Ведьма-знахарка\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nextEnemyMeta",
+              "text": "\n    nextEnemyMeta=\"элита · 136 ХП · урон 13,8\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "potionsLeft",
+              "text": "\n    potionsLeft={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fightDone",
+                "totalFights",
+                "hp",
+                "sp",
+                "nextEnemyName",
+                "nextEnemyMeta",
+                "potionsLeft"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

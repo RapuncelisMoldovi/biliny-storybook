@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/44 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">7/44 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/44 without API description</a><span class="filter-pill ok" aria-disabled="true">157 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">3/157 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">7/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">179 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">3/179 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">2 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -882,6 +882,137 @@ import { HERO_ART } from '../../assets/hero';</code></pre>
   </div>
 </article>
 <article
+  id="patterns-auth-card"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="AuthCard">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> AuthCard</h2>
+      <div class="badges">
+        <label for="c-2-patterns-auth-card-props" class="badge ok as-toggle">9 prop types</label>
+        
+        <label for="c-2-patterns-auth-card-stories" class="badge ok as-toggle">4 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/patterns/auth-card/auth-card.stories.tsx">patterns-auth-card · ./src/patterns/auth-card/auth-card.stories.tsx</div>
+    
+    <div class="hint">Entry and registration card mirrored from `prototype/screens/auth.html`.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-2-patterns-auth-card-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-2-patterns-auth-card-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">9 prop types</span>
+            </div>
+            <pre><code>Component: src\patterns\auth-card\auth-card.tsx::AuthCard</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>error?: string
+
+mode?: &quot;login&quot; | &quot;register&quot; = &quot;login&quot;
+
+nickname?: string = &quot;&quot;
+
+onDemoSkip?: () =&gt; void
+
+onModeChange?: (mode: AuthMode) =&gt; void
+
+onSubmit?: (payload: { mode: AuthMode; nickname: string; password: string; passwordRepeat: string; }) =&gt; void
+
+password?: string = &quot;&quot;
+
+passwordRepeat?: string = &quot;&quot;
+
+pending?: boolean = false</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { AuthCard } from './auth-card';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Login</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Login = () =&gt; &lt;AuthCard /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Register</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Register = () =&gt; &lt;AuthCard mode=&quot;register&quot; nickname=&quot;Добромир&quot; /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Validation Error</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ValidationError = () =&gt; (
+  &lt;AuthCard
+    mode=&quot;register&quot;
+    nickname=&quot;ab&quot;
+    error=&quot;Никнейм должен содержать от 3 до 20 символов, а пароль — не короче 8 символов.&quot;
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Pending</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Pending = () =&gt; &lt;AuthCard mode=&quot;login&quot; nickname=&quot;Ведагор&quot; pending /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="components-back-link"
   class="card 
   no-error
@@ -896,9 +1027,9 @@ import { HERO_ART } from '../../assets/hero';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BackLink</h2>
       <div class="badges">
-        <label for="c-2-components-back-link-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-3-components-back-link-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-2-components-back-link-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-3-components-back-link-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -913,10 +1044,10 @@ It lives in the top bar, leading edge, 36×36, and returns exactly one level.</d
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-2-components-back-link-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-3-components-back-link-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-2-components-back-link-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-3-components-back-link-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -1033,9 +1164,9 @@ title?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BagCell</h2>
       <div class="badges">
-        <label for="c-3-components-bag-cell-props" class="badge ok as-toggle">7 prop types</label>
+        <label for="c-4-components-bag-cell-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-3-components-bag-cell-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-4-components-bag-cell-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -1050,10 +1181,10 @@ shows the painted item. Recommended pulses until the player equips it.</div>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-3-components-bag-cell-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-4-components-bag-cell-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-3-components-bag-cell-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-4-components-bag-cell-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -1213,9 +1344,9 @@ recommended?: boolean = false</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> BagGrid</h2>
       <div class="badges">
-        <label for="c-4-patterns-bag-grid-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-5-patterns-bag-grid-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-4-patterns-bag-grid-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-5-patterns-bag-grid-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -1229,10 +1360,10 @@ recommended?: boolean = false</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-4-patterns-bag-grid-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-5-patterns-bag-grid-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-4-patterns-bag-grid-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-5-patterns-bag-grid-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -1355,9 +1486,9 @@ import { bagItems } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Bar</h2>
       <div class="badges">
-        <label for="c-5-components-bar-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-6-components-bar-props" class="badge ok as-toggle">5 prop types</label>
         
-        <label for="c-5-components-bar-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-6-components-bar-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -1371,10 +1502,10 @@ import { bagItems } from '../../fixtures';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-5-components-bar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-6-components-bar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-5-components-bar-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-6-components-bar-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -1512,9 +1643,9 @@ value: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Button</h2>
       <div class="badges">
-        <label for="c-6-components-button-props" class="badge ok as-toggle">16 prop types</label>
-        <label for="c-6-components-button-info" class="badge info as-toggle">1 info</label>
-        <label for="c-6-components-button-stories" class="badge ok as-toggle">11 stories</label>
+        <label for="c-7-components-button-props" class="badge ok as-toggle">16 prop types</label>
+        <label for="c-7-components-button-info" class="badge info as-toggle">1 info</label>
+        <label for="c-7-components-button-stories" class="badge ok as-toggle">11 stories</label>
         
         
       </div>
@@ -1527,11 +1658,11 @@ value: number</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-6-components-button-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-6-components-button-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-7-components-button-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-7-components-button-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-6-components-button-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-7-components-button-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -1808,9 +1939,9 @@ wide?: boolean</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> CarvedFrame</h2>
       <div class="badges">
-        <label for="c-7-components-carved-frame-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-8-components-carved-frame-props" class="badge ok as-toggle">2 prop types</label>
         
-        <label for="c-7-components-carved-frame-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-8-components-carved-frame-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -1824,10 +1955,10 @@ wide?: boolean</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-7-components-carved-frame-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-8-components-carved-frame-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-7-components-carved-frame-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-8-components-carved-frame-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -1877,6 +2008,368 @@ label?: string</code></pre>
   </div>
 </article>
 <article
+  id="patterns-character-creation"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="CharacterCreate">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> CharacterCreate</h2>
+      <div class="badges">
+        <label for="c-9-patterns-character-creation-props" class="badge ok as-toggle">8 prop types</label>
+        
+        <label for="c-9-patterns-character-creation-stories" class="badge ok as-toggle">4 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/patterns/character-create/character-create.stories.tsx">patterns-character-creation · ./src/patterns/character-create/character-create.stories.tsx</div>
+    
+    <div class="hint">Character creation pattern mirrored from `prototype/screens/create.html`.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-9-patterns-character-creation-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-9-patterns-character-creation-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">8 prop types</span>
+            </div>
+            <pre><code>Component: src\patterns\character-create\character-create.tsx::CharacterCreate</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>classes: CreateClassOption[]
+
+error?: string
+
+gods: CreateGodOption[]
+
+initialClassId?: string
+
+initialGender?: &quot;m&quot; | &quot;f&quot; = &quot;m&quot;
+
+initialGodId?: string
+
+initialName?: string = &quot;Ведагор&quot;
+
+onSubmit?: (payload: { classId: string; gender: CharacterGender; godId: string; name: string; }) =&gt; void</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { CharacterCreate } from './character-create';
+import { HERO_ART } from '../../assets/hero';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Ratnik Male</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RatnikMale = () =&gt; (
+  &lt;CharacterCreate
+    classes={[
+      {
+        id: &quot;ratnik&quot;,
+        name: &quot;Ратник&quot;,
+        role: &quot;Стойкий боец · долгий размен&quot;,
+        profile: &quot;Сила&quot;,
+        lore: &quot;«Пока ратник стоит у ворот, можно спать. Сам ратник говорит: спи, я посторожу».&quot;,
+        silhouette: &quot;Прямой меч остриём в землю, кольчуга, красное солнечное колесо.&quot;,
+        starterKit: &quot;Меч железный · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 116 · Дух 30 · Урон 15&quot;,
+        skills: [&quot;Выпад (1 ур.)&quot;, &quot;Рассечение (2 ур.)&quot;, &quot;Стойка (4 ур.)&quot;, &quot;Боевой клич (6 ур.)&quot;, &quot;Сокрушение (7 ур.)&quot;],
+        art: { m: HERO_ART.ratnikMale, f: HERO_ART.ratnikFemale },
+      },
+      {
+        id: &quot;strelets&quot;,
+        name: &quot;Стрелец&quot;,
+        role: &quot;Лесной охотник · криты и урон&quot;,
+        profile: &quot;Ловкость&quot;,
+        lore: &quot;«Одна стрела — один вдох; последнюю он всегда оставляет на дорогу домой».&quot;,
+        silhouette: &quot;Поза три четверти на опушке бора, тисовый лук и колчан.&quot;,
+        starterKit: &quot;Лук охотничий · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 30 · Крит 13%&quot;,
+        skills: [&quot;Прицельный выстрел (1 ур.)&quot;, &quot;Град стрел (2 ур.)&quot;, &quot;Шаг назад (4 ур.)&quot;, &quot;Смертельный залп (7 ур.)&quot;],
+      },
+      {
+        id: &quot;plastun&quot;,
+        name: &quot;Пластун&quot;,
+        role: &quot;Тень троп · скрытность и яд&quot;,
+        profile: &quot;Ловкость&quot;,
+        lore: &quot;«Тихий ответ рода на то, против чего не хватает стены».&quot;,
+        silhouette: &quot;Низкая стойка, капюшон, латаный плащ, костяной нож.&quot;,
+        starterKit: &quot;Нож костяной · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 36 · Уклон 11%&quot;,
+        skills: [&quot;Удар в спину (1 ур.)&quot;, &quot;Отравленный клинок (2 ур.)&quot;, &quot;Скрытность (4 ур.)&quot;, &quot;Удар из тьмы (7 ур.)&quot;],
+      },
+      {
+        id: &quot;volhv&quot;,
+        name: &quot;Волхв&quot;,
+        role: &quot;Магия мимо брони · контроль&quot;,
+        profile: &quot;Разум&quot;,
+        lore: &quot;«Волхв не просит. Он называет — и с той стороны отвечают».&quot;,
+        silhouette: &quot;Ясеневый посох, серые одежды, зола и кость.&quot;,
+        starterKit: &quot;Посох ясеневый · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 42 · Магрезист 16%&quot;,
+        skills: [&quot;Огонь (1 ур.)&quot;, &quot;Порча (2 ур.)&quot;, &quot;Ледяные оковы (4 ур.)&quot;, &quot;Навьи оковы (7 ур.)&quot;],
+      },
+    ]}
+    gods={[
+      { id: &quot;perun&quot;, name: &quot;Перун&quot;, domain: &quot;Гроза и сила&quot;, boon: &quot;+5% к силе удара&quot;, firstPrayer: &quot;Громовой удар (10 духа · кд 3)&quot; },
+      { id: &quot;mokosh&quot;, name: &quot;Мокошь&quot;, domain: &quot;Нить судьбы&quot;, boon: &quot;+15% к исцелению&quot;, firstPrayer: &quot;Пряжа (8 духа · кд 3)&quot; },
+      { id: &quot;veles&quot;, name: &quot;Велес&quot;, domain: &quot;Чаща и хитрость&quot;, boon: &quot;+5% к криту и уклону&quot;, firstPrayer: &quot;Сглаз (8 духа · кд 3)&quot; },
+      { id: &quot;morana&quot;, name: &quot;Морана&quot;, domain: &quot;Холод и тишина&quot;, boon: &quot;+8% к защите от магии&quot;, firstPrayer: &quot;Стужа (9 духа · кд 3)&quot; },
+      { id: &quot;svarog&quot;, name: &quot;Сварог&quot;, domain: &quot;Огонь и железо&quot;, boon: &quot;+2 к броне&quot;, firstPrayer: &quot;Закалка (7 духа · кд 3)&quot; },
+      { id: &quot;stribog&quot;, name: &quot;Стрибог&quot;, domain: &quot;Ветер и скорость&quot;, boon: &quot;Первое действие раньше&quot;, firstPrayer: &quot;Порыв (6 духа · кд 3)&quot; },
+    ]}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Ratnik Female</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RatnikFemale = () =&gt; (
+  &lt;CharacterCreate
+    classes={[
+      {
+        id: &quot;ratnik&quot;,
+        name: &quot;Ратник&quot;,
+        role: &quot;Стойкий боец · долгий размен&quot;,
+        profile: &quot;Сила&quot;,
+        lore: &quot;«Пока ратник стоит у ворот, можно спать. Сам ратник говорит: спи, я посторожу».&quot;,
+        silhouette: &quot;Прямой меч остриём в землю, кольчуга, красное солнечное колесо.&quot;,
+        starterKit: &quot;Меч железный · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 116 · Дух 30 · Урон 15&quot;,
+        skills: [&quot;Выпад (1 ур.)&quot;, &quot;Рассечение (2 ур.)&quot;, &quot;Стойка (4 ур.)&quot;, &quot;Боевой клич (6 ур.)&quot;, &quot;Сокрушение (7 ур.)&quot;],
+        art: { m: HERO_ART.ratnikMale, f: HERO_ART.ratnikFemale },
+      },
+      {
+        id: &quot;strelets&quot;,
+        name: &quot;Стрелец&quot;,
+        role: &quot;Лесной охотник · криты и урон&quot;,
+        profile: &quot;Ловкость&quot;,
+        lore: &quot;«Одна стрела — один вдох; последнюю он всегда оставляет на дорогу домой».&quot;,
+        silhouette: &quot;Поза три четверти на опушке бора, тисовый лук и колчан.&quot;,
+        starterKit: &quot;Лук охотничий · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 30 · Крит 13%&quot;,
+        skills: [&quot;Прицельный выстрел (1 ур.)&quot;, &quot;Град стрел (2 ур.)&quot;, &quot;Шаг назад (4 ур.)&quot;, &quot;Смертельный залп (7 ур.)&quot;],
+      },
+      {
+        id: &quot;plastun&quot;,
+        name: &quot;Пластун&quot;,
+        role: &quot;Тень троп · скрытность и яд&quot;,
+        profile: &quot;Ловкость&quot;,
+        lore: &quot;«Тихий ответ рода на то, против чего не хватает стены».&quot;,
+        silhouette: &quot;Низкая стойка, капюшон, латаный плащ, костяной нож.&quot;,
+        starterKit: &quot;Нож костяной · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 36 · Уклон 11%&quot;,
+        skills: [&quot;Удар в спину (1 ур.)&quot;, &quot;Отравленный клинок (2 ур.)&quot;, &quot;Скрытность (4 ур.)&quot;, &quot;Удар из тьмы (7 ур.)&quot;],
+      },
+      {
+        id: &quot;volhv&quot;,
+        name: &quot;Волхв&quot;,
+        role: &quot;Магия мимо брони · контроль&quot;,
+        profile: &quot;Разум&quot;,
+        lore: &quot;«Волхв не просит. Он называет — и с той стороны отвечают».&quot;,
+        silhouette: &quot;Ясеневый посох, серые одежды, зола и кость.&quot;,
+        starterKit: &quot;Посох ясеневый · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 42 · Магрезист 16%&quot;,
+        skills: [&quot;Огонь (1 ур.)&quot;, &quot;Порча (2 ур.)&quot;, &quot;Ледяные оковы (4 ур.)&quot;, &quot;Навьи оковы (7 ур.)&quot;],
+      },
+    ]}
+    gods={[
+      { id: &quot;perun&quot;, name: &quot;Перун&quot;, domain: &quot;Гроза и сила&quot;, boon: &quot;+5% к силе удара&quot;, firstPrayer: &quot;Громовой удар (10 духа · кд 3)&quot; },
+      { id: &quot;mokosh&quot;, name: &quot;Мокошь&quot;, domain: &quot;Нить судьбы&quot;, boon: &quot;+15% к исцелению&quot;, firstPrayer: &quot;Пряжа (8 духа · кд 3)&quot; },
+      { id: &quot;veles&quot;, name: &quot;Велес&quot;, domain: &quot;Чаща и хитрость&quot;, boon: &quot;+5% к криту и уклону&quot;, firstPrayer: &quot;Сглаз (8 духа · кд 3)&quot; },
+      { id: &quot;morana&quot;, name: &quot;Морана&quot;, domain: &quot;Холод и тишина&quot;, boon: &quot;+8% к защите от магии&quot;, firstPrayer: &quot;Стужа (9 духа · кд 3)&quot; },
+      { id: &quot;svarog&quot;, name: &quot;Сварог&quot;, domain: &quot;Огонь и железо&quot;, boon: &quot;+2 к броне&quot;, firstPrayer: &quot;Закалка (7 духа · кд 3)&quot; },
+      { id: &quot;stribog&quot;, name: &quot;Стрибог&quot;, domain: &quot;Ветер и скорость&quot;, boon: &quot;Первое действие раньше&quot;, firstPrayer: &quot;Порыв (6 духа · кд 3)&quot; },
+    ]}
+    initialGender=&quot;f&quot;
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Strelets Placeholder</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const StreletsPlaceholder = () =&gt; (
+  &lt;CharacterCreate
+    classes={[
+      {
+        id: &quot;ratnik&quot;,
+        name: &quot;Ратник&quot;,
+        role: &quot;Стойкий боец · долгий размен&quot;,
+        profile: &quot;Сила&quot;,
+        lore: &quot;«Пока ратник стоит у ворот, можно спать. Сам ратник говорит: спи, я посторожу».&quot;,
+        silhouette: &quot;Прямой меч остриём в землю, кольчуга, красное солнечное колесо.&quot;,
+        starterKit: &quot;Меч железный · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 116 · Дух 30 · Урон 15&quot;,
+        skills: [&quot;Выпад (1 ур.)&quot;, &quot;Рассечение (2 ур.)&quot;, &quot;Стойка (4 ур.)&quot;, &quot;Боевой клич (6 ур.)&quot;, &quot;Сокрушение (7 ур.)&quot;],
+        art: { m: HERO_ART.ratnikMale, f: HERO_ART.ratnikFemale },
+      },
+      {
+        id: &quot;strelets&quot;,
+        name: &quot;Стрелец&quot;,
+        role: &quot;Лесной охотник · криты и урон&quot;,
+        profile: &quot;Ловкость&quot;,
+        lore: &quot;«Одна стрела — один вдох; последнюю он всегда оставляет на дорогу домой».&quot;,
+        silhouette: &quot;Поза три четверти на опушке бора, тисовый лук и колчан.&quot;,
+        starterKit: &quot;Лук охотничий · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 30 · Крит 13%&quot;,
+        skills: [&quot;Прицельный выстрел (1 ур.)&quot;, &quot;Град стрел (2 ур.)&quot;, &quot;Шаг назад (4 ур.)&quot;, &quot;Смертельный залп (7 ур.)&quot;],
+      },
+      {
+        id: &quot;plastun&quot;,
+        name: &quot;Пластун&quot;,
+        role: &quot;Тень троп · скрытность и яд&quot;,
+        profile: &quot;Ловкость&quot;,
+        lore: &quot;«Тихий ответ рода на то, против чего не хватает стены».&quot;,
+        silhouette: &quot;Низкая стойка, капюшон, латаный плащ, костяной нож.&quot;,
+        starterKit: &quot;Нож костяной · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 36 · Уклон 11%&quot;,
+        skills: [&quot;Удар в спину (1 ур.)&quot;, &quot;Отравленный клинок (2 ур.)&quot;, &quot;Скрытность (4 ур.)&quot;, &quot;Удар из тьмы (7 ур.)&quot;],
+      },
+      {
+        id: &quot;volhv&quot;,
+        name: &quot;Волхв&quot;,
+        role: &quot;Магия мимо брони · контроль&quot;,
+        profile: &quot;Разум&quot;,
+        lore: &quot;«Волхв не просит. Он называет — и с той стороны отвечают».&quot;,
+        silhouette: &quot;Ясеневый посох, серые одежды, зола и кость.&quot;,
+        starterKit: &quot;Посох ясеневый · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 42 · Магрезист 16%&quot;,
+        skills: [&quot;Огонь (1 ур.)&quot;, &quot;Порча (2 ур.)&quot;, &quot;Ледяные оковы (4 ур.)&quot;, &quot;Навьи оковы (7 ур.)&quot;],
+      },
+    ]}
+    gods={[
+      { id: &quot;perun&quot;, name: &quot;Перун&quot;, domain: &quot;Гроза и сила&quot;, boon: &quot;+5% к силе удара&quot;, firstPrayer: &quot;Громовой удар (10 духа · кд 3)&quot; },
+      { id: &quot;mokosh&quot;, name: &quot;Мокошь&quot;, domain: &quot;Нить судьбы&quot;, boon: &quot;+15% к исцелению&quot;, firstPrayer: &quot;Пряжа (8 духа · кд 3)&quot; },
+      { id: &quot;veles&quot;, name: &quot;Велес&quot;, domain: &quot;Чаща и хитрость&quot;, boon: &quot;+5% к криту и уклону&quot;, firstPrayer: &quot;Сглаз (8 духа · кд 3)&quot; },
+      { id: &quot;morana&quot;, name: &quot;Морана&quot;, domain: &quot;Холод и тишина&quot;, boon: &quot;+8% к защите от магии&quot;, firstPrayer: &quot;Стужа (9 духа · кд 3)&quot; },
+      { id: &quot;svarog&quot;, name: &quot;Сварог&quot;, domain: &quot;Огонь и железо&quot;, boon: &quot;+2 к броне&quot;, firstPrayer: &quot;Закалка (7 духа · кд 3)&quot; },
+      { id: &quot;stribog&quot;, name: &quot;Стрибог&quot;, domain: &quot;Ветер и скорость&quot;, boon: &quot;Первое действие раньше&quot;, firstPrayer: &quot;Порыв (6 духа · кд 3)&quot; },
+    ]}
+    initialClassId=&quot;strelets&quot;
+    initialGodId=&quot;veles&quot;
+    initialName=&quot;Светозар&quot;
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Invalid Name</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const InvalidName = () =&gt; (
+  &lt;CharacterCreate
+    classes={[
+      {
+        id: &quot;ratnik&quot;,
+        name: &quot;Ратник&quot;,
+        role: &quot;Стойкий боец · долгий размен&quot;,
+        profile: &quot;Сила&quot;,
+        lore: &quot;«Пока ратник стоит у ворот, можно спать. Сам ратник говорит: спи, я посторожу».&quot;,
+        silhouette: &quot;Прямой меч остриём в землю, кольчуга, красное солнечное колесо.&quot;,
+        starterKit: &quot;Меч железный · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 116 · Дух 30 · Урон 15&quot;,
+        skills: [&quot;Выпад (1 ур.)&quot;, &quot;Рассечение (2 ур.)&quot;, &quot;Стойка (4 ур.)&quot;, &quot;Боевой клич (6 ур.)&quot;, &quot;Сокрушение (7 ур.)&quot;],
+        art: { m: HERO_ART.ratnikMale, f: HERO_ART.ratnikFemale },
+      },
+      {
+        id: &quot;strelets&quot;,
+        name: &quot;Стрелец&quot;,
+        role: &quot;Лесной охотник · криты и урон&quot;,
+        profile: &quot;Ловкость&quot;,
+        lore: &quot;«Одна стрела — один вдох; последнюю он всегда оставляет на дорогу домой».&quot;,
+        silhouette: &quot;Поза три четверти на опушке бора, тисовый лук и колчан.&quot;,
+        starterKit: &quot;Лук охотничий · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 30 · Крит 13%&quot;,
+        skills: [&quot;Прицельный выстрел (1 ур.)&quot;, &quot;Град стрел (2 ур.)&quot;, &quot;Шаг назад (4 ур.)&quot;, &quot;Смертельный залп (7 ур.)&quot;],
+      },
+      {
+        id: &quot;plastun&quot;,
+        name: &quot;Пластун&quot;,
+        role: &quot;Тень троп · скрытность и яд&quot;,
+        profile: &quot;Ловкость&quot;,
+        lore: &quot;«Тихий ответ рода на то, против чего не хватает стены».&quot;,
+        silhouette: &quot;Низкая стойка, капюшон, латаный плащ, костяной нож.&quot;,
+        starterKit: &quot;Нож костяной · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 36 · Уклон 11%&quot;,
+        skills: [&quot;Удар в спину (1 ур.)&quot;, &quot;Отравленный клинок (2 ур.)&quot;, &quot;Скрытность (4 ур.)&quot;, &quot;Удар из тьмы (7 ур.)&quot;],
+      },
+      {
+        id: &quot;volhv&quot;,
+        name: &quot;Волхв&quot;,
+        role: &quot;Магия мимо брони · контроль&quot;,
+        profile: &quot;Разум&quot;,
+        lore: &quot;«Волхв не просит. Он называет — и с той стороны отвечают».&quot;,
+        silhouette: &quot;Ясеневый посох, серые одежды, зола и кость.&quot;,
+        starterKit: &quot;Посох ясеневый · Рубаха льняная · 3 Зелья здоровья&quot;,
+        derivedSummary: &quot;Здоровье 95 · Дух 42 · Магрезист 16%&quot;,
+        skills: [&quot;Огонь (1 ур.)&quot;, &quot;Порча (2 ур.)&quot;, &quot;Ледяные оковы (4 ур.)&quot;, &quot;Навьи оковы (7 ур.)&quot;],
+      },
+    ]}
+    gods={[
+      { id: &quot;perun&quot;, name: &quot;Перун&quot;, domain: &quot;Гроза и сила&quot;, boon: &quot;+5% к силе удара&quot;, firstPrayer: &quot;Громовой удар (10 духа · кд 3)&quot; },
+      { id: &quot;mokosh&quot;, name: &quot;Мокошь&quot;, domain: &quot;Нить судьбы&quot;, boon: &quot;+15% к исцелению&quot;, firstPrayer: &quot;Пряжа (8 духа · кд 3)&quot; },
+      { id: &quot;veles&quot;, name: &quot;Велес&quot;, domain: &quot;Чаща и хитрость&quot;, boon: &quot;+5% к криту и уклону&quot;, firstPrayer: &quot;Сглаз (8 духа · кд 3)&quot; },
+      { id: &quot;morana&quot;, name: &quot;Морана&quot;, domain: &quot;Холод и тишина&quot;, boon: &quot;+8% к защите от магии&quot;, firstPrayer: &quot;Стужа (9 духа · кд 3)&quot; },
+      { id: &quot;svarog&quot;, name: &quot;Сварог&quot;, domain: &quot;Огонь и железо&quot;, boon: &quot;+2 к броне&quot;, firstPrayer: &quot;Закалка (7 духа · кд 3)&quot; },
+      { id: &quot;stribog&quot;, name: &quot;Стрибог&quot;, domain: &quot;Ветер и скорость&quot;, boon: &quot;Первое действие раньше&quot;, firstPrayer: &quot;Порыв (6 духа · кд 3)&quot; },
+    ]}
+    initialName=&quot;А&quot;
+    error=&quot;Имя героя должно содержать от 2 до 20 символов (буквы, пробел или дефис).&quot;
+  /&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="components-chip"
   class="card 
   no-error
@@ -1891,9 +2384,9 @@ label?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Chip</h2>
       <div class="badges">
-        <label for="c-8-components-chip-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-10-components-chip-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-8-components-chip-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-10-components-chip-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -1907,10 +2400,10 @@ label?: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-8-components-chip-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-10-components-chip-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-8-components-chip-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-10-components-chip-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -2008,9 +2501,9 @@ tone?: &quot;neutral&quot; | &quot;green&quot; | &quot;blue&quot; | &quot;blood&
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Color</h2>
       <div class="badges">
-        <label for="c-9-foundations-color-err" class="badge err as-toggle">API error</label>
-        <label for="c-9-foundations-color-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-9-foundations-color-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-11-foundations-color-err" class="badge err as-toggle">API error</label>
+        <label for="c-11-foundations-color-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-11-foundations-color-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -2022,9 +2515,9 @@ tone?: &quot;neutral&quot; | &quot;green&quot; | &quot;blue&quot; | &quot;blood&
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-9-foundations-color-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-9-foundations-color-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-9-foundations-color-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-11-foundations-color-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-11-foundations-color-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-11-foundations-color-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -2275,9 +2768,9 @@ export const TextOnSurfaces: Story = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> CombatLog</h2>
       <div class="badges">
-        <label for="c-10-patterns-combat-log-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-12-patterns-combat-log-props" class="badge ok as-toggle">2 prop types</label>
         
-        <label for="c-10-patterns-combat-log-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-12-patterns-combat-log-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -2291,10 +2784,10 @@ export const TextOnSurfaces: Story = {
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-10-patterns-combat-log-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-12-patterns-combat-log-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-10-patterns-combat-log-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-12-patterns-combat-log-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -2377,9 +2870,9 @@ import { logLines } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> DestinationCard</h2>
       <div class="badges">
-        <label for="c-11-patterns-destination-card-props" class="badge ok as-toggle">7 prop types</label>
+        <label for="c-13-patterns-destination-card-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-11-patterns-destination-card-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-13-patterns-destination-card-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -2394,10 +2887,10 @@ only control that enters the place; choosing a pin never moves the hero.</div>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-11-patterns-destination-card-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-13-patterns-destination-card-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-11-patterns-destination-card-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-13-patterns-destination-card-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -2598,9 +3091,9 @@ import poleArt from '../../assets/locations/pole.png';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> EnemyCard</h2>
       <div class="badges">
-        <label for="c-12-patterns-enemy-card-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-14-patterns-enemy-card-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-12-patterns-enemy-card-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-14-patterns-enemy-card-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -2614,10 +3107,10 @@ import poleArt from '../../assets/locations/pole.png';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-12-patterns-enemy-card-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-14-patterns-enemy-card-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-12-patterns-enemy-card-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-14-patterns-enemy-card-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -2728,9 +3221,9 @@ import { enemy } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> EquipmentSlot</h2>
       <div class="badges">
-        <label for="c-13-components-equipment-slot-props" class="badge ok as-toggle">7 prop types</label>
+        <label for="c-15-components-equipment-slot-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-13-components-equipment-slot-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-15-components-equipment-slot-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -2746,10 +3239,10 @@ silhouette at 70% opacity, 30% grayscale and 1.15 brightness.</div>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-13-components-equipment-slot-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-15-components-equipment-slot-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-13-components-equipment-slot-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-15-components-equipment-slot-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -2916,6 +3409,374 @@ slotName: string</code></pre>
   </div>
 </article>
 <article
+  id="patterns-expedition-breather"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ExpeditionBreather">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> ExpeditionBreather</h2>
+      <div class="badges">
+        <label for="c-16-patterns-expedition-breather-props" class="badge ok as-toggle">10 prop types</label>
+        
+        <label for="c-16-patterns-expedition-breather-stories" class="badge ok as-toggle">2 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/patterns/expedition-breather/expedition-breather.stories.tsx">patterns-expedition-breather · ./src/patterns/expedition-breather/expedition-breather.stories.tsx</div>
+    
+    <div class="hint">Breather screen between expedition fights (+15% HP, +10 Духа, optional shared potion).</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-16-patterns-expedition-breather-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-16-patterns-expedition-breather-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">10 prop types</span>
+            </div>
+            <pre><code>Component: src\patterns\expedition-breather\expedition-breather.tsx::ExpeditionBreather</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>fightDone: number
+
+hp: { value: number; max: number; }
+
+nextEnemyMeta: string
+
+nextEnemyName: string
+
+onAbort?: () =&gt; void
+
+onDrinkPotion?: () =&gt; void
+
+onNextFight?: () =&gt; void
+
+potionsLeft: number
+
+sp: { value: number; max: number; }
+
+totalFights: number</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { ExpeditionBreather } from './expedition-breather';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">After First Fight</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const AfterFirstFight = () =&gt; (
+  &lt;ExpeditionBreather
+    fightDone={1}
+    totalFights={3}
+    hp={{ value: 112, max: 140 }}
+    sp={{ value: 26, max: 30 }}
+    nextEnemyName=&quot;Голодный пёс&quot;
+    nextEnemyMeta=&quot;обычный · 101 ХП · урон 5,8&quot;
+    potionsLeft={3}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">No Potions Left</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const NoPotionsLeft = () =&gt; (
+  &lt;ExpeditionBreather
+    fightDone={2}
+    totalFights={3}
+    hp={{ value: 78, max: 140 }}
+    sp={{ value: 18, max: 30 }}
+    nextEnemyName=&quot;Ведьма-знахарка&quot;
+    nextEnemyMeta=&quot;элита · 136 ХП · урон 13,8&quot;
+    potionsLeft={0}
+  /&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="patterns-expedition-briefing"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ExpeditionBriefing">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> ExpeditionBriefing</h2>
+      <div class="badges">
+        <label for="c-17-patterns-expedition-briefing-props" class="badge ok as-toggle">11 prop types</label>
+        
+        <label for="c-17-patterns-expedition-briefing-stories" class="badge ok as-toggle">3 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/patterns/expedition-briefing/expedition-briefing.stories.tsx">patterns-expedition-briefing · ./src/patterns/expedition-briefing/expedition-briefing.stories.tsx</div>
+    
+    <div class="hint">Pre-expedition briefing showing all three enemies, entry cost, and bonus.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-17-patterns-expedition-briefing-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-17-patterns-expedition-briefing-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">11 prop types</span>
+            </div>
+            <pre><code>Component: src\patterns\expedition-briefing\expedition-briefing.tsx::ExpeditionBriefing</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>art?: string
+
+bonusLabel: string
+
+description: string
+
+entryCost: number
+
+fights: BriefingEnemy[]
+
+forces: { value: number; max: number; }
+
+levelBand: string
+
+locationName: string
+
+onBack?: () =&gt; void
+
+onStart?: () =&gt; void
+
+potionsCount: number</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { ExpeditionBriefing } from './expedition-briefing';
+import vesImg from '../../assets/locations/ves.png';
+import kurganImg from '../../assets/locations/kurgan.png';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Ready</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Ready = () =&gt; (
+  &lt;ExpeditionBriefing
+    locationName=&quot;Заброшенная весь&quot;
+    levelBand=&quot;Локация · ур. 1–3&quot;
+    description=&quot;Три боя подряд без выхода. После 1-го и 2-го боя — привал (+15% ХП и +10 Духа).&quot;
+    art={vesImg}
+    fights={[
+      {
+        id: &quot;upyr&quot;,
+        name: &quot;Упырь&quot;,
+        role: &quot;обычный&quot; as const,
+        hp: 120,
+        damage: 6.7,
+        damageType: &quot;физический&quot;,
+        habits: [&quot;Укус&quot;, &quot;Укус&quot;, &quot;Вцепиться (кровь)&quot;],
+      },
+      {
+        id: &quot;pes&quot;,
+        name: &quot;Голодный пёс&quot;,
+        role: &quot;обычный&quot; as const,
+        hp: 101,
+        damage: 5.8,
+        damageType: &quot;физический&quot;,
+        habits: [&quot;Укус&quot;, &quot;Рывок (220%, быстр.)&quot;, &quot;Укус&quot;],
+      },
+      {
+        id: &quot;vedma&quot;,
+        name: &quot;Ведьма-знахарка&quot;,
+        role: &quot;элита&quot; as const,
+        hp: 136,
+        damage: 13.8,
+        damageType: &quot;магия&quot;,
+        habits: [&quot;Порча&quot;, &quot;Отвар (+15% ХП)&quot;, &quot;Огонь (160%)&quot;],
+      },
+    ]}
+    entryCost={5}
+    forces={{ value: 14, max: 20 }}
+    bonusLabel=&quot;+30 XP · +40 ср&quot;
+    potionsCount={3}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Low Forces</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const LowForces = () =&gt; (
+  &lt;ExpeditionBriefing
+    locationName=&quot;Заброшенная весь&quot;
+    levelBand=&quot;Локация · ур. 1–3&quot;
+    description=&quot;Три боя подряд без выхода. После 1-го и 2-го боя — привал (+15% ХП и +10 Духа).&quot;
+    art={vesImg}
+    fights={[
+      {
+        id: &quot;upyr&quot;,
+        name: &quot;Упырь&quot;,
+        role: &quot;обычный&quot; as const,
+        hp: 120,
+        damage: 6.7,
+        damageType: &quot;физический&quot;,
+        habits: [&quot;Укус&quot;, &quot;Укус&quot;, &quot;Вцепиться (кровь)&quot;],
+      },
+      {
+        id: &quot;pes&quot;,
+        name: &quot;Голодный пёс&quot;,
+        role: &quot;обычный&quot; as const,
+        hp: 101,
+        damage: 5.8,
+        damageType: &quot;физический&quot;,
+        habits: [&quot;Укус&quot;, &quot;Рывок (220%, быстр.)&quot;, &quot;Укус&quot;],
+      },
+      {
+        id: &quot;vedma&quot;,
+        name: &quot;Ведьма-знахарка&quot;,
+        role: &quot;элита&quot; as const,
+        hp: 136,
+        damage: 13.8,
+        damageType: &quot;магия&quot;,
+        habits: [&quot;Порча&quot;, &quot;Отвар (+15% ХП)&quot;, &quot;Огонь (160%)&quot;],
+      },
+    ]}
+    entryCost={5}
+    forces={{ value: 3, max: 20 }}
+    bonusLabel=&quot;+30 XP · +40 ср&quot;
+    potionsCount={3}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Boss Location</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const BossLocation = () =&gt; (
+  &lt;ExpeditionBriefing
+    locationName=&quot;Княжий курган&quot;
+    levelBand=&quot;Локация · ур. 7–10&quot;
+    description=&quot;Последняя вылазка Заречья: древняя дружина и Князь Нави у погребального костра.&quot;
+    art={kurganImg}
+    fights={[
+      {
+        id: &quot;vityaz&quot;,
+        name: &quot;Костяной витязь&quot;,
+        role: &quot;обычный&quot;,
+        hp: 136,
+        damage: 14.4,
+        damageType: &quot;физический&quot;,
+        habits: [&quot;Тяжёлый удар (150%)&quot;, &quot;Стойка (−50% физ.)&quot;],
+      },
+      {
+        id: &quot;navya&quot;,
+        name: &quot;Навья&quot;,
+        role: &quot;обычный&quot;,
+        hp: 153,
+        damage: 21.2,
+        damageType: &quot;магия&quot;,
+        habits: [&quot;Порча&quot;, &quot;Взмах (160%)&quot;, &quot;Растворение&quot;],
+      },
+      {
+        id: &quot;knyaz&quot;,
+        name: &quot;Князь Нави&quot;,
+        role: &quot;босс&quot;,
+        hp: 327,
+        damage: 11.9,
+        damageType: &quot;магия&quot;,
+        habits: [&quot;Рёв (Страх)&quot;, &quot;Удар тьмы (180%)&quot;, &quot;Вихрь (2×90%)&quot;],
+      },
+    ]}
+    entryCost={5}
+    forces={{ value: 14, max: 20 }}
+    bonusLabel=&quot;+90 XP · +120 ср&quot;
+    potionsCount={3}
+  /&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="components-filter-chip"
   class="card 
   no-error
@@ -2930,9 +3791,9 @@ slotName: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> FilterChip</h2>
       <div class="badges">
-        <label for="c-14-components-filter-chip-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-18-components-filter-chip-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-14-components-filter-chip-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-18-components-filter-chip-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -2946,10 +3807,10 @@ slotName: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-14-components-filter-chip-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-18-components-filter-chip-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-14-components-filter-chip-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-18-components-filter-chip-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -3053,9 +3914,9 @@ pressed?: boolean = false</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> HeroRail</h2>
       <div class="badges">
-        <label for="c-15-patterns-hero-rail-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-19-patterns-hero-rail-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-15-patterns-hero-rail-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-19-patterns-hero-rail-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -3069,10 +3930,10 @@ pressed?: boolean = false</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-15-patterns-hero-rail-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-19-patterns-hero-rail-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-15-patterns-hero-rail-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-19-patterns-hero-rail-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -3198,9 +4059,9 @@ import { statuses, prayers } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> HudPill</h2>
       <div class="badges">
-        <label for="c-16-components-hud-pill-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-20-components-hud-pill-props" class="badge ok as-toggle">2 prop types</label>
         
-        <label for="c-16-components-hud-pill-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-20-components-hud-pill-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -3214,10 +4075,10 @@ import { statuses, prayers } from '../../fixtures';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-16-components-hud-pill-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-20-components-hud-pill-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-16-components-hud-pill-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-20-components-hud-pill-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -3315,9 +4176,9 @@ value: ReactNode</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Icon</h2>
       <div class="badges">
-        <label for="c-17-components-icon-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-21-components-icon-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-17-components-icon-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-21-components-icon-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -3332,10 +4193,10 @@ icons in the gallery; the prototype still draws the purse as a diamond and text.
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-17-components-icon-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-21-components-icon-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-17-components-icon-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-21-components-icon-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -3469,9 +4330,9 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Icons</h2>
       <div class="badges">
-        <label for="c-18-foundations-icons-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-22-foundations-icons-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-18-foundations-icons-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-22-foundations-icons-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -3486,10 +4347,10 @@ icons in the gallery; the prototype still draws the purse as a diamond and text.
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-18-foundations-icons-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-22-foundations-icons-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-18-foundations-icons-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-22-foundations-icons-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -3609,9 +4470,9 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ItemCard</h2>
       <div class="badges">
-        <label for="c-19-components-item-card-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-23-components-item-card-props" class="badge ok as-toggle">5 prop types</label>
         
-        <label for="c-19-components-item-card-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-23-components-item-card-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -3625,10 +4486,10 @@ size?: 16 | 20 | 24 | 32 = 16</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-19-components-item-card-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-23-components-item-card-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-19-components-item-card-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-23-components-item-card-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -3792,7 +4653,7 @@ import { ItemCard } from './item-card';</code></pre>
       <div class="badges">
         <span class="badge">no API description</span>
         
-        <label for="c-20-components-knot-divider-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-24-components-knot-divider-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -3806,7 +4667,7 @@ import { ItemCard } from './item-card';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-20-components-knot-divider-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-24-components-knot-divider-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -3862,9 +4723,9 @@ import { ItemCard } from './item-card';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> LogLine</h2>
       <div class="badges">
-        <label for="c-21-components-log-line-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-25-components-log-line-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-21-components-log-line-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-25-components-log-line-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -3878,10 +4739,10 @@ import { ItemCard } from './item-card';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-21-components-log-line-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-25-components-log-line-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-21-components-log-line-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-25-components-log-line-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4013,7 +4874,7 @@ tone?: &quot;neutral&quot; | &quot;bad&quot; | &quot;good&quot; | &quot;prayer&q
       <div class="badges">
         <span class="badge">no API description</span>
         
-        <label for="c-22-components-map-legend-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-26-components-map-legend-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -4027,7 +4888,7 @@ tone?: &quot;neutral&quot; | &quot;bad&quot; | &quot;good&quot; | &quot;prayer&q
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-22-components-map-legend-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-26-components-map-legend-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4079,9 +4940,9 @@ tone?: &quot;neutral&quot; | &quot;bad&quot; | &quot;good&quot; | &quot;prayer&q
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> MapNode</h2>
       <div class="badges">
-        <label for="c-23-components-map-node-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-27-components-map-node-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-23-components-map-node-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-27-components-map-node-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -4095,10 +4956,10 @@ tone?: &quot;neutral&quot; | &quot;bad&quot; | &quot;good&quot; | &quot;prayer&q
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-23-components-map-node-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-27-components-map-node-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-23-components-map-node-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-27-components-map-node-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4270,9 +5131,9 @@ sub?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> MapRoute</h2>
       <div class="badges">
-        <label for="c-24-components-map-route-props" class="badge ok as-toggle">1 prop type</label>
+        <label for="c-28-components-map-route-props" class="badge ok as-toggle">1 prop type</label>
         
-        <label for="c-24-components-map-route-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-28-components-map-route-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -4286,10 +5147,10 @@ sub?: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-24-components-map-route-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-28-components-map-route-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-24-components-map-route-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-28-components-map-route-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4377,26 +5238,26 @@ tone?: &quot;open&quot; | &quot;closed&quot; = &quot;open&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> MerchantOffer</h2>
       <div class="badges">
-        <label for="c-25-patterns-merchant-offer-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-29-patterns-merchant-offer-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-25-patterns-merchant-offer-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-29-patterns-merchant-offer-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/patterns/merchant-offer/merchant-offer.stories.tsx">patterns-merchant-offer · ./src/patterns/merchant-offer/merchant-offer.stories.tsx</div>
     
-    <div class="hint">One row of the merchant&#39;s stock. The row&#39;s border carries the rarity colour.</div>
+    <div class="hint">One row of the merchant&#39;s stock or bag sale. The row&#39;s border carries the rarity colour.</div>
     
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-25-patterns-merchant-offer-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-29-patterns-merchant-offer-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-25-patterns-merchant-offer-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-29-patterns-merchant-offer-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4406,17 +5267,23 @@ tone?: &quot;open&quot; | &quot;closed&quot; = &quot;open&quot;</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">6 prop types</span>
+              <span class="badge ok">9 prop types</span>
             </div>
             <pre><code>Component: src\patterns\merchant-offer\merchant-offer.tsx::MerchantOffer</code></pre>
             <pre><code>Props:</code></pre>
             <pre><code>affordable?: boolean = true
 
+bagFull?: boolean = false
+
 meta?: string
+
+mode?: &quot;buy&quot; | &quot;sell&quot; = &quot;buy&quot;
 
 name: string
 
 onBuy?: () =&gt; void
+
+onSell?: () =&gt; void
 
 price: number
 
@@ -4471,6 +5338,42 @@ rarity: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&q
 );</code></pre>
               
             </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Bag Full</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const BagFull = () =&gt; (
+  &lt;MerchantOffer
+    name=&quot;Топор тяжёлый&quot;
+    rarity=&quot;solid&quot;
+    meta=&quot;Оружие · ур. 3 · +15%&quot;
+    price={200}
+    bagFull
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Sell From Bag</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const SellFromBag = () =&gt; (
+  &lt;MerchantOffer
+    name=&quot;Топор тяжёлый&quot;
+    rarity=&quot;solid&quot;
+    meta=&quot;Оружие · скупка 40% от 200 ср&quot;
+    price={80}
+    mode=&quot;sell&quot;
+  /&gt;
+);</code></pre>
+              
+            </div>
         </div>
     
     
@@ -4491,9 +5394,9 @@ rarity: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&q
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Motion</h2>
       <div class="badges">
-        <label for="c-26-foundations-motion-err" class="badge err as-toggle">API error</label>
-        <label for="c-26-foundations-motion-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-26-foundations-motion-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-30-foundations-motion-err" class="badge err as-toggle">API error</label>
+        <label for="c-30-foundations-motion-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-30-foundations-motion-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -4505,9 +5408,9 @@ rarity: &quot;common&quot; | &quot;solid&quot; | &quot;rare&quot; | &quot;epic&q
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-26-foundations-motion-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-26-foundations-motion-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-26-foundations-motion-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-30-foundations-motion-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-30-foundations-motion-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-30-foundations-motion-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4670,6 +5573,154 @@ export const ReducedMotion: Story = {
   </div>
 </article>
 <article
+  id="screens-острог"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="OstrogScreen">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> OstrogScreen</h2>
+      <div class="badges">
+        <label for="c-31-screens-props" class="badge ok as-toggle">12 prop types</label>
+        
+        <label for="c-31-screens-stories" class="badge ok as-toggle">5 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/screens/ostrog/ostrog-screen.stories.tsx">screens-острог · ./src/screens/ostrog/ostrog-screen.stories.tsx</div>
+    
+    <div class="hint">Острог Заречья: safe city hub mirrored from `prototype/screens/ostrog.html`.
+Day/night panorama with six pins, 2:3 NPC portrait stage, hero rest card, and place list.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-31-screens-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-31-screens-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">12 prop types</span>
+            </div>
+            <pre><code>Component: src\screens\ostrog\ostrog-screen.tsx::OstrogScreen</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>bagCount?: number = DEFAULT_STATE.bagCount
+
+freePoints?: number = DEFAULT_STATE.freePoints
+
+hp?: { value: number; max: number; } = DEFAULT_STATE.hp
+
+mood?: &quot;night&quot; | &quot;day&quot; = DEFAULT_STATE.mood
+
+onOpenHero?: () =&gt; void
+
+onOpenMerchant?: () =&gt; void
+
+onOpenShrine?: () =&gt; void
+
+patronsLabel?: string = DEFAULT_STATE.patronsLabel
+
+prayersLabel?: string = DEFAULT_STATE.prayersLabel
+
+selectedPlace?: &quot;healer&quot; | &quot;merchant&quot; | &quot;priest&quot; | &quot;voevoda&quot; | &quot;tavern&quot; | &quot;arena&quot; = DEFAULT_STATE.place
+
+silverLabel?: string = DEFAULT_STATE.silverLabel
+
+sp?: { value: number; max: number; } = DEFAULT_STATE.sp</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { OstrogScreen } from './ostrog-screen';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Night Watch</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const NightWatch = () =&gt; &lt;OstrogScreen /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Golden Hour</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const GoldenHour = () =&gt; &lt;OstrogScreen mood=&quot;day&quot; /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Wounded At Healer</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const WoundedAtHealer = () =&gt; (
+  &lt;OstrogScreen
+    selectedPlace=&quot;healer&quot;
+    hp={{ value: 68, max: 140 }}
+    sp={{ value: 12, max: 30 }}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Priest Selected</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const PriestSelected = () =&gt; &lt;OstrogScreen selectedPlace=&quot;priest&quot; /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Later Place Voevoda</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const LaterPlaceVoevoda = () =&gt; &lt;OstrogScreen selectedPlace=&quot;voevoda&quot; /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="components-panel"
   class="card 
   no-error
@@ -4684,9 +5735,9 @@ export const ReducedMotion: Story = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Panel</h2>
       <div class="badges">
-        <label for="c-27-components-panel-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-32-components-panel-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-27-components-panel-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-32-components-panel-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -4700,10 +5751,10 @@ export const ReducedMotion: Story = {
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-27-components-panel-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-32-components-panel-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-27-components-panel-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-32-components-panel-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4804,9 +5855,9 @@ label?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> PantheonCard</h2>
       <div class="badges">
-        <label for="c-28-patterns-pantheon-card-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-33-patterns-pantheon-card-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-28-patterns-pantheon-card-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-33-patterns-pantheon-card-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -4820,10 +5871,10 @@ label?: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-28-patterns-pantheon-card-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-33-patterns-pantheon-card-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-28-patterns-pantheon-card-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-33-patterns-pantheon-card-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4933,9 +5984,9 @@ selected?: boolean = false</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> PaperDoll</h2>
       <div class="badges">
-        <label for="c-29-patterns-paper-doll-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-34-patterns-paper-doll-props" class="badge ok as-toggle">5 prop types</label>
         
-        <label for="c-29-patterns-paper-doll-stories" class="badge ok as-toggle">3 stories · 2 incomplete</label>
+        <label for="c-34-patterns-paper-doll-stories" class="badge ok as-toggle">3 stories · 2 incomplete</label>
         
         
       </div>
@@ -4951,10 +6002,10 @@ squares, so it ends level with the last slot. The step matches the mockups.</div
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-29-patterns-paper-doll-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-34-patterns-paper-doll-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-29-patterns-paper-doll-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-34-patterns-paper-doll-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5086,9 +6137,9 @@ right: DollSlot[]</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RailNav</h2>
       <div class="badges">
-        <label for="c-30-patterns-rail-nav-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-35-patterns-rail-nav-props" class="badge ok as-toggle">2 prop types</label>
         
-        <label for="c-30-patterns-rail-nav-stories" class="badge ok as-toggle">2 stories · 1 incomplete</label>
+        <label for="c-35-patterns-rail-nav-stories" class="badge ok as-toggle">2 stories · 1 incomplete</label>
         
         
       </div>
@@ -5104,10 +6155,10 @@ the right, never a dead link.</div>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-30-patterns-rail-nav-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-35-patterns-rail-nav-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-30-patterns-rail-nav-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-35-patterns-rail-nav-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5191,9 +6242,9 @@ label?: string = &quot;Разделы игры&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Rarity</h2>
       <div class="badges">
-        <label for="c-31-foundations-rarity-err" class="badge err as-toggle">API error</label>
-        <label for="c-31-foundations-rarity-info" class="badge info as-toggle">1 info</label>
-        <label for="c-31-foundations-rarity-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-36-foundations-rarity-err" class="badge err as-toggle">API error</label>
+        <label for="c-36-foundations-rarity-info" class="badge info as-toggle">1 info</label>
+        <label for="c-36-foundations-rarity-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -5205,9 +6256,9 @@ label?: string = &quot;Разделы игры&quot;</code></pre>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-31-foundations-rarity-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-31-foundations-rarity-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-31-foundations-rarity-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-36-foundations-rarity-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-36-foundations-rarity-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-36-foundations-rarity-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -5456,9 +6507,9 @@ export const Divine: Story = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RarityFrame</h2>
       <div class="badges">
-        <label for="c-32-components-rarity-frame-props" class="badge ok as-toggle">7 prop types</label>
+        <label for="c-37-components-rarity-frame-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-32-components-rarity-frame-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-37-components-rarity-frame-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -5473,10 +6524,10 @@ Divine keeps the warm inset glow. Three sparks blink on a 6 s loop.</div>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-32-components-rarity-frame-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-37-components-rarity-frame-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-32-components-rarity-frame-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-37-components-rarity-frame-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5620,9 +6671,9 @@ style?: CSSProperties</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ResourcePill</h2>
       <div class="badges">
-        <label for="c-33-components-resource-pill-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-38-components-resource-pill-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-33-components-resource-pill-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-38-components-resource-pill-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -5636,10 +6687,10 @@ style?: CSSProperties</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-33-components-resource-pill-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-38-components-resource-pill-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-33-components-resource-pill-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-38-components-resource-pill-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5739,9 +6790,9 @@ import { ResourcePill } from './resource-pill';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ResultsSummary</h2>
       <div class="badges">
-        <label for="c-34-patterns-results-summary-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-39-patterns-results-summary-props" class="badge ok as-toggle">8 prop types</label>
         
-        <label for="c-34-patterns-results-summary-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-39-patterns-results-summary-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -5755,10 +6806,10 @@ import { ResourcePill } from './resource-pill';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-34-patterns-results-summary-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-39-patterns-results-summary-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-34-patterns-results-summary-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-39-patterns-results-summary-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5768,7 +6819,7 @@ import { ResourcePill } from './resource-pill';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">5 prop types</span>
+              <span class="badge ok">8 prop types</span>
             </div>
             <pre><code>Component: src\patterns\results-summary\results-summary.tsx::ResultsSummary</code></pre>
             <pre><code>Props:</code></pre>
@@ -5776,11 +6827,17 @@ import { ResourcePill } from './resource-pill';</code></pre>
 
 loot?: string[] = []
 
+lootCards?: ResultsLootCard[] = []
+
 onContinue?: () =&gt; void
 
-outcome: &quot;win&quot; | &quot;loss&quot;
+onEquipLoot?: (id: string) =&gt; void
 
-rows: { label: string; value: string; icon?: IconName | undefined; }[]</code></pre>
+outcome: &quot;win&quot; | &quot;loss&quot; | &quot;fled&quot; | &quot;cap&quot;
+
+rows: { label: string; value: string; icon?: IconName | undefined; }[]
+
+subtitle?: string</code></pre>
           </div>
         </div>
     
@@ -5806,12 +6863,16 @@ rows: { label: string; value: string; icon?: IconName | undefined; }[]</code></p
               <pre><code>const Win = () =&gt; (
   &lt;ResultsSummary
     outcome=&quot;win&quot;
+    subtitle=&quot;Все три схватки выиграны. Начислен полный бонус локации.&quot;
     rows={[
       { label: &quot;Опыт&quot;, value: &quot;+120&quot; },
-      { label: &quot;Сребреники&quot;, value: &quot;+80&quot; },
-      { label: &quot;Убито&quot;, value: &quot;3&quot; },
+      { label: &quot;Сребреники&quot;, value: &quot;+95&quot; },
+      { label: &quot;Убито&quot;, value: &quot;3 / 3&quot; },
     ]}
-    loot={[&quot;Меч железный&quot;, &quot;Зелье крови · 2&quot;]}
+    lootCards={[
+      { id: &quot;axe&quot;, name: &quot;Топор тяжёлый&quot;, meta: &quot;Оружие · +15% к урону&quot;, equipped: false },
+      { id: &quot;belt&quot;, name: &quot;Пояс верёвочный&quot;, meta: &quot;Пояс · 1 броня&quot;, equipped: true },
+    ]}
   /&gt;
 );</code></pre>
               
@@ -5826,12 +6887,16 @@ rows: { label: string; value: string; icon?: IconName | undefined; }[]</code></p
               <pre><code>const LevelUp = () =&gt; (
   &lt;ResultsSummary
     outcome=&quot;win&quot;
+    subtitle=&quot;Все три схватки выиграны. Начислен полный бонус локации.&quot;
     rows={[
       { label: &quot;Опыт&quot;, value: &quot;+120&quot; },
-      { label: &quot;Сребреники&quot;, value: &quot;+80&quot; },
-      { label: &quot;Убито&quot;, value: &quot;3&quot; },
+      { label: &quot;Сребреники&quot;, value: &quot;+95&quot; },
+      { label: &quot;Убито&quot;, value: &quot;3 / 3&quot; },
     ]}
-    loot={[&quot;Меч железный&quot;, &quot;Зелье крови · 2&quot;]}
+    lootCards={[
+      { id: &quot;axe&quot;, name: &quot;Топор тяжёлый&quot;, meta: &quot;Оружие · +15% к урону&quot;, equipped: false },
+      { id: &quot;belt&quot;, name: &quot;Пояс верёвочный&quot;, meta: &quot;Пояс · 1 броня&quot;, equipped: true },
+    ]}
     levelUp
   /&gt;
 );</code></pre>
@@ -5847,8 +6912,56 @@ rows: { label: string; value: string; icon?: IconName | undefined; }[]</code></p
               <pre><code>const Loss = () =&gt; (
   &lt;ResultsSummary
     outcome=&quot;loss&quot;
-    rows={[{ label: &quot;Опыт&quot;, value: &quot;+30&quot; }, { label: &quot;Сребреники&quot;, value: &quot;0&quot; }]}
+    subtitle=&quot;Вылазка прервана; 10% добытого опыта и уже снятое сребро сохранились.&quot;
+    rows={[
+      { label: &quot;Опыт&quot;, value: &quot;+30&quot; },
+      { label: &quot;Сребреники&quot;, value: &quot;+25&quot; },
+      { label: &quot;Убито&quot;, value: &quot;1 / 3&quot; },
+    ]}
+    lootCards={[]}
     loot={[]}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Fled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Fled = () =&gt; (
+  &lt;ResultsSummary
+    outcome=&quot;fled&quot;
+    subtitle=&quot;Ты ушёл живым до конца цепочки: награда за пройденных врагов осталась при тебе.&quot;
+    rows={[
+      { label: &quot;Опыт&quot;, value: &quot;+45&quot; },
+      { label: &quot;Сребреники&quot;, value: &quot;+25&quot; },
+      { label: &quot;Убито&quot;, value: &quot;2 / 3&quot; },
+    ]}
+    lootCards={[{ id: &quot;dagger&quot;, name: &quot;Нож костяной&quot;, meta: &quot;Оружие · +5% к урону&quot;, equipped: false }]}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Round Cap</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RoundCap = () =&gt; (
+  &lt;ResultsSummary
+    outcome=&quot;cap&quot;
+    subtitle=&quot;Ничья по лимиту 25 раундов: силы не вернулись, награда начислена только за прошлые бои.&quot;
+    rows={[
+      { label: &quot;Опыт&quot;, value: &quot;+25&quot; },
+      { label: &quot;Сребреники&quot;, value: &quot;+15&quot; },
+      { label: &quot;Убито&quot;, value: &quot;1 / 3&quot; },
+    ]}
+    lootCards={[]}
   /&gt;
 );</code></pre>
               
@@ -5873,9 +6986,9 @@ rows: { label: string; value: string; icon?: IconName | undefined; }[]</code></p
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ShrineScreen</h2>
       <div class="badges">
-        <label for="c-35-screens-props" class="badge ok as-toggle">4 prop types</label>
-        <label for="c-35-screens-info" class="badge info as-toggle">1 info</label>
-        <label for="c-35-screens-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-40-screens-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-40-screens-info" class="badge info as-toggle">1 info</label>
+        <label for="c-40-screens-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -5888,11 +7001,11 @@ rows: { label: string; value: string; icon?: IconName | undefined; }[]</code></p
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-35-screens-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-35-screens-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-40-screens-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-40-screens-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-35-screens-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-40-screens-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5991,9 +7104,9 @@ prayers?: [string | null, string | null] = OPEN.prayers</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SkillButton</h2>
       <div class="badges">
-        <label for="c-36-components-skill-button-props" class="badge ok as-toggle">13 prop types</label>
+        <label for="c-41-components-skill-button-props" class="badge ok as-toggle">13 prop types</label>
         
-        <label for="c-36-components-skill-button-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-41-components-skill-button-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -6008,10 +7121,10 @@ until then; the name and the description live in a tooltip on hover and on focus
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-36-components-skill-button-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-41-components-skill-button-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-36-components-skill-button-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-41-components-skill-button-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6241,9 +7354,9 @@ import goldIcon from '../../assets/icons/gold.png';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Spacing</h2>
       <div class="badges">
-        <label for="c-37-foundations-spacing-err" class="badge err as-toggle">API error</label>
-        <label for="c-37-foundations-spacing-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-37-foundations-spacing-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-42-foundations-spacing-err" class="badge err as-toggle">API error</label>
+        <label for="c-42-foundations-spacing-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-42-foundations-spacing-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -6255,9 +7368,9 @@ import goldIcon from '../../assets/icons/gold.png';</code></pre>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-37-foundations-spacing-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-37-foundations-spacing-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-37-foundations-spacing-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-42-foundations-spacing-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-42-foundations-spacing-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-42-foundations-spacing-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -6420,9 +7533,9 @@ export const GridOverlay: Story = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> StatBlock</h2>
       <div class="badges">
-        <label for="c-38-patterns-stat-block-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-43-patterns-stat-block-props" class="badge ok as-toggle">5 prop types</label>
         
-        <label for="c-38-patterns-stat-block-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-43-patterns-stat-block-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -6436,10 +7549,10 @@ export const GridOverlay: Story = {
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-38-patterns-stat-block-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-43-patterns-stat-block-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-38-patterns-stat-block-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-43-patterns-stat-block-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6520,9 +7633,9 @@ import { stats, derived } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> StatRow</h2>
       <div class="badges">
-        <label for="c-39-components-stat-row-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-44-components-stat-row-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-39-components-stat-row-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-44-components-stat-row-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -6536,10 +7649,10 @@ import { stats, derived } from '../../fixtures';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-39-components-stat-row-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-44-components-stat-row-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-39-components-stat-row-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-44-components-stat-row-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6713,9 +7826,9 @@ value: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Stepper</h2>
       <div class="badges">
-        <label for="c-40-components-stepper-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-45-components-stepper-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-40-components-stepper-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-45-components-stepper-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -6729,10 +7842,10 @@ value: number</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-40-components-stepper-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-45-components-stepper-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-40-components-stepper-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-45-components-stepper-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6842,9 +7955,9 @@ sign: &quot;+&quot; | &quot;−&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Toast</h2>
       <div class="badges">
-        <label for="c-41-components-toast-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-46-components-toast-props" class="badge ok as-toggle">2 prop types</label>
         
-        <label for="c-41-components-toast-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-46-components-toast-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -6858,10 +7971,10 @@ sign: &quot;+&quot; | &quot;−&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-41-components-toast-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-46-components-toast-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-41-components-toast-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-46-components-toast-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6963,9 +8076,9 @@ tone?: &quot;info&quot; | &quot;good&quot; | &quot;bad&quot; = &quot;info&quot;<
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TopBar</h2>
       <div class="badges">
-        <label for="c-42-patterns-top-bar-props" class="badge ok as-toggle">7 prop types</label>
+        <label for="c-47-patterns-top-bar-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-42-patterns-top-bar-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-47-patterns-top-bar-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -6979,10 +8092,10 @@ tone?: &quot;info&quot; | &quot;good&quot; | &quot;bad&quot; = &quot;info&quot;<
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-42-patterns-top-bar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-47-patterns-top-bar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-42-patterns-top-bar-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-47-patterns-top-bar-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7110,9 +8223,9 @@ import { hero } from '../../fixtures';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Typography</h2>
       <div class="badges">
-        <label for="c-43-foundations-typography-err" class="badge err as-toggle">API error</label>
-        <label for="c-43-foundations-typography-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-43-foundations-typography-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-48-foundations-typography-err" class="badge err as-toggle">API error</label>
+        <label for="c-48-foundations-typography-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-48-foundations-typography-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -7124,9 +8237,9 @@ import { hero } from '../../fixtures';</code></pre>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-43-foundations-typography-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-43-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-43-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-48-foundations-typography-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-48-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-48-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

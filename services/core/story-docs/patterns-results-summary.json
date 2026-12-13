@@ -9,7 +9,7 @@
         "patterns-results-summary--win": {
           "id": "patterns-results-summary--win",
           "name": "Win",
-          "snippet": "const Win = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+80\" },\n      { label: \"Убито\", value: \"3\" },\n    ]}\n    loot={[\"Меч железный\", \"Зелье крови · 2\"]}\n  />\n);",
+          "snippet": "const Win = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    subtitle=\"Все три схватки выиграны. Начислен полный бонус локации.\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+95\" },\n      { label: \"Убито\", value: \"3 / 3\" },\n    ]}\n    lootCards={[\n      { id: \"axe\", name: \"Топор тяжёлый\", meta: \"Оружие · +15% к урону\", equipped: false },\n      { id: \"belt\", name: \"Пояс верёвочный\", meta: \"Пояс · 1 броня\", equipped: true },\n    ]}\n  />\n);",
           "template": [
             "const Win = () => (\n  <ResultsSummary",
             {
@@ -20,14 +20,20 @@
             },
             {
               "kind": "attr",
-              "arg": "rows",
-              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+80\" },\n      { label: \"Убито\", value: \"3\" },\n    ]}",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Все три схватки выиграны. Начислен полный бонус локации.\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
-              "arg": "loot",
-              "text": "\n    loot={[\"Меч железный\", \"Зелье крови · 2\"]}",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+95\" },\n      { label: \"Убито\", value: \"3 / 3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lootCards",
+              "text": "\n    lootCards={[\n      { id: \"axe\", name: \"Топор тяжёлый\", meta: \"Оружие · +15% к урону\", equipped: false },\n      { id: \"belt\", name: \"Пояс верёвочный\", meta: \"Пояс · 1 броня\", equipped: true },\n    ]}",
               "space": "\n    "
             },
             {
@@ -35,8 +41,9 @@
               "spread": true,
               "except": [
                 "outcome",
+                "subtitle",
                 "rows",
-                "loot"
+                "lootCards"
               ],
               "separator": "\n    ",
               "text": "",
@@ -48,7 +55,7 @@
         "patterns-results-summary--level-up": {
           "id": "patterns-results-summary--level-up",
           "name": "Level Up",
-          "snippet": "const LevelUp = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+80\" },\n      { label: \"Убито\", value: \"3\" },\n    ]}\n    loot={[\"Меч железный\", \"Зелье крови · 2\"]}\n    levelUp\n  />\n);",
+          "snippet": "const LevelUp = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    subtitle=\"Все три схватки выиграны. Начислен полный бонус локации.\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+95\" },\n      { label: \"Убито\", value: \"3 / 3\" },\n    ]}\n    lootCards={[\n      { id: \"axe\", name: \"Топор тяжёлый\", meta: \"Оружие · +15% к урону\", equipped: false },\n      { id: \"belt\", name: \"Пояс верёвочный\", meta: \"Пояс · 1 броня\", equipped: true },\n    ]}\n    levelUp\n  />\n);",
           "template": [
             "const LevelUp = () => (\n  <ResultsSummary",
             {
@@ -59,14 +66,20 @@
             },
             {
               "kind": "attr",
-              "arg": "rows",
-              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+80\" },\n      { label: \"Убито\", value: \"3\" },\n    ]}",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Все три схватки выиграны. Начислен полный бонус локации.\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
-              "arg": "loot",
-              "text": "\n    loot={[\"Меч железный\", \"Зелье крови · 2\"]}",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+95\" },\n      { label: \"Убито\", value: \"3 / 3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lootCards",
+              "text": "\n    lootCards={[\n      { id: \"axe\", name: \"Топор тяжёлый\", meta: \"Оружие · +15% к урону\", equipped: false },\n      { id: \"belt\", name: \"Пояс верёвочный\", meta: \"Пояс · 1 броня\", equipped: true },\n    ]}",
               "space": "\n    "
             },
             {
@@ -80,8 +93,9 @@
               "spread": true,
               "except": [
                 "outcome",
+                "subtitle",
                 "rows",
-                "loot",
+                "lootCards",
                 "levelUp"
               ],
               "separator": "\n    ",
@@ -94,7 +108,7 @@
         "patterns-results-summary--loss": {
           "id": "patterns-results-summary--loss",
           "name": "Loss",
-          "snippet": "const Loss = () => (\n  <ResultsSummary\n    outcome=\"loss\"\n    rows={[{ label: \"Опыт\", value: \"+30\" }, { label: \"Сребреники\", value: \"0\" }]}\n    loot={[]}\n  />\n);",
+          "snippet": "const Loss = () => (\n  <ResultsSummary\n    outcome=\"loss\"\n    subtitle=\"Вылазка прервана; 10% добытого опыта и уже снятое сребро сохранились.\"\n    rows={[\n      { label: \"Опыт\", value: \"+30\" },\n      { label: \"Сребреники\", value: \"+25\" },\n      { label: \"Убито\", value: \"1 / 3\" },\n    ]}\n    lootCards={[]}\n    loot={[]}\n  />\n);",
           "template": [
             "const Loss = () => (\n  <ResultsSummary",
             {
@@ -105,8 +119,20 @@
             },
             {
               "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Вылазка прервана; 10% добытого опыта и уже снятое сребро сохранились.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
               "arg": "rows",
-              "text": "\n    rows={[{ label: \"Опыт\", value: \"+30\" }, { label: \"Сребреники\", value: \"0\" }]}",
+              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+30\" },\n      { label: \"Сребреники\", value: \"+25\" },\n      { label: \"Убито\", value: \"1 / 3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lootCards",
+              "text": "\n    lootCards={[]}",
               "space": "\n    "
             },
             {
@@ -120,8 +146,102 @@
               "spread": true,
               "except": [
                 "outcome",
+                "subtitle",
                 "rows",
+                "lootCards",
                 "loot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-results-summary--fled": {
+          "id": "patterns-results-summary--fled",
+          "name": "Fled",
+          "snippet": "const Fled = () => (\n  <ResultsSummary\n    outcome=\"fled\"\n    subtitle=\"Ты ушёл живым до конца цепочки: награда за пройденных врагов осталась при тебе.\"\n    rows={[\n      { label: \"Опыт\", value: \"+45\" },\n      { label: \"Сребреники\", value: \"+25\" },\n      { label: \"Убито\", value: \"2 / 3\" },\n    ]}\n    lootCards={[{ id: \"dagger\", name: \"Нож костяной\", meta: \"Оружие · +5% к урону\", equipped: false }]}\n  />\n);",
+          "template": [
+            "const Fled = () => (\n  <ResultsSummary",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": "\n    outcome=\"fled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Ты ушёл живым до конца цепочки: награда за пройденных врагов осталась при тебе.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+45\" },\n      { label: \"Сребреники\", value: \"+25\" },\n      { label: \"Убито\", value: \"2 / 3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lootCards",
+              "text": "\n    lootCards={[{ id: \"dagger\", name: \"Нож костяной\", meta: \"Оружие · +5% к урону\", equipped: false }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "subtitle",
+                "rows",
+                "lootCards"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-results-summary--round-cap": {
+          "id": "patterns-results-summary--round-cap",
+          "name": "Round Cap",
+          "snippet": "const RoundCap = () => (\n  <ResultsSummary\n    outcome=\"cap\"\n    subtitle=\"Ничья по лимиту 25 раундов: силы не вернулись, награда начислена только за прошлые бои.\"\n    rows={[\n      { label: \"Опыт\", value: \"+25\" },\n      { label: \"Сребреники\", value: \"+15\" },\n      { label: \"Убито\", value: \"1 / 3\" },\n    ]}\n    lootCards={[]}\n  />\n);",
+          "template": [
+            "const RoundCap = () => (\n  <ResultsSummary",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": "\n    outcome=\"cap\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Ничья по лимиту 25 раундов: силы не вернулись, награда начислена только за прошлые бои.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+25\" },\n      { label: \"Сребреники\", value: \"+15\" },\n      { label: \"Убито\", value: \"1 / 3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lootCards",
+              "text": "\n    lootCards={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "subtitle",
+                "rows",
+                "lootCards"
               ],
               "separator": "\n    ",
               "text": "",

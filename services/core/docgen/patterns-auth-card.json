@@ -1,0 +1,350 @@
+{
+  "components": {
+    "patterns-auth-card": {
+      "id": "patterns-auth-card",
+      "path": "./src/patterns/auth-card/auth-card.stories.tsx",
+      "name": "AuthCard",
+      "description": "Entry and registration card mirrored from `prototype/screens/auth.html`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AuthCard",
+        "exportName": "AuthCard",
+        "filePath": "src/patterns/auth-card/auth-card.tsx",
+        "props": {
+          "mode": {
+            "name": "mode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"login\" | \"register\"",
+              "value": [
+                {
+                  "value": "\"login\""
+                },
+                {
+                  "value": "\"register\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"login\""
+            },
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          },
+          "nickname": {
+            "name": "nickname",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"\""
+            },
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          },
+          "password": {
+            "name": "password",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"\""
+            },
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          },
+          "passwordRepeat": {
+            "name": "passwordRepeat",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"\""
+            },
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          },
+          "pending": {
+            "name": "pending",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          },
+          "onModeChange": {
+            "name": "onModeChange",
+            "required": false,
+            "type": {
+              "name": "(mode: AuthMode) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          },
+          "onSubmit": {
+            "name": "onSubmit",
+            "required": false,
+            "type": {
+              "name": "(payload: { mode: AuthMode; nickname: string; password: string; passwordRepeat: string; }) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          },
+          "onDemoSkip": {
+            "name": "onDemoSkip",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AuthCardProps",
+              "fileName": "src/patterns/auth-card/auth-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/auth-card/auth-card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"login\" | \"register\"",
+            "name": "enum",
+            "value": [
+              "login",
+              "register"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"login\" | \"register\""
+            },
+            "defaultValue": {
+              "summary": "\"login\""
+            }
+          }
+        },
+        "nickname": {
+          "name": "nickname",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            }
+          }
+        },
+        "password": {
+          "name": "password",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            }
+          }
+        },
+        "passwordRepeat": {
+          "name": "passwordRepeat",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "pending": {
+          "name": "pending",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onModeChange": {
+          "name": "onModeChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(mode: AuthMode) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(mode: AuthMode) => void"
+            }
+          }
+        },
+        "onSubmit": {
+          "name": "onSubmit",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(payload: { mode: AuthMode; nickname: string; password: string; passwordRepeat: string; }) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(payload: { mode: AuthMode; nickname: string; password: string; passwordRepeat: string; }) => void"
+            }
+          }
+        },
+        "onDemoSkip": {
+          "name": "onDemoSkip",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

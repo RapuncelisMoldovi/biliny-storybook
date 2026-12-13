@@ -1,0 +1,256 @@
+{
+  "components": {
+    "patterns-expedition-briefing": {
+      "id": "patterns-expedition-briefing",
+      "name": "ExpeditionBriefing",
+      "path": "./src/patterns/expedition-briefing/expedition-briefing.stories.tsx",
+      "import": "import { ExpeditionBriefing } from './expedition-briefing';\nimport vesImg from '../../assets/locations/ves.png';\nimport kurganImg from '../../assets/locations/kurgan.png';",
+      "stories": {
+        "patterns-expedition-briefing--ready": {
+          "id": "patterns-expedition-briefing--ready",
+          "name": "Ready",
+          "snippet": "const Ready = () => (\n  <ExpeditionBriefing\n    locationName=\"Заброшенная весь\"\n    levelBand=\"Локация · ур. 1–3\"\n    description=\"Три боя подряд без выхода. После 1-го и 2-го боя — привал (+15% ХП и +10 Духа).\"\n    art={vesImg}\n    fights={[\n      {\n        id: \"upyr\",\n        name: \"Упырь\",\n        role: \"обычный\" as const,\n        hp: 120,\n        damage: 6.7,\n        damageType: \"физический\",\n        habits: [\"Укус\", \"Укус\", \"Вцепиться (кровь)\"],\n      },\n      {\n        id: \"pes\",\n        name: \"Голодный пёс\",\n        role: \"обычный\" as const,\n        hp: 101,\n        damage: 5.8,\n        damageType: \"физический\",\n        habits: [\"Укус\", \"Рывок (220%, быстр.)\", \"Укус\"],\n      },\n      {\n        id: \"vedma\",\n        name: \"Ведьма-знахарка\",\n        role: \"элита\" as const,\n        hp: 136,\n        damage: 13.8,\n        damageType: \"магия\",\n        habits: [\"Порча\", \"Отвар (+15% ХП)\", \"Огонь (160%)\"],\n      },\n    ]}\n    entryCost={5}\n    forces={{ value: 14, max: 20 }}\n    bonusLabel=\"+30 XP · +40 ср\"\n    potionsCount={3}\n  />\n);",
+          "template": [
+            "const Ready = () => (\n  <ExpeditionBriefing",
+            {
+              "kind": "attr",
+              "arg": "locationName",
+              "text": "\n    locationName=\"Заброшенная весь\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "levelBand",
+              "text": "\n    levelBand=\"Локация · ур. 1–3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Три боя подряд без выхода. После 1-го и 2-го боя — привал (+15% ХП и +10 Духа).\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={vesImg}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fights",
+              "text": "\n    fights={[\n      {\n        id: \"upyr\",\n        name: \"Упырь\",\n        role: \"обычный\" as const,\n        hp: 120,\n        damage: 6.7,\n        damageType: \"физический\",\n        habits: [\"Укус\", \"Укус\", \"Вцепиться (кровь)\"],\n      },\n      {\n        id: \"pes\",\n        name: \"Голодный пёс\",\n        role: \"обычный\" as const,\n        hp: 101,\n        damage: 5.8,\n        damageType: \"физический\",\n        habits: [\"Укус\", \"Рывок (220%, быстр.)\", \"Укус\"],\n      },\n      {\n        id: \"vedma\",\n        name: \"Ведьма-знахарка\",\n        role: \"элита\" as const,\n        hp: 136,\n        damage: 13.8,\n        damageType: \"магия\",\n        habits: [\"Порча\", \"Отвар (+15% ХП)\", \"Огонь (160%)\"],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "entryCost",
+              "text": "\n    entryCost={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "forces",
+              "text": "\n    forces={{ value: 14, max: 20 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bonusLabel",
+              "text": "\n    bonusLabel=\"+30 XP · +40 ср\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "potionsCount",
+              "text": "\n    potionsCount={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locationName",
+                "levelBand",
+                "description",
+                "art",
+                "fights",
+                "entryCost",
+                "forces",
+                "bonusLabel",
+                "potionsCount"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-expedition-briefing--low-forces": {
+          "id": "patterns-expedition-briefing--low-forces",
+          "name": "Low Forces",
+          "snippet": "const LowForces = () => (\n  <ExpeditionBriefing\n    locationName=\"Заброшенная весь\"\n    levelBand=\"Локация · ур. 1–3\"\n    description=\"Три боя подряд без выхода. После 1-го и 2-го боя — привал (+15% ХП и +10 Духа).\"\n    art={vesImg}\n    fights={[\n      {\n        id: \"upyr\",\n        name: \"Упырь\",\n        role: \"обычный\" as const,\n        hp: 120,\n        damage: 6.7,\n        damageType: \"физический\",\n        habits: [\"Укус\", \"Укус\", \"Вцепиться (кровь)\"],\n      },\n      {\n        id: \"pes\",\n        name: \"Голодный пёс\",\n        role: \"обычный\" as const,\n        hp: 101,\n        damage: 5.8,\n        damageType: \"физический\",\n        habits: [\"Укус\", \"Рывок (220%, быстр.)\", \"Укус\"],\n      },\n      {\n        id: \"vedma\",\n        name: \"Ведьма-знахарка\",\n        role: \"элита\" as const,\n        hp: 136,\n        damage: 13.8,\n        damageType: \"магия\",\n        habits: [\"Порча\", \"Отвар (+15% ХП)\", \"Огонь (160%)\"],\n      },\n    ]}\n    entryCost={5}\n    forces={{ value: 3, max: 20 }}\n    bonusLabel=\"+30 XP · +40 ср\"\n    potionsCount={3}\n  />\n);",
+          "template": [
+            "const LowForces = () => (\n  <ExpeditionBriefing",
+            {
+              "kind": "attr",
+              "arg": "locationName",
+              "text": "\n    locationName=\"Заброшенная весь\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "levelBand",
+              "text": "\n    levelBand=\"Локация · ур. 1–3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Три боя подряд без выхода. После 1-го и 2-го боя — привал (+15% ХП и +10 Духа).\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={vesImg}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fights",
+              "text": "\n    fights={[\n      {\n        id: \"upyr\",\n        name: \"Упырь\",\n        role: \"обычный\" as const,\n        hp: 120,\n        damage: 6.7,\n        damageType: \"физический\",\n        habits: [\"Укус\", \"Укус\", \"Вцепиться (кровь)\"],\n      },\n      {\n        id: \"pes\",\n        name: \"Голодный пёс\",\n        role: \"обычный\" as const,\n        hp: 101,\n        damage: 5.8,\n        damageType: \"физический\",\n        habits: [\"Укус\", \"Рывок (220%, быстр.)\", \"Укус\"],\n      },\n      {\n        id: \"vedma\",\n        name: \"Ведьма-знахарка\",\n        role: \"элита\" as const,\n        hp: 136,\n        damage: 13.8,\n        damageType: \"магия\",\n        habits: [\"Порча\", \"Отвар (+15% ХП)\", \"Огонь (160%)\"],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "entryCost",
+              "text": "\n    entryCost={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "forces",
+              "text": "\n    forces={{ value: 3, max: 20 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bonusLabel",
+              "text": "\n    bonusLabel=\"+30 XP · +40 ср\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "potionsCount",
+              "text": "\n    potionsCount={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locationName",
+                "levelBand",
+                "description",
+                "art",
+                "fights",
+                "entryCost",
+                "forces",
+                "bonusLabel",
+                "potionsCount"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-expedition-briefing--boss-location": {
+          "id": "patterns-expedition-briefing--boss-location",
+          "name": "Boss Location",
+          "snippet": "const BossLocation = () => (\n  <ExpeditionBriefing\n    locationName=\"Княжий курган\"\n    levelBand=\"Локация · ур. 7–10\"\n    description=\"Последняя вылазка Заречья: древняя дружина и Князь Нави у погребального костра.\"\n    art={kurganImg}\n    fights={[\n      {\n        id: \"vityaz\",\n        name: \"Костяной витязь\",\n        role: \"обычный\",\n        hp: 136,\n        damage: 14.4,\n        damageType: \"физический\",\n        habits: [\"Тяжёлый удар (150%)\", \"Стойка (−50% физ.)\"],\n      },\n      {\n        id: \"navya\",\n        name: \"Навья\",\n        role: \"обычный\",\n        hp: 153,\n        damage: 21.2,\n        damageType: \"магия\",\n        habits: [\"Порча\", \"Взмах (160%)\", \"Растворение\"],\n      },\n      {\n        id: \"knyaz\",\n        name: \"Князь Нави\",\n        role: \"босс\",\n        hp: 327,\n        damage: 11.9,\n        damageType: \"магия\",\n        habits: [\"Рёв (Страх)\", \"Удар тьмы (180%)\", \"Вихрь (2×90%)\"],\n      },\n    ]}\n    entryCost={5}\n    forces={{ value: 14, max: 20 }}\n    bonusLabel=\"+90 XP · +120 ср\"\n    potionsCount={3}\n  />\n);",
+          "template": [
+            "const BossLocation = () => (\n  <ExpeditionBriefing",
+            {
+              "kind": "attr",
+              "arg": "locationName",
+              "text": "\n    locationName=\"Княжий курган\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "levelBand",
+              "text": "\n    levelBand=\"Локация · ур. 7–10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Последняя вылазка Заречья: древняя дружина и Князь Нави у погребального костра.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={kurganImg}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fights",
+              "text": "\n    fights={[\n      {\n        id: \"vityaz\",\n        name: \"Костяной витязь\",\n        role: \"обычный\",\n        hp: 136,\n        damage: 14.4,\n        damageType: \"физический\",\n        habits: [\"Тяжёлый удар (150%)\", \"Стойка (−50% физ.)\"],\n      },\n      {\n        id: \"navya\",\n        name: \"Навья\",\n        role: \"обычный\",\n        hp: 153,\n        damage: 21.2,\n        damageType: \"магия\",\n        habits: [\"Порча\", \"Взмах (160%)\", \"Растворение\"],\n      },\n      {\n        id: \"knyaz\",\n        name: \"Князь Нави\",\n        role: \"босс\",\n        hp: 327,\n        damage: 11.9,\n        damageType: \"магия\",\n        habits: [\"Рёв (Страх)\", \"Удар тьмы (180%)\", \"Вихрь (2×90%)\"],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "entryCost",
+              "text": "\n    entryCost={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "forces",
+              "text": "\n    forces={{ value: 14, max: 20 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bonusLabel",
+              "text": "\n    bonusLabel=\"+90 XP · +120 ср\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "potionsCount",
+              "text": "\n    potionsCount={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "locationName",
+                "levelBand",
+                "description",
+                "art",
+                "fights",
+                "entryCost",
+                "forces",
+                "bonusLabel",
+                "potionsCount"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

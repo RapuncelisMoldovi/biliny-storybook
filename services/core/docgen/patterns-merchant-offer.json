@@ -4,7 +4,7 @@
       "id": "patterns-merchant-offer",
       "path": "./src/patterns/merchant-offer/merchant-offer.stories.tsx",
       "name": "MerchantOffer",
-      "description": "One row of the merchant's stock. The row's border carries the rarity colour.",
+      "description": "One row of the merchant's stock or bag sale. The row's border carries the rarity colour.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "MerchantOffer",
@@ -129,8 +129,78 @@
               }
             ]
           },
+          "mode": {
+            "name": "mode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"buy\" | \"sell\"",
+              "value": [
+                {
+                  "value": "\"buy\""
+                },
+                {
+                  "value": "\"sell\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"buy\""
+            },
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          },
+          "bagFull": {
+            "name": "bagFull",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          },
           "onBuy": {
             "name": "onBuy",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MerchantOfferProps",
+              "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/merchant-offer/merchant-offer.tsx"
+              }
+            ]
+          },
+          "onSell": {
+            "name": "onSell",
             "required": false,
             "type": {
               "name": "() => void"
@@ -228,8 +298,59 @@
             }
           }
         },
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"buy\" | \"sell\"",
+            "name": "enum",
+            "value": [
+              "buy",
+              "sell"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"buy\" | \"sell\""
+            },
+            "defaultValue": {
+              "summary": "\"buy\""
+            }
+          }
+        },
+        "bagFull": {
+          "name": "bagFull",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
         "onBuy": {
           "name": "onBuy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSell": {
+          "name": "onSell",
           "description": "",
           "type": {
             "required": false,

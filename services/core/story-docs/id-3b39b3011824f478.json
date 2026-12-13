@@ -1,0 +1,144 @@
+{
+  "components": {
+    "screens-острог": {
+      "id": "screens-острог",
+      "name": "OstrogScreen",
+      "path": "./src/screens/ostrog/ostrog-screen.stories.tsx",
+      "import": "import { OstrogScreen } from './ostrog-screen';",
+      "stories": {
+        "screens-острог--night-watch": {
+          "id": "screens-острог--night-watch",
+          "name": "Night Watch",
+          "snippet": "const NightWatch = () => <OstrogScreen />;",
+          "template": [
+            "const NightWatch = () => <OstrogScreen",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-острог--golden-hour": {
+          "id": "screens-острог--golden-hour",
+          "name": "Golden Hour",
+          "snippet": "const GoldenHour = () => <OstrogScreen mood=\"day\" />;",
+          "template": [
+            "const GoldenHour = () => <OstrogScreen",
+            {
+              "kind": "attr",
+              "arg": "mood",
+              "text": " mood=\"day\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mood"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-острог--wounded-at-healer": {
+          "id": "screens-острог--wounded-at-healer",
+          "name": "Wounded At Healer",
+          "snippet": "const WoundedAtHealer = () => (\n  <OstrogScreen\n    selectedPlace=\"healer\"\n    hp={{ value: 68, max: 140 }}\n    sp={{ value: 12, max: 30 }}\n  />\n);",
+          "template": [
+            "const WoundedAtHealer = () => (\n  <OstrogScreen",
+            {
+              "kind": "attr",
+              "arg": "selectedPlace",
+              "text": "\n    selectedPlace=\"healer\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hp",
+              "text": "\n    hp={{ value: 68, max: 140 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sp",
+              "text": "\n    sp={{ value: 12, max: 30 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "selectedPlace",
+                "hp",
+                "sp"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "screens-острог--priest-selected": {
+          "id": "screens-острог--priest-selected",
+          "name": "Priest Selected",
+          "snippet": "const PriestSelected = () => <OstrogScreen selectedPlace=\"priest\" />;",
+          "template": [
+            "const PriestSelected = () => <OstrogScreen",
+            {
+              "kind": "attr",
+              "arg": "selectedPlace",
+              "text": " selectedPlace=\"priest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "selectedPlace"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-острог--later-place-voevoda": {
+          "id": "screens-острог--later-place-voevoda",
+          "name": "Later Place Voevoda",
+          "snippet": "const LaterPlaceVoevoda = () => <OstrogScreen selectedPlace=\"voevoda\" />;",
+          "template": [
+            "const LaterPlaceVoevoda = () => <OstrogScreen",
+            {
+              "kind": "attr",
+              "arg": "selectedPlace",
+              "text": " selectedPlace=\"voevoda\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "selectedPlace"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

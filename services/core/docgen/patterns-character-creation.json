@@ -1,0 +1,317 @@
+{
+  "components": {
+    "patterns-character-creation": {
+      "id": "patterns-character-creation",
+      "path": "./src/patterns/character-create/character-create.stories.tsx",
+      "name": "CharacterCreate",
+      "description": "Character creation pattern mirrored from `prototype/screens/create.html`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CharacterCreate",
+        "exportName": "CharacterCreate",
+        "filePath": "src/patterns/character-create/character-create.tsx",
+        "props": {
+          "classes": {
+            "name": "classes",
+            "required": true,
+            "type": {
+              "name": "CreateClassOption[]",
+              "element": {
+                "name": "CreateClassOption"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterCreateProps",
+              "fileName": "src/patterns/character-create/character-create.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/character-create/character-create.tsx"
+              }
+            ]
+          },
+          "gods": {
+            "name": "gods",
+            "required": true,
+            "type": {
+              "name": "CreateGodOption[]",
+              "element": {
+                "name": "CreateGodOption"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterCreateProps",
+              "fileName": "src/patterns/character-create/character-create.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/character-create/character-create.tsx"
+              }
+            ]
+          },
+          "initialClassId": {
+            "name": "initialClassId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterCreateProps",
+              "fileName": "src/patterns/character-create/character-create.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/character-create/character-create.tsx"
+              }
+            ]
+          },
+          "initialGender": {
+            "name": "initialGender",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"m\" | \"f\"",
+              "value": [
+                {
+                  "value": "\"m\""
+                },
+                {
+                  "value": "\"f\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"m\""
+            },
+            "parent": {
+              "name": "CharacterCreateProps",
+              "fileName": "src/patterns/character-create/character-create.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/character-create/character-create.tsx"
+              }
+            ]
+          },
+          "initialGodId": {
+            "name": "initialGodId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterCreateProps",
+              "fileName": "src/patterns/character-create/character-create.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/character-create/character-create.tsx"
+              }
+            ]
+          },
+          "initialName": {
+            "name": "initialName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"Ведагор\""
+            },
+            "parent": {
+              "name": "CharacterCreateProps",
+              "fileName": "src/patterns/character-create/character-create.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/character-create/character-create.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterCreateProps",
+              "fileName": "src/patterns/character-create/character-create.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/character-create/character-create.tsx"
+              }
+            ]
+          },
+          "onSubmit": {
+            "name": "onSubmit",
+            "required": false,
+            "type": {
+              "name": "(payload: { classId: string; gender: CharacterGender; godId: string; name: string; }) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterCreateProps",
+              "fileName": "src/patterns/character-create/character-create.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/character-create/character-create.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "classes": {
+          "name": "classes",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CreateClassOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CreateClassOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CreateClassOption[]"
+            }
+          }
+        },
+        "gods": {
+          "name": "gods",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CreateGodOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CreateGodOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CreateGodOption[]"
+            }
+          }
+        },
+        "initialClassId": {
+          "name": "initialClassId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "initialGender": {
+          "name": "initialGender",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"m\" | \"f\"",
+            "name": "enum",
+            "value": [
+              "m",
+              "f"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"m\" | \"f\""
+            },
+            "defaultValue": {
+              "summary": "\"m\""
+            }
+          }
+        },
+        "initialGodId": {
+          "name": "initialGodId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "initialName": {
+          "name": "initialName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Ведагор\""
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSubmit": {
+          "name": "onSubmit",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(payload: { classId: string; gender: CharacterGender; godId: string; name: string; }) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(payload: { classId: string; gender: CharacterGender; godId: string; name: string; }) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}
