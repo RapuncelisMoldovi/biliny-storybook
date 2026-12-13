@@ -26,13 +26,13 @@ npm run build-storybook
 
 | Area | Count | Where |
 |---|---|---|
-| Foundations | 7 pages | `src/foundations` |
-| Primitives | 22 components | `src/components/*` |
+| Foundations | 8 pages | `src/foundations` |
+| Primitives | 24 components | `src/components/*` |
 | Patterns | 13 compositions | `src/patterns/*` |
-| Stories | 131 | co-located with their component |
+| Screens | 1 screen (Капище) | `src/screens/shrine` |
+| Stories | 141 stories (38 entries) | co-located with their component, pattern or screen |
 
-The gallery is components and patterns only. Working screens live in the game repository's `mockups/`
-and client; no screen copy is kept here.
+The gallery focuses on components and patterns, plus the Капище (`shrine`) screen mirrored from the prototype. Working screens live in the game repository's `prototype/` and `mockups/`.
 
 ## Architecture
 

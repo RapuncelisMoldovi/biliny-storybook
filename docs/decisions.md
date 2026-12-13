@@ -11,7 +11,7 @@
 | 2026-12-10 | The gallery is components and patterns only | Working screens are a game-repo artifact; keeping a React copy in Storybook duplicated the mockups and drifted from them. Screens stay in the game's `mockups/` and client |
 | 2026-12-09 | No Chromatic token | Visual regression runs as a documented manual screenshot pass until a token exists; CI never pretends to run it |
 | 2026-12-09 | No icon package | Twelve glyphs cover the current screens; a real icon set is a later pass |
-| 2026-12-09 | Rarity is the frame colour, not a badge inside the frame | Owner decision: the six tiers read from the border colour of the slot, bag cell, item card and merchant row. The tier name stays in the accessible name and the tooltip. The game mockups and `docs/ui/design-system.md` still describe shape badges and need the same change |
+| 2026-12-09 | Rarity is the frame colour, not a badge inside the frame | Owner decision: the six tiers read from the border colour of the slot, bag cell, item card and merchant row. The tier name stays in the accessible name and the tooltip. `docs/ui/design-system.md` is aligned with the prototype (2 px frame + diamond pip); only the archived mockups keep shape badges |
 | 2026-12-09 | Divine equipment shimmers in pure CSS | The prototype divine frame keeps the warm glow and adds three sparks on a 6 s loop. No colour sweep. Reduced motion leaves the glow |
 | 2026-12-10 | The clickable prototype is the design base | Components and states in this gallery are taken from `prototype/` in the game repo. The gallery does not lead the look |
 | 2026-12-09 | Painted gold, silver and heart icons | Superseded 2026-12-10. The painted heart is not used. Gold and silver are the purse coins in the prototype header |
