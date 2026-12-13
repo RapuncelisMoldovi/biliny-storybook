@@ -32,7 +32,7 @@ const meta = {
     docs: {
       description: {
         component:
-          "44 px bag cell from the prototype, 8 px gutter, 14 columns. A filled cell carries a 2 px rarity frame, " +
+          "44 px bag cell from the prototype, 8 px gutter, 10 columns. A filled cell carries a 2 px rarity frame, " +
           "a diamond pip and a 32 px item image. Recommended pulses and adds «рекомендуется» to the accessible name.",
       },
     },
@@ -73,8 +73,8 @@ export const Rarities: Story = {
 
 export const Grid: Story = {
   render: () => (
-    <div style={{ display: "grid", gridTemplateColumns: "repeat(14, 44px)", gap: 8 }}>
-      {Array.from({ length: 42 }, (_, index) => (
+    <div style={{ display: "grid", gridTemplateColumns: "repeat(10, 44px)", gap: 8 }}>
+      {Array.from({ length: 50 }, (_, index) => (
         <BagCell key={index} label={`Ячейка ${index + 1}`} />
       ))}
     </div>
@@ -83,8 +83,8 @@ export const Grid: Story = {
 
 export const Sparse: Story = {
   render: () => (
-    <div style={{ display: "grid", gridTemplateColumns: "repeat(14, 44px)", gap: 8 }}>
-      {Array.from({ length: 42 }, (_, index) => {
+    <div style={{ display: "grid", gridTemplateColumns: "repeat(10, 44px)", gap: 8 }}>
+      {Array.from({ length: 50 }, (_, index) => {
         const item = ITEMS[index];
         return item ? (
           <BagCell key={index} label={item.name} filled rarity={item.rarity} art={item.art} />

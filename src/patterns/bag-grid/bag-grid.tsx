@@ -28,9 +28,9 @@ const FILTERS = [
   { id: "use", label: "Расходники" },
 ];
 
-const CELLS = 42;
+const CELLS = 50;
 
-/** 42 cells, 14 per row, 44 px with an 8 px gutter, and the category filters above. */
+/** 50 cells, the base bag size: ten per row, 44 px with an 8 px gutter, and the category filters above. */
 export function BagGrid({ items, filter = "all", recommendedName, onFilter }: BagGridProps) {
   const visible = filter === "all" ? items : items.filter((item) => item.category === filter);
 

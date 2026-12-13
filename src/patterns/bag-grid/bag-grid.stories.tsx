@@ -10,7 +10,7 @@ const meta = {
     docs: {
       description: {
         component:
-          "The 42-cell bag with its category filters. A filter hides cells rather than reordering them; the count tells " +
+          "The 50-cell bag with its category filters. A filter hides cells rather than reordering them; the count tells " +
           "the player whether a filter is worth pressing. The hero sheet passes the recommended item's name and the grid " +
           "puts the gold ring on that cell without opening a card.",
       },
@@ -18,7 +18,7 @@ const meta = {
   },
   decorators: [
     (Story) => (
-      <div style={{ width: 720 }}>
+      <div style={{ width: 512 }}>
         <Story />
       </div>
     ),
