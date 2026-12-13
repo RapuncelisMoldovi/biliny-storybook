@@ -1,0 +1,71 @@
+{
+  "components": {
+    "components-map-route": {
+      "id": "components-map-route",
+      "name": "MapRoute",
+      "path": "./src/components/map-route/map-route.stories.tsx",
+      "import": "import { MapRoute } from './map-route';",
+      "stories": {
+        "components-map-route--open": {
+          "id": "components-map-route--open",
+          "name": "Open",
+          "snippet": "const Open = () => <MapRoute tone=\"open\" />;",
+          "template": [
+            "const Open = () => <MapRoute",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"open\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-map-route--closed": {
+          "id": "components-map-route--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => <MapRoute tone=\"closed\" />;",
+          "template": [
+            "const Closed = () => <MapRoute",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"closed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-map-route--both": {
+          "id": "components-map-route--both",
+          "name": "Both",
+          "snippet": "const Both = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"center\", gap: 24 }}>\n    <MapRoute tone=\"open\" />\n    <MapRoute tone=\"closed\" />\n  </div>\n);",
+          "template": [
+            "const Both = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"center\", gap: 24 }}>\n    <MapRoute tone=\"open\" />\n    <MapRoute tone=\"closed\" />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

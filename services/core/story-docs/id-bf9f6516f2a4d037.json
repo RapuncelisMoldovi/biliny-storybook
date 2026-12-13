@@ -1,0 +1,94 @@
+{
+  "components": {
+    "screens-капище": {
+      "id": "screens-капище",
+      "name": "ShrineScreen",
+      "path": "./src/screens/shrine/shrine-screen.stories.tsx",
+      "import": "import { ShrineScreen } from './shrine-screen';",
+      "stories": {
+        "screens-капище--both-patrons": {
+          "id": "screens-капище--both-patrons",
+          "name": "Both Patrons",
+          "snippet": "const BothPatrons = () => <ShrineScreen />;",
+          "template": [
+            "const BothPatrons = () => <ShrineScreen",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "screens-капище--second-seat-locked": {
+          "id": "screens-капище--second-seat-locked",
+          "name": "Second Seat Locked",
+          "snippet": "const SecondSeatLocked = () => (\n  <ShrineScreen\n    level={4}\n    patrons={[\"perun\", null]}\n    prayers={[\"perun-strike\", null]}\n  />\n);",
+          "template": [
+            "const SecondSeatLocked = () => (\n  <ShrineScreen",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "patrons",
+              "text": "\n    patrons={[\"perun\", null]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "prayers",
+              "text": "\n    prayers={[\"perun-strike\", null]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "patrons",
+                "prayers"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "screens-капище--no-gold": {
+          "id": "screens-капище--no-gold",
+          "name": "No Gold",
+          "snippet": "const NoGold = () => <ShrineScreen gold={0} />;",
+          "template": [
+            "const NoGold = () => <ShrineScreen",
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": " gold={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "gold"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

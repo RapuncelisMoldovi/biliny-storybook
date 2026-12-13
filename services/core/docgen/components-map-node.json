@@ -88,6 +88,48 @@
               }
             ]
           },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The chosen pin. Independent of `state`, so the hero's current point can also be selected.\n`state=\"selected\"` already marks the pin.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          },
+          "raised": {
+            "name": "raised",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Paints the raised hover, for the story where the pointer is not on the pin.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          },
           "glyph": {
             "name": "glyph",
             "required": false,
@@ -159,6 +201,38 @@
             },
             "defaultValue": {
               "summary": "\"idle\""
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "The chosen pin. Independent of `state`, so the hero's current point can also be selected.\n`state=\"selected\"` already marks the pin.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "raised": {
+          "name": "raised",
+          "description": "Paints the raised hover, for the story where the pointer is not on the pin.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
             }
           }
         },

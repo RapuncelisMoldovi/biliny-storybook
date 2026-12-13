@@ -4,7 +4,7 @@
       "id": "components-rarity-frame",
       "path": "./src/components/rarity/rarity.stories.tsx",
       "name": "RarityFrame",
-      "description": "Rarity lives in the frame colour and the diamond pip, as on the forged prototype.\nDivine is a warm inset glow, not a travelling light.",
+      "description": "Rarity lives in the frame colour and the diamond pip, as on the forged prototype.\nDivine keeps the warm inset glow. Three sparks blink on a 6 s loop.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "RarityFrame",

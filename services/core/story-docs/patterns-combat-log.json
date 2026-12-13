@@ -9,7 +9,7 @@
         "patterns-combat-log--default": {
           "id": "patterns-combat-log--default",
           "name": "Default",
-          "snippet": "const Default = () => (\n  <CombatLog\n    lines={logLines}\n    advice=\"После Вцепиться враг отдыхает раунд — бей уязвимым умением.\"\n  />\n);",
+          "snippet": "const Default = () => (\n  <CombatLog\n    lines={logLines}\n    advice=\"Упырь готовит «Укус». Выбери «Выпад» для пробития брони, «Пряжу» Мокоши или «Зелье».\"\n  />\n);",
           "template": [
             "const Default = () => (\n  <CombatLog",
             {
@@ -21,7 +21,7 @@
             {
               "kind": "attr",
               "arg": "advice",
-              "text": "\n    advice=\"После Вцепиться враг отдыхает раунд — бей уязвимым умением.\"",
+              "text": "\n    advice=\"Упырь готовит «Укус». Выбери «Выпад» для пробития брони, «Пряжу» Мокоши или «Зелье».\"",
               "space": "\n    "
             },
             {
@@ -41,7 +41,7 @@
         "patterns-combat-log--empty": {
           "id": "patterns-combat-log--empty",
           "name": "Empty",
-          "snippet": "const Empty = () => (\n  <CombatLog\n    lines={[]}\n    advice=\"После Вцепиться враг отдыхает раунд — бей уязвимым умением.\"\n  />\n);",
+          "snippet": "const Empty = () => (\n  <CombatLog\n    lines={[]}\n    advice=\"Упырь готовит «Укус». Выбери «Выпад» для пробития брони, «Пряжу» Мокоши или «Зелье».\"\n  />\n);",
           "template": [
             "const Empty = () => (\n  <CombatLog",
             {
@@ -53,7 +53,7 @@
             {
               "kind": "attr",
               "arg": "advice",
-              "text": "\n    advice=\"После Вцепиться враг отдыхает раунд — бей уязвимым умением.\"",
+              "text": "\n    advice=\"Упырь готовит «Укус». Выбери «Выпад» для пробития брони, «Пряжу» Мокоши или «Зелье».\"",
               "space": "\n    "
             },
             {

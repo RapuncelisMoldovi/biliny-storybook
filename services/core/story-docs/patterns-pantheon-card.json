@@ -9,7 +9,7 @@
         "patterns-pantheon-card--available": {
           "id": "patterns-pantheon-card--available",
           "name": "Available",
-          "snippet": "const Available = () => (\n  <PantheonCard\n    god=\"Перун\"\n    boon=\"Громовой удар: критический удар бьёт второго врага молнией.\"\n    prayers={[\"Пряжа\", \"Сглаз\"]}\n  />\n);",
+          "snippet": "const Available = () => (\n  <PantheonCard\n    god=\"Перун\"\n    boon=\"+5% к урону\"\n    prayers={[\"Громовой удар\", \"Клятва\"]}\n  />\n);",
           "template": [
             "const Available = () => (\n  <PantheonCard",
             {
@@ -21,13 +21,13 @@
             {
               "kind": "attr",
               "arg": "boon",
-              "text": "\n    boon=\"Громовой удар: критический удар бьёт второго врага молнией.\"",
+              "text": "\n    boon=\"+5% к урону\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "prayers",
-              "text": "\n    prayers={[\"Пряжа\", \"Сглаз\"]}",
+              "text": "\n    prayers={[\"Громовой удар\", \"Клятва\"]}",
               "space": "\n    "
             },
             {
@@ -48,7 +48,7 @@
         "patterns-pantheon-card--selected": {
           "id": "patterns-pantheon-card--selected",
           "name": "Selected",
-          "snippet": "const Selected = () => (\n  <PantheonCard\n    god=\"Перун\"\n    boon=\"Громовой удар: критический удар бьёт второго врага молнией.\"\n    prayers={[\"Пряжа\", \"Сглаз\"]}\n    selected\n  />\n);",
+          "snippet": "const Selected = () => (\n  <PantheonCard\n    god=\"Перун\"\n    boon=\"+5% к урону\"\n    prayers={[\"Громовой удар\", \"Клятва\"]}\n    selected\n  />\n);",
           "template": [
             "const Selected = () => (\n  <PantheonCard",
             {
@@ -60,13 +60,13 @@
             {
               "kind": "attr",
               "arg": "boon",
-              "text": "\n    boon=\"Громовой удар: критический удар бьёт второго врага молнией.\"",
+              "text": "\n    boon=\"+5% к урону\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "prayers",
-              "text": "\n    prayers={[\"Пряжа\", \"Сглаз\"]}",
+              "text": "\n    prayers={[\"Громовой удар\", \"Клятва\"]}",
               "space": "\n    "
             },
             {
@@ -94,7 +94,7 @@
         "patterns-pantheon-card--locked": {
           "id": "patterns-pantheon-card--locked",
           "name": "Locked",
-          "snippet": "const Locked = () => (\n  <PantheonCard\n    god=\"Велес\"\n    boon=\"Скрытый путь: первый раунд боя враг тебя не замечает.\"\n    prayers={[\"Пряжа\", \"Сглаз\"]}\n    locked\n  />\n);",
+          "snippet": "const Locked = () => (\n  <PantheonCard\n    god=\"Велес\"\n    boon=\"+10 к максимуму Духа\"\n    prayers={[\"Громовой удар\", \"Клятва\"]}\n    locked\n  />\n);",
           "template": [
             "const Locked = () => (\n  <PantheonCard",
             {
@@ -106,13 +106,13 @@
             {
               "kind": "attr",
               "arg": "boon",
-              "text": "\n    boon=\"Скрытый путь: первый раунд боя враг тебя не замечает.\"",
+              "text": "\n    boon=\"+10 к максимуму Духа\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "prayers",
-              "text": "\n    prayers={[\"Пряжа\", \"Сглаз\"]}",
+              "text": "\n    prayers={[\"Громовой удар\", \"Клятва\"]}",
               "space": "\n    "
             },
             {

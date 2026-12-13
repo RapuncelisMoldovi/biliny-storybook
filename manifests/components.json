@@ -154,6 +154,17 @@
         "$ref": "../services/core/story-docs/components-log-line.json#/components/components-log-line"
       }
     },
+    "components-map-legend": {
+      "id": "components-map-legend",
+      "name": "MapLegend",
+      "description": "The three marks in the corner of the Заречье map.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-map-legend.json#/components/components-map-legend"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-map-legend.json#/components/components-map-legend"
+      }
+    },
     "components-map-node": {
       "id": "components-map-node",
       "name": "MapNode",
@@ -163,6 +174,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/components-map-node.json#/components/components-map-node"
+      }
+    },
+    "components-map-route": {
+      "id": "components-map-route",
+      "name": "MapRoute",
+      "description": "The dashed preview from the hero's point to the chosen place. Not the map itself.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-map-route.json#/components/components-map-route"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-map-route.json#/components/components-map-route"
       }
     },
     "components-panel": {
@@ -179,7 +201,7 @@
     "components-rarity-frame": {
       "id": "components-rarity-frame",
       "name": "RarityFrame",
-      "description": "Rarity lives in the frame colour and the diamond pip, as on the forged prototype.\nDivine is a warm inset glow, not a travelling light.",
+      "description": "Rarity lives in the frame colour and the diamond pip, as on the forged prototype.\nDivine keeps the warm inset glow. Three sparks blink on a 6 s loop.",
       "docgen": {
         "$ref": "../services/core/docgen/components-rarity-frame.json#/components/components-rarity-frame"
       },
@@ -317,7 +339,7 @@
     "patterns-bag-grid": {
       "id": "patterns-bag-grid",
       "name": "BagGrid",
-      "description": "42 cells, 14 per row, 44 px with an 8 px gutter, and the category filters above.",
+      "description": "50 cells, the base bag size: ten per row, 44 px with an 8 px gutter, and the category filters above.",
       "docgen": {
         "$ref": "../services/core/docgen/patterns-bag-grid.json#/components/patterns-bag-grid"
       },
@@ -339,7 +361,7 @@
     "patterns-destination-card": {
       "id": "patterns-destination-card",
       "name": "DestinationCard",
-      "description": "The 280 px right column of the free map: what the selected destination is, what the\nconfirmation costs and the one action that confirms it. Selection alone never moves\nthe character — the action is the only control that does.",
+      "description": "The point card beside the Заречье map. Selection fills this card. The action is the\nonly control that enters the place; choosing a pin never moves the hero.",
       "docgen": {
         "$ref": "../services/core/docgen/patterns-destination-card.json#/components/patterns-destination-card"
       },
@@ -444,6 +466,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/patterns-top-bar.json#/components/patterns-top-bar"
+      }
+    },
+    "screens-капище": {
+      "id": "screens-капище",
+      "name": "ShrineScreen",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-bf9f6516f2a4d037.json#/components/screens-капище"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-bf9f6516f2a4d037.json#/components/screens-капище"
       }
     }
   },

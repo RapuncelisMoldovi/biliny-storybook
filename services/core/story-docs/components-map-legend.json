@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-map-legend": {
+      "id": "components-map-legend",
+      "name": "MapLegend",
+      "path": "./src/components/map-legend/map-legend.stories.tsx",
+      "import": "import { MapLegend } from './map-legend';",
+      "stories": {
+        "components-map-legend--marks": {
+          "id": "components-map-legend--marks",
+          "name": "Marks",
+          "snippet": "const Marks = () => <MapLegend />;",
+          "template": [
+            "const Marks = () => <MapLegend",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

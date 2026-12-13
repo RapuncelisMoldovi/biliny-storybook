@@ -162,17 +162,17 @@
         "components-bag-cell--grid": {
           "id": "components-bag-cell--grid",
           "name": "Grid",
-          "snippet": "const Grid = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 42 }, (_, index) => (\n      <BagCell key={index} label={`Ячейка ${index + 1}`} />\n    ))}\n  </div>\n);",
+          "snippet": "const Grid = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(10, 44px)\", gap: 8 }}>\n    {Array.from({ length: 50 }, (_, index) => (\n      <BagCell key={index} label={`Ячейка ${index + 1}`} />\n    ))}\n  </div>\n);",
           "template": [
-            "const Grid = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 42 }, (_, index) => (\n      <BagCell key={index} label={`Ячейка ${index + 1}`} />\n    ))}\n  </div>\n);"
+            "const Grid = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(10, 44px)\", gap: 8 }}>\n    {Array.from({ length: 50 }, (_, index) => (\n      <BagCell key={index} label={`Ячейка ${index + 1}`} />\n    ))}\n  </div>\n);"
           ]
         },
         "components-bag-cell--sparse": {
           "id": "components-bag-cell--sparse",
           "name": "Sparse",
-          "snippet": "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 42 }, (_, index) => {\n      const item = ITEMS[index];\n      return item ? (\n        <BagCell key={index} label={item.name} filled rarity={item.rarity} art={item.art} />\n      ) : (\n        <BagCell key={index} label=\"Пустая ячейка\" />\n      );\n    })}\n  </div>\n);",
+          "snippet": "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(10, 44px)\", gap: 8 }}>\n    {Array.from({ length: 50 }, (_, index) => {\n      const item = ITEMS[index];\n      return item ? (\n        <BagCell key={index} label={item.name} filled rarity={item.rarity} art={item.art} />\n      ) : (\n        <BagCell key={index} label=\"Пустая ячейка\" />\n      );\n    })}\n  </div>\n);",
           "template": [
-            "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(14, 44px)\", gap: 8 }}>\n    {Array.from({ length: 42 }, (_, index) => {\n      const item = ITEMS[index];\n      return item ? (\n        <BagCell key={index} label={item.name} filled rarity={item.rarity} art={item.art} />\n      ) : (\n        <BagCell key={index} label=\"Пустая ячейка\" />\n      );\n    })}\n  </div>\n);"
+            "const Sparse = () => (\n  <div style={{ display: \"grid\", gridTemplateColumns: \"repeat(10, 44px)\", gap: 8 }}>\n    {Array.from({ length: 50 }, (_, index) => {\n      const item = ITEMS[index];\n      return item ? (\n        <BagCell key={index} label={item.name} filled rarity={item.rarity} art={item.art} />\n      ) : (\n        <BagCell key={index} label=\"Пустая ячейка\" />\n      );\n    })}\n  </div>\n);"
           ]
         }
       }

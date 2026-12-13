@@ -1,0 +1,71 @@
+{
+  "components": {
+    "components-map-route": {
+      "id": "components-map-route",
+      "path": "./src/components/map-route/map-route.stories.tsx",
+      "name": "MapRoute",
+      "description": "The dashed preview from the hero's point to the chosen place. Not the map itself.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapRoute",
+        "exportName": "MapRoute",
+        "filePath": "src/components/map-route/map-route.tsx",
+        "props": {
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"open\" | \"closed\"",
+              "value": [
+                {
+                  "value": "\"open\""
+                },
+                {
+                  "value": "\"closed\""
+                }
+              ]
+            },
+            "description": "Gold when the place can be visited, muted when it is locked or later.",
+            "defaultValue": {
+              "value": "\"open\""
+            },
+            "parent": {
+              "name": "MapRouteProps",
+              "fileName": "src/components/map-route/map-route.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-route/map-route.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "Gold when the place can be visited, muted when it is locked or later.",
+          "type": {
+            "required": false,
+            "raw": "\"open\" | \"closed\"",
+            "name": "enum",
+            "value": [
+              "open",
+              "closed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"open\" | \"closed\""
+            },
+            "defaultValue": {
+              "summary": "\"open\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

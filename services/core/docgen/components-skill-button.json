@@ -138,7 +138,7 @@
             "type": {
               "name": "string"
             },
-            "description": "Small line under the description: «8 духа · кд 2», «1 заряд».",
+            "description": "Small line under the description: «9 духа · кд 2», «1 заряд».",
             "defaultValue": null,
             "parent": {
               "name": "SkillButtonProps",
@@ -402,7 +402,7 @@
         },
         "meta": {
           "name": "meta",
-          "description": "Small line under the description: «8 духа · кд 2», «1 заряд».",
+          "description": "Small line under the description: «9 духа · кд 2», «1 заряд».",
           "type": {
             "required": false,
             "name": "string"

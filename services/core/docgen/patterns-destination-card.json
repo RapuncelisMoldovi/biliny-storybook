@@ -4,7 +4,7 @@
       "id": "patterns-destination-card",
       "path": "./src/patterns/destination-card/destination-card.stories.tsx",
       "name": "DestinationCard",
-      "description": "The 280 px right column of the free map: what the selected destination is, what the\nconfirmation costs and the one action that confirms it. Selection alone never moves\nthe character — the action is the only control that does.",
+      "description": "The point card beside the Заречье map. Selection fills this card. The action is the\nonly control that enters the place; choosing a pin never moves the hero.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "DestinationCard",
@@ -49,13 +49,49 @@
               }
             ]
           },
-          "status": {
-            "name": "status",
+          "kind": {
+            "name": "kind",
             "required": false,
             "type": {
-              "name": "{ text: string; tone?: \"current\" | \"muted\" | undefined; }"
+              "name": "enum",
+              "raw": "\"available\" | \"current\" | \"locked\" | \"later\"",
+              "value": [
+                {
+                  "value": "\"available\""
+                },
+                {
+                  "value": "\"current\""
+                },
+                {
+                  "value": "\"locked\""
+                },
+                {
+                  "value": "\"later\""
+                }
+              ]
             },
-            "description": "The state line: current location, a locked destination or a future landmark.",
+            "description": "Available to raid, the hero's current point, locked by level, or a later landmark.",
+            "defaultValue": {
+              "value": "\"available\""
+            },
+            "parent": {
+              "name": "DestinationCardProps",
+              "fileName": "src/patterns/destination-card/destination-card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/destination-card/destination-card.tsx"
+              }
+            ]
+          },
+          "reason": {
+            "name": "reason",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The lock or \"later\" reason. It fills the badge and the disabled button.",
             "defaultValue": null,
             "parent": {
               "name": "DestinationCardProps",
@@ -94,11 +130,11 @@
           },
           "action": {
             "name": "action",
-            "required": true,
+            "required": false,
             "type": {
               "name": "DestinationAction"
             },
-            "description": "",
+            "description": "The confirming action. Ignored while the place is locked or later.",
             "defaultValue": null,
             "parent": {
               "name": "DestinationCardProps",
@@ -111,13 +147,13 @@
               }
             ]
           },
-          "hint": {
-            "name": "hint",
+          "art": {
+            "name": "art",
             "required": false,
             "type": {
-              "name": "ReactNode"
+              "name": "string"
             },
-            "description": "The steady sentence under the action; it never repeats the summary.",
+            "description": "Rectangular place art. A PNG stub until the painted plate exists.",
             "defaultValue": null,
             "parent": {
               "name": "DestinationCardProps",
@@ -159,17 +195,39 @@
             }
           }
         },
-        "status": {
-          "name": "status",
-          "description": "The state line: current location, a locked destination or a future landmark.",
+        "kind": {
+          "name": "kind",
+          "description": "Available to raid, the hero's current point, locked by level, or a later landmark.",
           "type": {
             "required": false,
-            "name": "other",
-            "value": "{ text: string; tone?: \"current\" | \"muted\" | undefined; }"
+            "raw": "\"available\" | \"current\" | \"locked\" | \"later\"",
+            "name": "enum",
+            "value": [
+              "available",
+              "current",
+              "locked",
+              "later"
+            ]
           },
           "table": {
             "type": {
-              "summary": "{ text: string; tone?: \"current\" | \"muted\" | undefined; }"
+              "summary": "\"available\" | \"current\" | \"locked\" | \"later\""
+            },
+            "defaultValue": {
+              "summary": "\"available\""
+            }
+          }
+        },
+        "reason": {
+          "name": "reason",
+          "description": "The lock or \"later\" reason. It fills the badge and the disabled button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
             }
           }
         },
@@ -196,9 +254,9 @@
         },
         "action": {
           "name": "action",
-          "description": "",
+          "description": "The confirming action. Ignored while the place is locked or later.",
           "type": {
-            "required": true,
+            "required": false,
             "name": "other",
             "value": "DestinationAction"
           },
@@ -208,17 +266,16 @@
             }
           }
         },
-        "hint": {
-          "name": "hint",
-          "description": "The steady sentence under the action; it never repeats the summary.",
+        "art": {
+          "name": "art",
+          "description": "Rectangular place art. A PNG stub until the painted plate exists.",
           "type": {
             "required": false,
-            "name": "other",
-            "value": "ReactNode"
+            "name": "string"
           },
           "table": {
             "type": {
-              "summary": "ReactNode"
+              "summary": "string"
             }
           }
         }

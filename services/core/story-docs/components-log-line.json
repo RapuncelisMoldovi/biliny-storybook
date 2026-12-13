@@ -9,7 +9,7 @@
         "components-log-line--neutral": {
           "id": "components-log-line--neutral",
           "name": "Neutral",
-          "snippet": "const Neutral = () => (\n  <LogLine round={1}>\n    <>Упырь укусил — <b className=\"num\">6</b>. У тебя <span className=\"num\">104</span>.</>\n  </LogLine>\n);",
+          "snippet": "const Neutral = () => (\n  <LogLine round={1}>\n    <>Атака — <b className=\"num\">15</b>. Упырь <span className=\"num\">65</span>. Укус — 6; у тебя <span className=\"num\">134</span>.</>\n  </LogLine>\n);",
           "template": [
             "const Neutral = () => (\n  <LogLine",
             {
@@ -33,7 +33,7 @@
             {
               "kind": "text",
               "arg": "children",
-              "text": "\n    <>Упырь укусил — <b className=\"num\">6</b>. У тебя <span className=\"num\">104</span>.</>",
+              "text": "\n    <>Атака — <b className=\"num\">15</b>. Упырь <span className=\"num\">65</span>. Укус — 6; у тебя <span className=\"num\">134</span>.</>",
               "space": "\n    "
             },
             "\n  </LogLine>\n);"
@@ -42,7 +42,7 @@
         "components-log-line--damage-taken": {
           "id": "components-log-line--damage-taken",
           "name": "Damage Taken",
-          "snippet": "const DamageTaken = () => (\n  <LogLine round={3} tone=\"bad\">\n    <>Упырь вцепился — кровотечение.</>\n  </LogLine>\n);",
+          "snippet": "const DamageTaken = () => (\n  <LogLine round={3} tone=\"bad\">\n    <>Атака — 15. Упырь <span className=\"num\">27</span>. Вцепиться — 6 и <b className=\"num\">кровотечение на 3 раунда</b>; у тебя <span className=\"num\">122</span>.</>\n  </LogLine>\n);",
           "template": [
             "const DamageTaken = () => (\n  <LogLine",
             {
@@ -73,7 +73,7 @@
             {
               "kind": "text",
               "arg": "children",
-              "text": "\n    <>Упырь вцепился — кровотечение.</>",
+              "text": "\n    <>Атака — 15. Упырь <span className=\"num\">27</span>. Вцепиться — 6 и <b className=\"num\">кровотечение на 3 раунда</b>; у тебя <span className=\"num\">122</span>.</>",
               "space": "\n    "
             },
             "\n  </LogLine>\n);"
@@ -82,7 +82,7 @@
         "components-log-line--prayer": {
           "id": "components-log-line--prayer",
           "name": "Prayer",
-          "snippet": "const Prayer = () => (\n  <LogLine round={2} tone=\"prayer\">\n    <>Пряжа спутала удар. Упырь промахнулся.</>\n  </LogLine>\n);",
+          "snippet": "const Prayer = () => (\n  <LogLine round={2} tone=\"prayer\">\n    <>Пряжа Мокоши — исцелено <b className=\"num\">+35</b> здоровья. Укус — 6; у тебя <span className=\"num\">129</span>.</>\n  </LogLine>\n);",
           "template": [
             "const Prayer = () => (\n  <LogLine",
             {
@@ -113,7 +113,7 @@
             {
               "kind": "text",
               "arg": "children",
-              "text": "\n    <>Пряжа спутала удар. Упырь промахнулся.</>",
+              "text": "\n    <>Пряжа Мокоши — исцелено <b className=\"num\">+35</b> здоровья. Укус — 6; у тебя <span className=\"num\">129</span>.</>",
               "space": "\n    "
             },
             "\n  </LogLine>\n);"
@@ -122,7 +122,7 @@
         "components-log-line--advice": {
           "id": "components-log-line--advice",
           "name": "Advice",
-          "snippet": "const Advice = () => (\n  <LogLine round={undefined} tone=\"neutral\">\n    <>После Вцепиться враг отдыхает раунд — бей уязвимым умением.</>\n  </LogLine>\n);",
+          "snippet": "const Advice = () => (\n  <LogLine round={undefined} tone=\"neutral\">\n    <>Упырь готовит «Укус». Выбери «Выпад» для пробития брони, «Пряжу» Мокоши или «Зелье».</>\n  </LogLine>\n);",
           "template": [
             "const Advice = () => (\n  <LogLine",
             {
@@ -153,7 +153,7 @@
             {
               "kind": "text",
               "arg": "children",
-              "text": "\n    <>После Вцепиться враг отдыхает раунд — бей уязвимым умением.</>",
+              "text": "\n    <>Упырь готовит «Укус». Выбери «Выпад» для пробития брони, «Пряжу» Мокоши или «Зелье».</>",
               "space": "\n    "
             },
             "\n  </LogLine>\n);"
@@ -162,9 +162,9 @@
         "components-log-line--log": {
           "id": "components-log-line--log",
           "name": "Log",
-          "snippet": "const Log = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <LogLine round={1}>Упырь укусил — <b className=\"num\">6</b>. У тебя <span className=\"num\">104</span>.</LogLine>\n    <LogLine round={2}>Ты бьёшь Выпадом — <b className=\"num\">18</b>. Упырь <span className=\"num\">62</span>.</LogLine>\n    <LogLine round={3} tone=\"bad\">Упырь вцепился — кровотечение.</LogLine>\n    <LogLine round={4}>Ты бьёшь Выпадом — <b className=\"num\">24</b>. Упырь <span className=\"num\">38</span>.</LogLine>\n  </div>\n);",
+          "snippet": "const Log = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <LogLine round={1}>Атака — <b className=\"num\">15</b>. Упырь <span className=\"num\">65</span>. Укус — 6; у тебя <span className=\"num\">134</span>.</LogLine>\n    <LogLine round={2}>Выпад — <b className=\"num\">23</b>. Упырь <span className=\"num\">42</span>. Укус — 6; у тебя <span className=\"num\">128</span>. Дух 21.</LogLine>\n    <LogLine round={3} tone=\"bad\">Атака — 15. Упырь <span className=\"num\">27</span>. Вцепиться — 6 и <b className=\"num\">кровотечение на 3 раунда</b>; у тебя <span className=\"num\">122</span>.</LogLine>\n    <LogLine round={4}>Атака — <b className=\"num\">15</b>. Упырь <span className=\"num\">12</span>. Укус — 6 и кровотечение — 2; у тебя <span className=\"num\">114</span>.</LogLine>\n  </div>\n);",
           "template": [
-            "const Log = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <LogLine round={1}>Упырь укусил — <b className=\"num\">6</b>. У тебя <span className=\"num\">104</span>.</LogLine>\n    <LogLine round={2}>Ты бьёшь Выпадом — <b className=\"num\">18</b>. Упырь <span className=\"num\">62</span>.</LogLine>\n    <LogLine round={3} tone=\"bad\">Упырь вцепился — кровотечение.</LogLine>\n    <LogLine round={4}>Ты бьёшь Выпадом — <b className=\"num\">24</b>. Упырь <span className=\"num\">38</span>.</LogLine>\n  </div>\n);"
+            "const Log = () => (\n  <div className=\"sb-col\" style={{ gap: 8 }}>\n    <LogLine round={1}>Атака — <b className=\"num\">15</b>. Упырь <span className=\"num\">65</span>. Укус — 6; у тебя <span className=\"num\">134</span>.</LogLine>\n    <LogLine round={2}>Выпад — <b className=\"num\">23</b>. Упырь <span className=\"num\">42</span>. Укус — 6; у тебя <span className=\"num\">128</span>. Дух 21.</LogLine>\n    <LogLine round={3} tone=\"bad\">Атака — 15. Упырь <span className=\"num\">27</span>. Вцепиться — 6 и <b className=\"num\">кровотечение на 3 раунда</b>; у тебя <span className=\"num\">122</span>.</LogLine>\n    <LogLine round={4}>Атака — <b className=\"num\">15</b>. Упырь <span className=\"num\">12</span>. Укус — 6 и кровотечение — 2; у тебя <span className=\"num\">114</span>.</LogLine>\n  </div>\n);"
           ]
         }
       }

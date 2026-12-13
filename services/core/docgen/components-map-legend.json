@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-map-legend": {
+      "id": "components-map-legend",
+      "path": "./src/components/map-legend/map-legend.stories.tsx",
+      "name": "MapLegend",
+      "description": "The three marks in the corner of the Заречье map.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapLegend",
+        "exportName": "MapLegend",
+        "filePath": "src/components/map-legend/map-legend.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

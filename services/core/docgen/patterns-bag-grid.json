@@ -4,7 +4,7 @@
       "id": "patterns-bag-grid",
       "path": "./src/patterns/bag-grid/bag-grid.stories.tsx",
       "name": "BagGrid",
-      "description": "42 cells, 14 per row, 44 px with an 8 px gutter, and the category filters above.",
+      "description": "50 cells, the base bag size: ten per row, 44 px with an 8 px gutter, and the category filters above.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "BagGrid",

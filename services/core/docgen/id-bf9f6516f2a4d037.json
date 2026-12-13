@@ -1,0 +1,169 @@
+{
+  "components": {
+    "screens-капище": {
+      "id": "screens-капище",
+      "path": "./src/screens/shrine/shrine-screen.stories.tsx",
+      "name": "ShrineScreen",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ShrineScreen",
+        "exportName": "ShrineScreen",
+        "filePath": "src/screens/shrine/shrine-screen.tsx",
+        "props": {
+          "level": {
+            "name": "level",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "OPEN.level"
+            },
+            "parent": {
+              "name": "ShrineScreenProps",
+              "fileName": "src/screens/shrine/shrine-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/shrine/shrine-screen.tsx"
+              }
+            ]
+          },
+          "gold": {
+            "name": "gold",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "OPEN.gold"
+            },
+            "parent": {
+              "name": "ShrineScreenProps",
+              "fileName": "src/screens/shrine/shrine-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/shrine/shrine-screen.tsx"
+              }
+            ]
+          },
+          "patrons": {
+            "name": "patrons",
+            "required": false,
+            "type": {
+              "name": "[GodId | null, GodId | null]"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "OPEN.patrons"
+            },
+            "parent": {
+              "name": "ShrineScreenProps",
+              "fileName": "src/screens/shrine/shrine-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/shrine/shrine-screen.tsx"
+              }
+            ]
+          },
+          "prayers": {
+            "name": "prayers",
+            "required": false,
+            "type": {
+              "name": "[string | null, string | null]"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "OPEN.prayers"
+            },
+            "parent": {
+              "name": "ShrineScreenProps",
+              "fileName": "src/screens/shrine/shrine-screen.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/screens/shrine/shrine-screen.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "level": {
+          "name": "level",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "OPEN.level"
+            }
+          }
+        },
+        "gold": {
+          "name": "gold",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "OPEN.gold"
+            }
+          }
+        },
+        "patrons": {
+          "name": "patrons",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[GodId | null, GodId | null]"
+          },
+          "table": {
+            "type": {
+              "summary": "[GodId | null, GodId | null]"
+            },
+            "defaultValue": {
+              "summary": "OPEN.patrons"
+            }
+          }
+        },
+        "prayers": {
+          "name": "prayers",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[string | null, string | null]"
+          },
+          "table": {
+            "type": {
+              "summary": "[string | null, string | null]"
+            },
+            "defaultValue": {
+              "summary": "OPEN.prayers"
+            }
+          }
+        }
+      }
+    }
+  }
+}

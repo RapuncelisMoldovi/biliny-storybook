@@ -9,7 +9,7 @@
         "components-skill-button--default": {
           "id": "components-skill-button--default",
           "name": "Default",
-          "snippet": "const Default = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"8 духа · кд 2\"\n    glyph=\"➜\"\n  />\n);",
+          "snippet": "const Default = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"9\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n  />\n);",
           "template": [
             "const Default = () => (\n  <SkillButton",
             {
@@ -39,13 +39,13 @@
             {
               "kind": "attr",
               "arg": "cost",
-              "text": "\n    cost=\"8\"",
+              "text": "\n    cost=\"9\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "meta",
-              "text": "\n    meta=\"8 духа · кд 2\"",
+              "text": "\n    meta=\"9 духа · кд 2\"",
               "space": "\n    "
             },
             {
@@ -76,7 +76,7 @@
         "components-skill-button--tooltip-open": {
           "id": "components-skill-button--tooltip-open",
           "name": "Tooltip open",
-          "snippet": "const TooltipOpen = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"8 духа · кд 2\"\n    glyph=\"➜\"\n    open\n    edge=\"center\"\n  />\n);",
+          "snippet": "const TooltipOpen = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"9\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n    open\n    edge=\"center\"\n  />\n);",
           "template": [
             "const TooltipOpen = () => (\n  <SkillButton",
             {
@@ -106,13 +106,13 @@
             {
               "kind": "attr",
               "arg": "cost",
-              "text": "\n    cost=\"8\"",
+              "text": "\n    cost=\"9\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "meta",
-              "text": "\n    meta=\"8 духа · кд 2\"",
+              "text": "\n    meta=\"9 духа · кд 2\"",
               "space": "\n    "
             },
             {
@@ -158,7 +158,7 @@
         "components-skill-button--ultimate": {
           "id": "components-skill-button--ultimate",
           "name": "Ultimate",
-          "snippet": "const Ultimate = () => (\n  <SkillButton\n    id=\"crush\"\n    name=\"Сокруш.\"\n    description=\"Обрушивает оружие на врага и оглушает его.\"\n    tone=\"ultimate\"\n    cost=\"20\"\n    meta=\"20 духа · кд 6\"\n    glyph=\"⚡\"\n  />\n);",
+          "snippet": "const Ultimate = () => (\n  <SkillButton\n    id=\"crush\"\n    name=\"Сокрушение\"\n    description=\"Обрушивает оружие на врага и оглушает его.\"\n    tone=\"ultimate\"\n    cost=\"20\"\n    meta=\"20 духа · раз за бой, с 3-го раунда\"\n    glyph=\"⚡\"\n  />\n);",
           "template": [
             "const Ultimate = () => (\n  <SkillButton",
             {
@@ -170,7 +170,7 @@
             {
               "kind": "attr",
               "arg": "name",
-              "text": "\n    name=\"Сокруш.\"",
+              "text": "\n    name=\"Сокрушение\"",
               "space": "\n    "
             },
             {
@@ -194,7 +194,7 @@
             {
               "kind": "attr",
               "arg": "meta",
-              "text": "\n    meta=\"20 духа · кд 6\"",
+              "text": "\n    meta=\"20 духа · раз за бой, с 3-го раунда\"",
               "space": "\n    "
             },
             {
@@ -225,7 +225,7 @@
         "components-skill-button--prayer": {
           "id": "components-skill-button--prayer",
           "name": "Prayer",
-          "snippet": "const Prayer = () => (\n  <SkillButton\n    id=\"prayer1\"\n    name=\"Пряжа\"\n    description=\"Молитва Мокоши: путает удар врага.\"\n    tone=\"prayer\"\n    cost=\"10\"\n    meta=\"10 духа · кд 3\"\n    glyph=\"☾\"\n  />\n);",
+          "snippet": "const Prayer = () => (\n  <SkillButton\n    id=\"prayer1\"\n    name=\"Пряжа\"\n    description=\"Молитва Мокоши: лечит 25% здоровья.\"\n    tone=\"prayer\"\n    cost=\"8\"\n    meta=\"8 духа · кд 3\"\n    glyph=\"☾\"\n  />\n);",
           "template": [
             "const Prayer = () => (\n  <SkillButton",
             {
@@ -243,7 +243,7 @@
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"Молитва Мокоши: путает удар врага.\"",
+              "text": "\n    description=\"Молитва Мокоши: лечит 25% здоровья.\"",
               "space": "\n    "
             },
             {
@@ -255,13 +255,13 @@
             {
               "kind": "attr",
               "arg": "cost",
-              "text": "\n    cost=\"10\"",
+              "text": "\n    cost=\"8\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "meta",
-              "text": "\n    meta=\"10 духа · кд 3\"",
+              "text": "\n    meta=\"8 духа · кд 3\"",
               "space": "\n    "
             },
             {
@@ -292,7 +292,7 @@
         "components-skill-button--disabled": {
           "id": "components-skill-button--disabled",
           "name": "Disabled",
-          "snippet": "const Disabled = () => (\n  <SkillButton\n    id=\"stance\"\n    name=\"Стойка\"\n    description=\"Глухая защита до конца раунда: входящий урон ниже.\"\n    tone=\"skill\"\n    cost=\"кд 2\"\n    meta=\"6 духа · кд 3\"\n    glyph=\"◆\"\n    disabled\n    open\n  />\n);",
+          "snippet": "const Disabled = () => (\n  <SkillButton\n    id=\"stance\"\n    name=\"Стойка\"\n    description=\"Глухая защита: два раунда подряд входящий физический урон ниже вдвое.\"\n    tone=\"skill\"\n    cost=\"кд 2\"\n    meta=\"6 духа · кд 3\"\n    glyph=\"◆\"\n    disabled\n    open\n  />\n);",
           "template": [
             "const Disabled = () => (\n  <SkillButton",
             {
@@ -310,7 +310,7 @@
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"Глухая защита до конца раунда: входящий урон ниже.\"",
+              "text": "\n    description=\"Глухая защита: два раунда подряд входящий физический урон ниже вдвое.\"",
               "space": "\n    "
             },
             {
@@ -373,7 +373,7 @@
         "components-skill-button--with-image": {
           "id": "components-skill-button--with-image",
           "name": "With Image",
-          "snippet": "const WithImage = () => (\n  <SkillButton\n    id=\"demo\"\n    name=\"Пример PNG\"\n    description=\"Так выглядит настоящая картинка умения.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"8 духа · кд 2\"\n    glyph=\"➜\"\n    icon={goldIcon}\n  />\n);",
+          "snippet": "const WithImage = () => (\n  <SkillButton\n    id=\"demo\"\n    name=\"Пример PNG\"\n    description=\"Так выглядит настоящая картинка умения.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n    icon={goldIcon}\n  />\n);",
           "template": [
             "const WithImage = () => (\n  <SkillButton",
             {
@@ -409,7 +409,7 @@
             {
               "kind": "attr",
               "arg": "meta",
-              "text": "\n    meta=\"8 духа · кд 2\"",
+              "text": "\n    meta=\"9 духа · кд 2\"",
               "space": "\n    "
             },
             {
