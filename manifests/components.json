@@ -435,6 +435,17 @@
         "$ref": "../services/core/story-docs/patterns-hero-rail.json#/components/patterns-hero-rail"
       }
     },
+    "patterns-hero-skills": {
+      "id": "patterns-hero-skills",
+      "name": "HeroSkills",
+      "description": "The hero sheet's class skill list: unlock level, current rank, cost, cooldown and rank-scaled copy.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-hero-skills.json#/components/patterns-hero-skills"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-hero-skills.json#/components/patterns-hero-skills"
+      }
+    },
     "patterns-map-field": {
       "id": "patterns-map-field",
       "name": "MapField",

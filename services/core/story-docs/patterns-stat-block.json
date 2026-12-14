@@ -9,58 +9,26 @@
         "patterns-stat-block--default": {
           "id": "patterns-stat-block--default",
           "name": "Default",
-          "snippet": "const Default = () => <StatBlock stats={stats} derived={derived} />;",
+          "snippet": "const Default = () => (\n  <StatBlock\n    stats={stats}\n    derived={derived}\n    respec={{ costGold: 1, spentPoints: 2, canRespec: true, reason: null }}\n  />\n);",
           "template": [
-            "const Default = () => <StatBlock",
+            "const Default = () => (\n  <StatBlock",
             {
               "kind": "attr",
               "arg": "stats",
-              "text": " stats={stats}",
-              "space": " "
+              "text": "\n    stats={stats}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "derived",
-              "text": " derived={derived}",
-              "space": " "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "stats",
-                "derived"
-              ],
-              "separator": " ",
-              "text": "",
-              "space": " "
-            },
-            " />;"
-          ]
-        },
-        "patterns-stat-block--with-free-points": {
-          "id": "patterns-stat-block--with-free-points",
-          "name": "With Free Points",
-          "snippet": "const WithFreePoints = () => (\n  <StatBlock stats={stats} derived={derived} freePoints={4} />\n);",
-          "template": [
-            "const WithFreePoints = () => (\n  <StatBlock",
-            {
-              "kind": "attr",
-              "arg": "stats",
-              "text": " stats={stats}",
-              "space": " "
+              "text": "\n    derived={derived}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
-              "arg": "derived",
-              "text": " derived={derived}",
-              "space": " "
-            },
-            {
-              "kind": "attr",
-              "arg": "freePoints",
-              "text": " freePoints={4}",
-              "space": " "
+              "arg": "respec",
+              "text": "\n    respec={{ costGold: 1, spentPoints: 2, canRespec: true, reason: null }}",
+              "space": "\n    "
             },
             {
               "kind": "attrs",
@@ -68,13 +36,215 @@
               "except": [
                 "stats",
                 "derived",
+                "respec"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-stat-block--with-free-points": {
+          "id": "patterns-stat-block--with-free-points",
+          "name": "With Free Points",
+          "snippet": "const WithFreePoints = () => (\n  <StatBlock\n    stats={stats}\n    derived={derived}\n    respec={{ costGold: 1, spentPoints: 2, canRespec: true, reason: null }}\n    freePoints={4}\n  />\n);",
+          "template": [
+            "const WithFreePoints = () => (\n  <StatBlock",
+            {
+              "kind": "attr",
+              "arg": "stats",
+              "text": "\n    stats={stats}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "derived",
+              "text": "\n    derived={derived}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "respec",
+              "text": "\n    respec={{ costGold: 1, spentPoints: 2, canRespec: true, reason: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "freePoints",
+              "text": "\n    freePoints={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stats",
+                "derived",
+                "respec",
                 "freePoints"
               ],
-              "separator": " ",
+              "separator": "\n    ",
               "text": "",
-              "space": " "
+              "space": "\n    "
             },
-            " />\n);"
+            "\n  />\n);"
+          ]
+        },
+        "patterns-stat-block--respec-confirmation": {
+          "id": "patterns-stat-block--respec-confirmation",
+          "name": "Respec Confirmation",
+          "snippet": "const RespecConfirmation = () => (\n  <StatBlock\n    stats={stats}\n    derived={derived}\n    respec={{\n      costGold: 1,\n      spentPoints: 2,\n      canRespec: true,\n      reason: null,\n      confirming: true,\n    }}\n  />\n);",
+          "template": [
+            "const RespecConfirmation = () => (\n  <StatBlock",
+            {
+              "kind": "attr",
+              "arg": "stats",
+              "text": "\n    stats={stats}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "derived",
+              "text": "\n    derived={derived}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "respec",
+              "text": "\n    respec={{\n      costGold: 1,\n      spentPoints: 2,\n      canRespec: true,\n      reason: null,\n      confirming: true,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stats",
+                "derived",
+                "respec"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-stat-block--nothing-to-respec": {
+          "id": "patterns-stat-block--nothing-to-respec",
+          "name": "Respec unavailable — nothing spent",
+          "snippet": "const NothingToRespec = () => (\n  <StatBlock\n    stats={stats}\n    derived={derived}\n    respec={{ costGold: 1, spentPoints: 0, canRespec: false, reason: \"Сбрасывать нечего: все характеристики базовые.\" }}\n  />\n);",
+          "template": [
+            "const NothingToRespec = () => (\n  <StatBlock",
+            {
+              "kind": "attr",
+              "arg": "stats",
+              "text": "\n    stats={stats}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "derived",
+              "text": "\n    derived={derived}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "respec",
+              "text": "\n    respec={{ costGold: 1, spentPoints: 0, canRespec: false, reason: \"Сбрасывать нечего: все характеристики базовые.\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stats",
+                "derived",
+                "respec"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-stat-block--insufficient-silver": {
+          "id": "patterns-stat-block--insufficient-silver",
+          "name": "Respec unavailable — not enough silver",
+          "snippet": "const InsufficientSilver = () => (\n  <StatBlock\n    stats={stats}\n    derived={derived}\n    respec={{ costGold: 1, spentPoints: 2, canRespec: false, reason: \"Не хватает серебра для сброса характеристик.\" }}\n  />\n);",
+          "template": [
+            "const InsufficientSilver = () => (\n  <StatBlock",
+            {
+              "kind": "attr",
+              "arg": "stats",
+              "text": "\n    stats={stats}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "derived",
+              "text": "\n    derived={derived}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "respec",
+              "text": "\n    respec={{ costGold: 1, spentPoints: 2, canRespec: false, reason: \"Не хватает серебра для сброса характеристик.\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stats",
+                "derived",
+                "respec"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-stat-block--during-fight": {
+          "id": "patterns-stat-block--during-fight",
+          "name": "Respec unavailable — during a fight",
+          "snippet": "const DuringFight = () => (\n  <StatBlock\n    stats={stats}\n    derived={derived}\n    respec={{ costGold: 1, spentPoints: 2, canRespec: false, reason: \"Во время боя характеристики менять нельзя.\" }}\n  />\n);",
+          "template": [
+            "const DuringFight = () => (\n  <StatBlock",
+            {
+              "kind": "attr",
+              "arg": "stats",
+              "text": "\n    stats={stats}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "derived",
+              "text": "\n    derived={derived}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "respec",
+              "text": "\n    respec={{ costGold: 1, spentPoints: 2, canRespec: false, reason: \"Во время боя характеристики менять нельзя.\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stats",
+                "derived",
+                "respec"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
           ]
         }
       }

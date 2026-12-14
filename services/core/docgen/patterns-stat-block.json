@@ -76,6 +76,25 @@
               }
             ]
           },
+          "respec": {
+            "name": "respec",
+            "required": false,
+            "type": {
+              "name": "RespecState"
+            },
+            "description": "Server projection of the respec controls; omitted, the block keeps its plain button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatBlockProps",
+              "fileName": "src/patterns/stat-block/stat-block.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/stat-block/stat-block.tsx"
+              }
+            ]
+          },
           "onAdd": {
             "name": "onAdd",
             "required": false,
@@ -97,6 +116,25 @@
           },
           "onRespec": {
             "name": "onRespec",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatBlockProps",
+              "fileName": "src/patterns/stat-block/stat-block.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/stat-block/stat-block.tsx"
+              }
+            ]
+          },
+          "onRespecCancel": {
+            "name": "onRespecCancel",
             "required": false,
             "type": {
               "name": "() => void"
@@ -169,6 +207,20 @@
             }
           }
         },
+        "respec": {
+          "name": "respec",
+          "description": "Server projection of the respec controls; omitted, the block keeps its plain button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RespecState"
+          },
+          "table": {
+            "type": {
+              "summary": "RespecState"
+            }
+          }
+        },
         "onAdd": {
           "name": "onAdd",
           "description": "",
@@ -185,6 +237,20 @@
         },
         "onRespec": {
           "name": "onRespec",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onRespecCancel": {
+          "name": "onRespecCancel",
           "description": "",
           "type": {
             "required": false,

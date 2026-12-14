@@ -134,9 +134,9 @@
             "name": "prayers",
             "required": false,
             "type": {
-              "name": "{ name: string; cost: number; cooldown: number; }[]",
+              "name": "{ name: string; cost: number; cooldown: number; icon?: string | undefined; }[]",
               "element": {
-                "name": "{ name: string; cost: number; cooldown: number; }"
+                "name": "{ name: string; cost: number; cooldown: number; icon?: string | undefined; }"
               }
             },
             "description": "",
@@ -293,16 +293,16 @@
           "description": "",
           "type": {
             "required": false,
-            "raw": "{ name: string; cost: number; cooldown: number; }[]",
+            "raw": "{ name: string; cost: number; cooldown: number; icon?: string | undefined; }[]",
             "name": "array",
             "value": {
               "name": "other",
-              "value": "{ name: string; cost: number; cooldown: number; }"
+              "value": "{ name: string; cost: number; cooldown: number; icon?: string | undefined; }"
             }
           },
           "table": {
             "type": {
-              "summary": "{ name: string; cost: number; cooldown: number; }[]"
+              "summary": "{ name: string; cost: number; cooldown: number; icon?: string | undefined; }[]"
             },
             "defaultValue": {
               "summary": "[]"

@@ -4,12 +4,12 @@
       "id": "components-skill-button",
       "name": "SkillButton",
       "path": "./src/components/skill-button/skill-button.stories.tsx",
-      "import": "import { SkillButton } from './skill-button';\nimport goldIcon from '../../assets/icons/gold.png';",
+      "import": "import { SkillButton } from './skill-button';\nimport { SKILL_ART } from '../../assets/skills';",
       "stories": {
         "components-skill-button--default": {
           "id": "components-skill-button--default",
           "name": "Default",
-          "snippet": "const Default = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"9\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n  />\n);",
+          "snippet": "const Default = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"9\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n    icon={SKILL_ART.vypad}\n  />\n);",
           "template": [
             "const Default = () => (\n  <SkillButton",
             {
@@ -55,6 +55,12 @@
               "space": "\n    "
             },
             {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={SKILL_ART.vypad}",
+              "space": "\n    "
+            },
+            {
               "kind": "attrs",
               "spread": true,
               "except": [
@@ -64,7 +70,8 @@
                 "tone",
                 "cost",
                 "meta",
-                "glyph"
+                "glyph",
+                "icon"
               ],
               "separator": "\n    ",
               "text": "",
@@ -76,7 +83,7 @@
         "components-skill-button--tooltip-open": {
           "id": "components-skill-button--tooltip-open",
           "name": "Tooltip open",
-          "snippet": "const TooltipOpen = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"9\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n    open\n    edge=\"center\"\n  />\n);",
+          "snippet": "const TooltipOpen = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"Колющий удар с шагом вперёд: пробивает часть брони.\"\n    tone=\"skill\"\n    cost=\"9\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n    icon={SKILL_ART.vypad}\n    open\n    edge=\"center\"\n  />\n);",
           "template": [
             "const TooltipOpen = () => (\n  <SkillButton",
             {
@@ -123,6 +130,12 @@
             },
             {
               "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={SKILL_ART.vypad}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
               "arg": "open",
               "text": "\n    open",
               "space": "\n    "
@@ -144,6 +157,7 @@
                 "cost",
                 "meta",
                 "glyph",
+                "icon",
                 "open",
                 "edge"
               ],
@@ -155,10 +169,99 @@
           ],
           "description": "The tooltip is what a player reads before spending spirit."
         },
+        "components-skill-button--ranked": {
+          "id": "components-skill-button--ranked",
+          "name": "Ranked — level 5",
+          "snippet": "const Ranked = () => (\n  <SkillButton\n    id=\"lunge\"\n    name=\"Выпад\"\n    description=\"173% урона, пробитие 30%\"\n    tone=\"skill\"\n    cost=\"9\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n    icon={SKILL_ART.vypad}\n    rank={2}\n    open\n  />\n);",
+          "template": [
+            "const Ranked = () => (\n  <SkillButton",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"lunge\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Выпад\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"173% урона, пробитие 30%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"skill\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cost",
+              "text": "\n    cost=\"9\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"9 духа · кд 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": "\n    glyph=\"➜\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={SKILL_ART.vypad}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rank",
+              "text": "\n    rank={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "description",
+                "tone",
+                "cost",
+                "meta",
+                "glyph",
+                "icon",
+                "rank",
+                "open"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Level 5 unlocks rank 2 for the regular skills and scales their description."
+        },
         "components-skill-button--ultimate": {
           "id": "components-skill-button--ultimate",
           "name": "Ultimate",
-          "snippet": "const Ultimate = () => (\n  <SkillButton\n    id=\"crush\"\n    name=\"Сокрушение\"\n    description=\"Обрушивает оружие на врага и оглушает его.\"\n    tone=\"ultimate\"\n    cost=\"20\"\n    meta=\"20 духа · раз за бой, с 3-го раунда\"\n    glyph=\"⚡\"\n  />\n);",
+          "snippet": "const Ultimate = () => (\n  <SkillButton\n    id=\"crush\"\n    name=\"Сокрушение\"\n    description=\"Обрушивает оружие на врага и оглушает его.\"\n    tone=\"ultimate\"\n    cost=\"20\"\n    meta=\"20 духа · раз за бой, с 3-го раунда\"\n    glyph=\"⚡\"\n    icon={SKILL_ART.sokrushenie}\n  />\n);",
           "template": [
             "const Ultimate = () => (\n  <SkillButton",
             {
@@ -204,6 +307,12 @@
               "space": "\n    "
             },
             {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={SKILL_ART.sokrushenie}",
+              "space": "\n    "
+            },
+            {
               "kind": "attrs",
               "spread": true,
               "except": [
@@ -213,7 +322,8 @@
                 "tone",
                 "cost",
                 "meta",
-                "glyph"
+                "glyph",
+                "icon"
               ],
               "separator": "\n    ",
               "text": "",
@@ -225,7 +335,7 @@
         "components-skill-button--prayer": {
           "id": "components-skill-button--prayer",
           "name": "Prayer",
-          "snippet": "const Prayer = () => (\n  <SkillButton\n    id=\"prayer1\"\n    name=\"Пряжа\"\n    description=\"Молитва Мокоши: лечит 25% здоровья.\"\n    tone=\"prayer\"\n    cost=\"8\"\n    meta=\"8 духа · кд 3\"\n    glyph=\"☾\"\n  />\n);",
+          "snippet": "const Prayer = () => (\n  <SkillButton\n    id=\"prayer1\"\n    name=\"Пряжа\"\n    description=\"Молитва Мокоши: лечит 25% здоровья.\"\n    tone=\"prayer\"\n    cost=\"8\"\n    meta=\"8 духа · кд 3\"\n    glyph=\"☾\"\n    icon={SKILL_ART.pryazha}\n  />\n);",
           "template": [
             "const Prayer = () => (\n  <SkillButton",
             {
@@ -271,6 +381,12 @@
               "space": "\n    "
             },
             {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={SKILL_ART.pryazha}",
+              "space": "\n    "
+            },
+            {
               "kind": "attrs",
               "spread": true,
               "except": [
@@ -280,7 +396,8 @@
                 "tone",
                 "cost",
                 "meta",
-                "glyph"
+                "glyph",
+                "icon"
               ],
               "separator": "\n    ",
               "text": "",
@@ -292,7 +409,7 @@
         "components-skill-button--disabled": {
           "id": "components-skill-button--disabled",
           "name": "Disabled",
-          "snippet": "const Disabled = () => (\n  <SkillButton\n    id=\"stance\"\n    name=\"Стойка\"\n    description=\"Глухая защита: два раунда подряд входящий физический урон ниже вдвое.\"\n    tone=\"skill\"\n    cost=\"кд 2\"\n    meta=\"6 духа · кд 3\"\n    glyph=\"◆\"\n    disabled\n    open\n  />\n);",
+          "snippet": "const Disabled = () => (\n  <SkillButton\n    id=\"stance\"\n    name=\"Стойка\"\n    description=\"Глухая защита: два раунда подряд входящий физический урон ниже вдвое.\"\n    tone=\"skill\"\n    cost=\"кд 2\"\n    meta=\"6 духа · кд 3\"\n    glyph=\"◆\"\n    icon={SKILL_ART.stoyka}\n    disabled\n    open\n  />\n);",
           "template": [
             "const Disabled = () => (\n  <SkillButton",
             {
@@ -339,6 +456,12 @@
             },
             {
               "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={SKILL_ART.stoyka}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
               "arg": "disabled",
               "text": "\n    disabled",
               "space": "\n    "
@@ -360,6 +483,7 @@
                 "cost",
                 "meta",
                 "glyph",
+                "icon",
                 "disabled",
                 "open"
               ],
@@ -370,12 +494,12 @@
             "\n  />\n);"
           ]
         },
-        "components-skill-button--with-image": {
-          "id": "components-skill-button--with-image",
-          "name": "With Image",
-          "snippet": "const WithImage = () => (\n  <SkillButton\n    id=\"demo\"\n    name=\"Пример PNG\"\n    description=\"Так выглядит настоящая картинка умения.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"➜\"\n    icon={goldIcon}\n  />\n);",
+        "components-skill-button--placeholder": {
+          "id": "components-skill-button--placeholder",
+          "name": "Placeholder without art",
+          "snippet": "const Placeholder = () => (\n  <SkillButton\n    id=\"demo\"\n    name=\"Пример\"\n    description=\"Так выглядит будущее умение без готовой картинки.\"\n    tone=\"skill\"\n    cost=\"8\"\n    meta=\"9 духа · кд 2\"\n    glyph=\"✦\"\n    icon={SKILL_ART.vypad}\n  />\n);",
           "template": [
-            "const WithImage = () => (\n  <SkillButton",
+            "const Placeholder = () => (\n  <SkillButton",
             {
               "kind": "attr",
               "arg": "id",
@@ -385,13 +509,13 @@
             {
               "kind": "attr",
               "arg": "name",
-              "text": "\n    name=\"Пример PNG\"",
+              "text": "\n    name=\"Пример\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"Так выглядит настоящая картинка умения.\"",
+              "text": "\n    description=\"Так выглядит будущее умение без готовой картинки.\"",
               "space": "\n    "
             },
             {
@@ -415,13 +539,13 @@
             {
               "kind": "attr",
               "arg": "glyph",
-              "text": "\n    glyph=\"➜\"",
+              "text": "\n    glyph=\"✦\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "icon",
-              "text": "\n    icon={goldIcon}",
+              "text": "\n    icon={SKILL_ART.vypad}",
               "space": "\n    "
             },
             {
@@ -443,7 +567,7 @@
             },
             "\n  />\n);"
           ],
-          "description": "The slot is already a picture slot: drop a PNG into `icon` and the placeholder goes away."
+          "description": "A skill without a painted PNG yet keeps the labelled placeholder and its glyph."
         }
       }
     }

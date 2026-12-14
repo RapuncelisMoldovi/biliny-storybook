@@ -138,12 +138,10 @@
             "name": "levelUp",
             "required": false,
             "type": {
-              "name": "boolean"
+              "name": "LevelUpDetails"
             },
             "description": "",
-            "defaultValue": {
-              "value": "false"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "ResultsProps",
               "fileName": "src/patterns/results-summary/results-summary.tsx"
@@ -293,14 +291,12 @@
           "description": "",
           "type": {
             "required": false,
-            "name": "boolean"
+            "name": "other",
+            "value": "LevelUpDetails"
           },
           "table": {
             "type": {
-              "summary": "boolean"
-            },
-            "defaultValue": {
-              "summary": "false"
+              "summary": "LevelUpDetails"
             }
           }
         },

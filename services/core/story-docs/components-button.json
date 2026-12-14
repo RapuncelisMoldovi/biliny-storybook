@@ -336,6 +336,15 @@
             },
             "\n  </Button>\n);"
           ]
+        },
+        "components-button--disabled-link": {
+          "id": "components-button--disabled-link",
+          "name": "Disabled and pending links",
+          "snippet": "const DisabledLink = () => row(\n  <>\n    <Button href=\"#hero\" disabled>\n      Лист героя\n    </Button>\n    <Button href=\"#travel\" pending>\n      Сохраняется\n    </Button>\n  </>,\n);",
+          "template": [
+            "const DisabledLink = () => row(\n  <>\n    <Button href=\"#hero\" disabled>\n      Лист героя\n    </Button>\n    <Button href=\"#travel\" pending>\n      Сохраняется\n    </Button>\n  </>,\n);"
+          ],
+          "description": "A disabled or pending anchor keeps link semantics but is inert: no tab stop, no navigation."
         }
       }
     }

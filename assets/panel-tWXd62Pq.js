@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-CHHEwPoI.js";import"./panel-CCmz0oEG.js";function n({children:e,className:t,label:n}){return(0,r.jsx)(`section`,{className:[`panel`,t].filter(Boolean).join(` `),"aria-label":n,children:e})}var r;function i(){return(i=e((()=>{r=t()})))()}export{i as n,n as t};

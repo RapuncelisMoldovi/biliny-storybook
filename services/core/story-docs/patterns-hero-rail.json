@@ -9,7 +9,7 @@
         "patterns-hero-rail--combat": {
           "id": "patterns-hero-rail--combat",
           "name": "Combat",
-          "snippet": "const Combat = () => (\n  <HeroRail\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    hp={{ value: 140, max: 140 }}\n    sp={{ value: 30, max: 30 }}\n    gold={2}\n    silver={50}\n    forces={{ value: 14, max: 20 }}\n    damage={15}\n    armor=\"0 (0%)\"\n    crit=\"10%\"\n    dodge=\"3%\"\n    statuses={statuses}\n    prayers={prayers}\n    footnotes={[\"Покровители: Перун · Мокошь\", \"Ранги: Выпад 2 · Рассечение 2 · Стойка 2\"]}\n  />\n);",
+          "snippet": "const Combat = () => (\n  <HeroRail\n    name=\"Ведагор\"\n    cls=\"Ратник\"\n    level={5}\n    hp={{ value: 140, max: 140 }}\n    sp={{ value: 30, max: 30 }}\n    gold={2}\n    silver={50}\n    forces={{ value: 14, max: 20 }}\n    damage={15}\n    armor=\"0 (0%)\"\n    crit=\"10%\"\n    dodge=\"3%\"\n    statuses={statuses}\n    prayers={prayers}\n    footnotes={[\"Покровители: Мокошь · Велес\", \"Ранги: Выпад 2 · Рассечение 2 · Стойка 2\"]}\n  />\n);",
           "template": [
             "const Combat = () => (\n  <HeroRail",
             {
@@ -99,7 +99,7 @@
             {
               "kind": "attr",
               "arg": "footnotes",
-              "text": "\n    footnotes={[\"Покровители: Перун · Мокошь\", \"Ранги: Выпад 2 · Рассечение 2 · Стойка 2\"]}",
+              "text": "\n    footnotes={[\"Покровители: Мокошь · Велес\", \"Ранги: Выпад 2 · Рассечение 2 · Стойка 2\"]}",
               "space": "\n    "
             },
             {

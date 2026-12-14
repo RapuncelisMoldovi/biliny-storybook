@@ -1,0 +1,8 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-CHHEwPoI.js";import{n,t as r}from"./map-route-DR54qqdH.js";var i,a,o,s,c,l;function u(){return(u=e((()=>{n(),i=t(),a={title:`Components/Map route`,component:r,tags:[`autodocs`],parameters:{layout:`centered`,docs:{description:{component:`The dashed preview the prototype draws from the centre of the hero's cell to the centre of the point being inspected. Gold when the place can be visited, muted when it is locked or later. The dash travels; reduced motion holds it still. The cells themselves are not part of this component.`}}},args:{tone:`open`}},o={},s={args:{tone:`closed`}},c={render:()=>(0,i.jsxs)(`div`,{className:`sb-col`,style:{alignItems:`center`,gap:24},children:[(0,i.jsx)(r,{tone:`open`}),(0,i.jsx)(r,{tone:`closed`})]})},l=[`Open`,`Closed`,`Both`],o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{}`,...o.parameters?.docs?.source}}},s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{ args: { tone: "closed" } }`,...s.parameters?.docs?.source}}},c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{
+  render: () => (
+    <div className="sb-col" style={{ alignItems: "center", gap: 24 }}>
+      <MapRoute tone="open" />
+      <MapRoute tone="closed" />
+    </div>
+  ),
+}`,...c.parameters?.docs?.source}}}})))()}u();export{c as Both,s as Closed,o as Open,l as __namedExportsOrder,a as default};

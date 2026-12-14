@@ -170,6 +170,25 @@
               }
             ]
           },
+          "rank": {
+            "name": "rank",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Level-derived rank for an unlocked regular skill; omit for attacks, prayers and ultimates.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkillButtonProps",
+              "fileName": "src/components/skill-button/skill-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/skill-button/skill-button.tsx"
+              }
+            ]
+          },
           "glyph": {
             "name": "glyph",
             "required": false,
@@ -423,6 +442,19 @@
           "table": {
             "type": {
               "summary": "string"
+            }
+          }
+        },
+        "rank": {
+          "name": "rank",
+          "description": "Level-derived rank for an unlocked regular skill; omit for attacks, prayers and ultimates.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
             }
           }
         },

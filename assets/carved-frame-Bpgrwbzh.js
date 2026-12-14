@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-0fubBRUu.js";function n({children:e,label:t}){return(0,r.jsx)(`section`,{className:`carved`,"aria-label":t,children:e})}var r;function i(){return(i=e((()=>{r=t()})))()}export{i as n,n as t};

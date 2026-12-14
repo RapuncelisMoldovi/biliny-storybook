@@ -4,30 +4,30 @@
       "id": "patterns-pantheon-card",
       "name": "PantheonCard",
       "path": "./src/patterns/pantheon-card/pantheon-card.stories.tsx",
-      "import": "import { PantheonCard } from './pantheon-card';",
+      "import": "import { PantheonCard } from './pantheon-card';\nimport { SKILL_ART } from '../../assets/skills';",
       "stories": {
         "patterns-pantheon-card--available": {
           "id": "patterns-pantheon-card--available",
           "name": "Available",
-          "snippet": "const Available = () => (\n  <PantheonCard\n    god=\"Перун\"\n    boon=\"+5% к урону\"\n    prayers={[\"Громовой удар\", \"Клятва\"]}\n  />\n);",
+          "snippet": "const Available = () => (\n  <PantheonCard\n    god=\"Мокошь\"\n    boon=\"+15% к получаемому лечению\"\n    prayers={[{ name: \"Пряжа\", icon: SKILL_ART.pryazha }, \"Нить судьбы\"]}\n  />\n);",
           "template": [
             "const Available = () => (\n  <PantheonCard",
             {
               "kind": "attr",
               "arg": "god",
-              "text": "\n    god=\"Перун\"",
+              "text": "\n    god=\"Мокошь\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "boon",
-              "text": "\n    boon=\"+5% к урону\"",
+              "text": "\n    boon=\"+15% к получаемому лечению\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "prayers",
-              "text": "\n    prayers={[\"Громовой удар\", \"Клятва\"]}",
+              "text": "\n    prayers={[{ name: \"Пряжа\", icon: SKILL_ART.pryazha }, \"Нить судьбы\"]}",
               "space": "\n    "
             },
             {
@@ -48,25 +48,25 @@
         "patterns-pantheon-card--selected": {
           "id": "patterns-pantheon-card--selected",
           "name": "Selected",
-          "snippet": "const Selected = () => (\n  <PantheonCard\n    god=\"Перун\"\n    boon=\"+5% к урону\"\n    prayers={[\"Громовой удар\", \"Клятва\"]}\n    selected\n  />\n);",
+          "snippet": "const Selected = () => (\n  <PantheonCard\n    god=\"Мокошь\"\n    boon=\"+15% к получаемому лечению\"\n    prayers={[{ name: \"Пряжа\", icon: SKILL_ART.pryazha }, \"Нить судьбы\"]}\n    selected\n  />\n);",
           "template": [
             "const Selected = () => (\n  <PantheonCard",
             {
               "kind": "attr",
               "arg": "god",
-              "text": "\n    god=\"Перун\"",
+              "text": "\n    god=\"Мокошь\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "boon",
-              "text": "\n    boon=\"+5% к урону\"",
+              "text": "\n    boon=\"+15% к получаемому лечению\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "prayers",
-              "text": "\n    prayers={[\"Громовой удар\", \"Клятва\"]}",
+              "text": "\n    prayers={[{ name: \"Пряжа\", icon: SKILL_ART.pryazha }, \"Нить судьбы\"]}",
               "space": "\n    "
             },
             {
@@ -94,7 +94,7 @@
         "patterns-pantheon-card--locked": {
           "id": "patterns-pantheon-card--locked",
           "name": "Locked",
-          "snippet": "const Locked = () => (\n  <PantheonCard\n    god=\"Велес\"\n    boon=\"+10 к максимуму Духа\"\n    prayers={[\"Громовой удар\", \"Клятва\"]}\n    locked\n  />\n);",
+          "snippet": "const Locked = () => (\n  <PantheonCard\n    god=\"Велес\"\n    boon=\"+10 к максимуму Духа\"\n    prayers={[\"Навий шёпот\", { name: \"Сглаз\", icon: SKILL_ART.sglaz }]}\n    locked\n  />\n);",
           "template": [
             "const Locked = () => (\n  <PantheonCard",
             {
@@ -112,7 +112,7 @@
             {
               "kind": "attr",
               "arg": "prayers",
-              "text": "\n    prayers={[\"Громовой удар\", \"Клятва\"]}",
+              "text": "\n    prayers={[\"Навий шёпот\", { name: \"Сглаз\", icon: SKILL_ART.sglaz }]}",
               "space": "\n    "
             },
             {

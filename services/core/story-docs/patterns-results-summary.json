@@ -55,7 +55,7 @@
         "patterns-results-summary--level-up": {
           "id": "patterns-results-summary--level-up",
           "name": "Level Up",
-          "snippet": "const LevelUp = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    subtitle=\"Все три схватки выиграны. Начислен полный бонус локации.\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+95\" },\n      { label: \"Убито\", value: \"3 / 3\" },\n    ]}\n    lootCards={[\n      { id: \"axe\", name: \"Топор тяжёлый\", meta: \"Оружие · +15% к урону\", equipped: false },\n      { id: \"belt\", name: \"Пояс верёвочный\", meta: \"Пояс · 1 броня\", equipped: true },\n    ]}\n    levelUp\n  />\n);",
+          "snippet": "const LevelUp = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    subtitle=\"Все три схватки выиграны. Начислен полный бонус локации.\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+95\" },\n      { label: \"Убито\", value: \"3 / 3\" },\n    ]}\n    lootCards={[\n      { id: \"axe\", name: \"Топор тяжёлый\", meta: \"Оружие · +15% к урону\", equipped: false },\n      { id: \"belt\", name: \"Пояс верёвочный\", meta: \"Пояс · 1 броня\", equipped: true },\n    ]}\n    levelUp={{ level: 2, points: 2, unlockedSkills: [\"Рассечение\"] }}\n  />\n);",
           "template": [
             "const LevelUp = () => (\n  <ResultsSummary",
             {
@@ -85,7 +85,60 @@
             {
               "kind": "attr",
               "arg": "levelUp",
-              "text": "\n    levelUp",
+              "text": "\n    levelUp={{ level: 2, points: 2, unlockedSkills: [\"Рассечение\"] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "outcome",
+                "subtitle",
+                "rows",
+                "lootCards",
+                "levelUp"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-results-summary--rank-up": {
+          "id": "patterns-results-summary--rank-up",
+          "name": "Level up — rank rises",
+          "snippet": "const RankUp = () => (\n  <ResultsSummary\n    outcome=\"win\"\n    subtitle=\"Все три схватки выиграны. Начислен полный бонус локации.\"\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+95\" },\n      { label: \"Убито\", value: \"3 / 3\" },\n    ]}\n    lootCards={[\n      { id: \"axe\", name: \"Топор тяжёлый\", meta: \"Оружие · +15% к урону\", equipped: false },\n      { id: \"belt\", name: \"Пояс верёвочный\", meta: \"Пояс · 1 броня\", equipped: true },\n    ]}\n    levelUp={{\n      level: 5,\n      points: 2,\n      rankedSkills: [\n        { name: \"Выпад\", rank: 2 },\n        { name: \"Рассечение\", rank: 2 },\n        { name: \"Стойка\", rank: 2 },\n      ],\n    }}\n  />\n);",
+          "template": [
+            "const RankUp = () => (\n  <ResultsSummary",
+            {
+              "kind": "attr",
+              "arg": "outcome",
+              "text": "\n    outcome=\"win\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Все три схватки выиграны. Начислен полный бонус локации.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: \"Опыт\", value: \"+120\" },\n      { label: \"Сребреники\", value: \"+95\" },\n      { label: \"Убито\", value: \"3 / 3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lootCards",
+              "text": "\n    lootCards={[\n      { id: \"axe\", name: \"Топор тяжёлый\", meta: \"Оружие · +15% к урону\", equipped: false },\n      { id: \"belt\", name: \"Пояс верёвочный\", meta: \"Пояс · 1 броня\", equipped: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "levelUp",
+              "text": "\n    levelUp={{\n      level: 5,\n      points: 2,\n      rankedSkills: [\n        { name: \"Выпад\", rank: 2 },\n        { name: \"Рассечение\", rank: 2 },\n        { name: \"Стойка\", rank: 2 },\n      ],\n    }}",
               "space": "\n    "
             },
             {

@@ -1,0 +1,92 @@
+{
+  "components": {
+    "patterns-hero-skills": {
+      "id": "patterns-hero-skills",
+      "path": "./src/patterns/hero-skills/hero-skills.stories.tsx",
+      "name": "HeroSkills",
+      "description": "The hero sheet's class skill list: unlock level, current rank, cost, cooldown and rank-scaled copy.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroSkills",
+        "exportName": "HeroSkills",
+        "filePath": "src/patterns/hero-skills/hero-skills.tsx",
+        "props": {
+          "skills": {
+            "name": "skills",
+            "required": true,
+            "type": {
+              "name": "HeroSkill[]",
+              "element": {
+                "name": "HeroSkill"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroSkillsProps",
+              "fileName": "src/patterns/hero-skills/hero-skills.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-skills/hero-skills.tsx"
+              }
+            ]
+          },
+          "classLabel": {
+            "name": "classLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The class and level the projection belongs to.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroSkillsProps",
+              "fileName": "src/patterns/hero-skills/hero-skills.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/hero-skills/hero-skills.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "skills": {
+          "name": "skills",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "HeroSkill[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "HeroSkill"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "HeroSkill[]"
+            }
+          }
+        },
+        "classLabel": {
+          "name": "classLabel",
+          "description": "The class and level the projection belongs to.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

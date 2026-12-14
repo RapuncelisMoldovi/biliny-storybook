@@ -53,9 +53,9 @@
             "name": "prayers",
             "required": true,
             "type": {
-              "name": "string[]",
+              "name": "PantheonPrayer[]",
               "element": {
-                "name": "string"
+                "name": "PantheonPrayer"
               }
             },
             "description": "",
@@ -166,15 +166,16 @@
           "description": "",
           "type": {
             "required": true,
-            "raw": "string[]",
+            "raw": "PantheonPrayer[]",
             "name": "array",
             "value": {
-              "name": "string"
+              "name": "other",
+              "value": "PantheonPrayer"
             }
           },
           "table": {
             "type": {
-              "summary": "string[]"
+              "summary": "PantheonPrayer[]"
             }
           }
         },
