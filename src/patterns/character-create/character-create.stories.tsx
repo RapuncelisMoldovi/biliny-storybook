@@ -25,6 +25,7 @@ const CLASSES: CreateClassOption[] = [
     starterKit: "Лук охотничий · Рубаха льняная · 3 Зелья здоровья",
     derivedSummary: "Здоровье 95 · Дух 30 · Крит 13%",
     skills: ["Прицельный выстрел (1 ур.)", "Град стрел (2 ур.)", "Шаг назад (4 ур.)", "Смертельный залп (7 ур.)"],
+    art: { m: HERO_ART.streletsMale, f: HERO_ART.streletsFemale },
   },
   {
     id: "plastun",
@@ -36,6 +37,7 @@ const CLASSES: CreateClassOption[] = [
     starterKit: "Нож костяной · Рубаха льняная · 3 Зелья здоровья",
     derivedSummary: "Здоровье 95 · Дух 36 · Уклон 11%",
     skills: ["Удар в спину (1 ур.)", "Отравленный клинок (2 ур.)", "Скрытность (4 ур.)", "Удар из тьмы (7 ур.)"],
+    art: { m: HERO_ART.plastunMale },
   },
   {
     id: "volhv",
@@ -47,6 +49,7 @@ const CLASSES: CreateClassOption[] = [
     starterKit: "Посох ясеневый · Рубаха льняная · 3 Зелья здоровья",
     derivedSummary: "Здоровье 95 · Дух 42 · Магрезист 16%",
     skills: ["Огонь (1 ур.)", "Порча (2 ур.)", "Ледяные оковы (4 ур.)", "Навьи оковы (7 ур.)"],
+    art: { f: HERO_ART.volkhvFemale },
   },
 ];
 
@@ -84,8 +87,8 @@ export const RatnikFemale: Story = {
   args: { initialGender: "f" },
 };
 
-export const StreletsPlaceholder: Story = {
-  args: { initialClassId: "strelets", initialGodId: "veles", initialName: "Светозар" },
+export const PlastunFemalePlaceholder: Story = {
+  args: { initialClassId: "plastun", initialGender: "f", initialGodId: "veles", initialName: "Морока" },
 };
 
 export const InvalidName: Story = {

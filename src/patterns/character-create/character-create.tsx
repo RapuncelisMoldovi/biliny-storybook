@@ -17,7 +17,7 @@ export type CreateClassOption = {
   starterKit: string;
   derivedSummary: string;
   skills: string[];
-  art?: { m: string; f: string };
+  art?: { m?: string; f?: string };
 };
 
 export type CreateGodOption = {

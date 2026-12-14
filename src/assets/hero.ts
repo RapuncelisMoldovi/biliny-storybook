@@ -2,6 +2,19 @@ import full from "./hero/class_ratnik.jpg";
 import portrait from "./hero/portrait_ratnik.jpg";
 import ratnikMale from "./hero/class_ratnik_m.jpg";
 import ratnikFemale from "./hero/class_ratnik_f.jpg";
+import streletsMale from "./hero/class_strelets_m.png";
+import streletsFemale from "./hero/class_strelets_f.png";
+import plastunMale from "./hero/class_plastun_m.png";
+import volkhvFemale from "./hero/class_volkhv_f.png";
 
-/** The Ratnik. The full body fills the paper doll; the 1:1 crop fills the rails; M/F serve creation. */
-export const HERO_ART = { full, portrait, ratnikMale, ratnikFemale } as const;
+/** Class full-body illustrations and Ratnik 1:1 rail portrait. */
+export const HERO_ART = {
+  full,
+  portrait,
+  ratnikMale,
+  ratnikFemale,
+  streletsMale,
+  streletsFemale,
+  plastunMale,
+  volkhvFemale,
+} as const;
