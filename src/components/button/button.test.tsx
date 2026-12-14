@@ -44,4 +44,15 @@ describe("Button", () => {
     const button = screen.getByRole("button", { name: "Идти" });
     expect(button).toHaveClass("btn", "btn--sm", "btn--primary");
   });
+
+  it("forwards the pressed state of a toggle", () => {
+    const { rerender } = render(<Button aria-pressed={false}>На всю ширину</Button>);
+    expect(screen.getByRole("button", { name: "На всю ширину" })).toHaveAttribute("aria-pressed", "false");
+    rerender(
+      <Button aria-pressed href="#map">
+        Свернуть карту
+      </Button>,
+    );
+    expect(screen.getByRole("link", { name: "Свернуть карту" })).toHaveAttribute("aria-pressed", "true");
+  });
 });

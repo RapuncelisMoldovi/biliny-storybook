@@ -29,6 +29,8 @@ export type ButtonProps = {
   type?: "button" | "submit";
   title?: string;
   "aria-label"?: string;
+  /** A toggle, not a one-shot action: «На всю ширину» and the like. Forwarded, like `aria-label`. */
+  "aria-pressed"?: boolean;
 };
 
 const classes = (props: ButtonProps) =>
@@ -64,6 +66,7 @@ export function Button(props: ButtonProps) {
         href={props.href}
         title={props.title}
         aria-label={props["aria-label"]}
+        aria-pressed={props["aria-pressed"]}
         onClick={props.onClick}
       >
         {body}
@@ -79,6 +82,7 @@ export function Button(props: ButtonProps) {
       disabled={props.disabled}
       aria-busy={props.pending ? true : undefined}
       aria-label={props["aria-label"]}
+      aria-pressed={props["aria-pressed"]}
       title={props.title}
       onClick={props.onClick}
     >

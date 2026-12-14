@@ -6,10 +6,11 @@ const meta = {
   component: MapLegend,
   tags: ["autodocs"],
   parameters: {
+    layout: "centered",
     docs: {
       description: {
         component:
-          "The plate in the corner of the Заречье map. Three marks: the hero's current point, a place that can be raided, and a landmark that is not open yet. The terrain of the map is not part of this component.",
+          "The quiet row under the Заречье hex field. Three cell marks, each drawn as the hexagon it names: where the hero stands, a place that can be raided, and a cell that is closed or comes later. The land of the field is not part of this component.",
       },
     },
   },

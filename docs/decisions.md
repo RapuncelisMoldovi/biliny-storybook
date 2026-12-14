@@ -16,6 +16,7 @@
 | 2026-12-10 | The clickable prototype is the design base | Components and states in this gallery are taken from `prototype/` in the game repo. The gallery does not lead the look |
 | 2026-12-09 | Painted gold, silver and heart icons | Superseded 2026-12-10. The painted heart is not used. Gold and silver are the purse coins in the prototype header |
 | 2026-12-09 | Abilities are square PNG slots | Each action is a 64 px square with the future skill PNG inside, a cost badge in the corner, and the name and description in a tooltip on hover and on keyboard focus. The placeholder is the same art slot the toolbars already outline, so dropping a PNG is a one-line change |
+| 2026-12-14 | The Заречье map is a hex field of pictured cells; the diamond pins and the single panorama are retired | The owner's sketch is the composition reference. 36 pointy-top cells, one full-colour PNG per cell copied from the game's `art/map/hex`, masked to the hexagon in CSS. `Patterns/Map field` and `Patterns/Map list` own the layout and the list rule; `Components/Map node`, `Map legend` and `Map route` own the cell, its states and the route line. Cell geometry is registered as `--hex-w`, `--hex-h` and `--hex-ring-pad`. Places and terrain reach the patterns as props; the twelve destinations are a fixture |
 
 ## Measured contrast
 

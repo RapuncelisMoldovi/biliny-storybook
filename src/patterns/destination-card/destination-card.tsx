@@ -1,6 +1,7 @@
 import { useId } from "react";
 import { Button } from "../../components/button/button";
 import { KnotDivider } from "../../components/knot-divider/knot-divider";
+import { LockGlyph } from "../../components/map-node/map-glyphs";
 import "../../components/panel/panel.css";
 import "./destination-card.css";
 
@@ -29,16 +30,17 @@ export type DestinationCardProps = {
   art?: string;
 };
 
+/** The badge mark of an open place and of the hero's point. Closed places carry a reason. */
 const BADGE: Record<DestinationKind, string> = {
   available: "◆ Доступна для вылазки",
   current: "◈ Текущая точка",
-  locked: "🔒",
+  locked: "",
   later: "◇",
 };
 
 /**
  * The point card beside the Заречье map. Selection fills this card. The action is the
- * only control that enters the place; choosing a pin never moves the hero.
+ * only control that enters the place; choosing a cell never moves the hero.
  */
 export function DestinationCard({
   name,
@@ -57,7 +59,11 @@ export function DestinationCard({
     <aside className="panel destination-card" aria-labelledby={titleId}>
       <p className="destination-card__kicker">Точка пути</p>
       <h2 id={titleId}>{name}</h2>
-      <p className={`destination-card__badge destination-card__badge--${kind}`}>{badge}</p>
+      <p className={`destination-card__badge destination-card__badge--${kind}`}>
+        {/* The lock is drawn, as on the field; the empty diamond names a later place. */}
+        {kind === "locked" ? <LockGlyph /> : null}
+        {kind === "locked" ? reason : badge}
+      </p>
       {art ? <img className="destination-card__art" src={art} alt="" width={512} height={256} /> : null}
       <KnotDivider />
       <p className="destination-card__summary">{summary}</p>

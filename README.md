@@ -28,9 +28,9 @@ npm run build-storybook
 |---|---|---|
 | Foundations | 8 pages | `src/foundations` |
 | Primitives | 24 components | `src/components/*` |
-| Patterns | 17 compositions | `src/patterns/*` |
+| Patterns | 19 compositions | `src/patterns/*` |
 | Screens | 2 screens (Капище, Острог) | `src/screens/*` |
-| Stories | 163 stories (43 entries) | co-located with their component, pattern or screen |
+| Stories | 171 stories (45 entries) | co-located with their component, pattern or screen |
 
 The gallery focuses on components and patterns, plus the Капище (`shrine`) and Острог (`ostrog`) screens mirrored from the prototype. Working screens live in the game repository's `prototype/` and `mockups/`.
 

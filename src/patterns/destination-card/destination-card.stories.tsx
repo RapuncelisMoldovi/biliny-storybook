@@ -7,7 +7,8 @@ import { DestinationCard } from "./destination-card";
 
 const raid = {
   name: "Заброшенная весь",
-  summary: "Локация 1–3-го уровня. Три боя; начало вылазки стоит 5 Сил.",
+  summary:
+      "Локация 1–3-го уровня. Три боя; начало вылазки стоит 5 Сил. Дым стелется над покосившимися избами, а в погребах прячется нежить.",
   facts: [
     { label: "Переход", value: "0 Сил" },
     { label: "Вылазка", value: "3 боя · 5 Сил" },
@@ -24,7 +25,7 @@ const meta = {
     docs: {
       description: {
         component:
-          "The point card beside the map. Four kinds match the prototype: a place open for a raid, the hero's current point, a place locked by level, and a landmark whose screen comes later. The badge carries the kind in a mark as well as in colour. The action is the only control that enters the place.",
+          "The point card beside the Заречье hex field. Four kinds match the prototype: a place open for a raid, the hero's current point, a place locked by level, and a landmark whose screen comes later. The badge carries the kind in a mark as well as in colour; a locked place shows a drawn lock. The action is the only control that enters the place.",
       },
     },
   },
@@ -52,7 +53,7 @@ export const Current: Story = {
       { label: "Переход", value: "0 Сил" },
       { label: "Лечение", value: "Бесплатно" },
     ],
-    action: { label: "Войти в Острог (лечение)", href: "#ostrog" },
+    action: { label: "Войти в Острог", href: "#ostrog" },
     art: ostrogArt,
   },
 };
@@ -73,7 +74,7 @@ export const Later: Story = {
   args: {
     name: "Поле",
     kind: "later",
-    reason: "Экран позже",
+    reason: "Позже",
     summary: "Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.",
     facts: [],
     action: undefined,
@@ -96,7 +97,7 @@ export const AllKinds: Story = {
             { label: "Переход", value: "0 Сил" },
             { label: "Лечение", value: "Бесплатно" },
           ]}
-          action={{ label: "Войти в Острог (лечение)" }}
+          action={{ label: "Войти в Острог" }}
         />
       </div>
       <div style={{ width: 280 }}>
@@ -106,7 +107,7 @@ export const AllKinds: Story = {
         <DestinationCard
           name="Поле"
           kind="later"
-          reason="Экран позже"
+          reason="Позже"
           summary="Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград."
         />
       </div>

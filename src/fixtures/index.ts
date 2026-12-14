@@ -1,5 +1,6 @@
 /** Shared fixture data. Copied from the game design docs; the client never computes these. */
 import type { SkillButtonProps } from "../components/skill-button/skill-button";
+import type { MapPlace } from "../patterns/map-list/map-list";
 
 export const hero = {
   name: "Ведагор",
@@ -228,3 +229,22 @@ export const bagItems = [
   { name: "Оберег-клык", art: "charm" as const, rarity: "legendary" as const, category: "jewel" as const },
   { name: "Меч зари", art: "weapon" as const, rarity: "divine" as const, category: "weapon" as const },
 ];
+
+/** The hero stands here: the origin cell of the owner's sketch, bottom-left. */
+export const mapOrigin = "ostrog";
+
+/** The twelve destinations of the Заречье hex field. Острог is the origin, bottom-left. */
+export const mapDestinations = [
+  { id: "ostrog", name: "Острог", col: 0, row: 5, status: "available", sub: "ты здесь", action: "Войти в Острог" },
+  { id: "ves", name: "Заброшенная весь", col: 1, row: 4, status: "available", action: "К вылазке (5 Сил)" },
+  { id: "bor", name: "Тихий бор", col: 3, row: 2, status: "available", action: "К вылазке (5 Сил)" },
+  { id: "kurgan", name: "Курган", col: 5, row: 0, status: "locked", sub: "6-й уровень", reason: "Нужен 6-й уровень" },
+  { id: "pole", name: "Поле", col: 1, row: 5, status: "later", sub: "позже", reason: "Позже" },
+  { id: "logovo", name: "Логово", col: 1, row: 1, status: "later", sub: "позже", reason: "Позже" },
+  { id: "travy", name: "Травы", col: 0, row: 3, status: "later", sub: "позже", reason: "Позже" },
+  { id: "melnica", name: "Мельница", col: 4, row: 5, status: "later", sub: "позже", reason: "Позже" },
+  { id: "brod", name: "Брод", col: 4, row: 4, status: "later", sub: "позже", reason: "Позже" },
+  { id: "chasovnya", name: "Часовня", col: 4, row: 2, status: "later", sub: "позже", reason: "Позже" },
+  { id: "kladbishe", name: "Кладбище", col: 5, row: 1, status: "later", sub: "позже", reason: "Позже" },
+  { id: "tropa", name: "Волчья тропа", col: 4, row: 1, status: "later", sub: "позже", reason: "Позже" },
+] as const satisfies readonly MapPlace[];

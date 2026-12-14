@@ -1,107 +1,203 @@
-.map-pin {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
+/*
+ * Cell geometry of the Заречье field, as named properties. The prototype writes the
+ * same values from its MAP_HEX constant; here they are the registered initial values.
+ */
+@property --hex-w {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 84px;
+}
+
+@property --hex-h {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 96px;
+}
+
+@property --hex-ring-pad {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 8px;
+}
+
+/* A cell and its mark share one box; the field places them with left and top. */
+.hex-node,
+.hex-mark {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--hex-w);
+  height: var(--hex-h);
+}
+
+/* The button is clipped to the hexagon: the hit area is the cell and nothing else. */
+.hex-node {
+  z-index: 1;
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--text);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
   cursor: pointer;
-  transition: transform 200ms var(--ease);
 }
 
-.map-pin:hover,
-.map-pin.is-hover {
-  transform: translateY(-4px) scale(1.08);
+/* The ring of the mark is the focus style; the clip would cut an outline away. */
+.hex-node:focus {
+  outline: none;
 }
 
-.map-pin__diamond {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border: 2px solid var(--border);
-  background: linear-gradient(135deg, var(--panel-2), var(--bar-bg));
-  box-shadow: inset 0 0 8px var(--glow-gold-soft);
-  transform: rotate(45deg);
-  transition: transform 200ms var(--ease), box-shadow 200ms var(--ease), border-color 200ms var(--ease);
+/* The picture is the cell's own PNG, set inline; the hexagon mask is CSS, not the file. */
+.hex-pic {
+  position: absolute;
+  inset: 0;
+  background-size: 100% 100%;
+  transition: filter 160ms var(--ease), transform 80ms var(--ease);
 }
 
-.map-pin__diamond > span {
-  display: inline-block;
-  color: var(--gold-bright);
-  font-size: var(--fs-12);
-  line-height: 1;
-  transform: rotate(-45deg);
+.hex-node:hover .hex-pic,
+.hex-node:focus-visible .hex-pic,
+.hex-node.is-hover .hex-pic {
+  filter: brightness(1.2) saturate(1.08);
 }
 
-.map-pin__label {
+.hex-node:active .hex-pic {
+  transform: scale(0.98);
+}
+
+.hex-node.is-locked .hex-pic {
+  filter: grayscale(0.55) brightness(0.74);
+}
+
+.hex-node.is-later .hex-pic {
+  filter: grayscale(0.7) brightness(0.6);
+}
+
+/* The mark draws outside the clip: state rings and the name plate. It never takes input. */
+.hex-mark {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hex-mark-ring {
+  position: absolute;
+  left: calc(var(--hex-ring-pad) * -1);
+  top: calc(var(--hex-ring-pad) * -1);
+  width: calc(var(--hex-w) + var(--hex-ring-pad) * 2);
+  height: calc(var(--hex-h) + var(--hex-ring-pad) * 2);
+  overflow: visible;
+}
+
+.hex-ring {
+  fill: none;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.hex-node + .hex-mark .hex-ring--inner {
+  stroke: var(--border);
+}
+
+.hex-node + .hex-mark .hex-ring--outer {
+  stroke: transparent;
+  stroke-width: 4;
+}
+
+.hex-node:hover + .hex-mark .hex-ring--outer,
+.hex-node.is-hover + .hex-mark .hex-ring--outer {
+  stroke: var(--gold);
+}
+
+.hex-node:focus-visible + .hex-mark .hex-ring--outer,
+.hex-node:focus-visible + .hex-mark .hex-ring--inner {
+  stroke: var(--gold-bright);
+}
+
+/* Where the hero stands: one solid warm ring that breathes. */
+.hex-node[aria-current="location"] + .hex-mark .hex-ring--outer {
+  stroke: var(--gold);
+  animation: hex-ring-breath 2.5s ease-in-out infinite;
+}
+
+/* The choice: a second light ring and an outer row of dashes. Not colour alone. */
+.hex-node[aria-pressed="true"] + .hex-mark .hex-ring--inner {
+  stroke: var(--text);
+  stroke-width: 4;
+}
+
+.hex-node[aria-pressed="true"] + .hex-mark .hex-ring--outer {
+  stroke: var(--text);
+  stroke-width: 8;
+  stroke-dasharray: 4 8;
+}
+
+.hex-node.is-locked + .hex-mark .hex-ring--inner,
+.hex-node.is-later + .hex-mark .hex-ring--inner {
+  stroke: var(--muted);
+  stroke-dasharray: 4 4;
+}
+
+@keyframes hex-ring-breath {
+  0%,
+  100% {
+    stroke-opacity: 0.55;
+  }
+  50% {
+    stroke-opacity: 1;
+  }
+}
+
+.hex-plate {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--hex-h) - 24px);
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 4px;
+  border: 1px solid var(--border);
   background: var(--bar-bg);
-  border: 1px solid var(--line);
-}
-
-.map-pin__name {
-  padding: 4px 8px;
+  box-shadow: 0 4px 12px var(--shadow);
+  color: var(--text);
   font-family: var(--sans);
   font-size: var(--fs-12);
   font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
   white-space: nowrap;
+  transform: translateX(-50%);
 }
 
-.map-pin__sub {
-  padding: 0 8px 4px;
-  color: var(--gold-bright);
+.hex-plate-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hex-plate-sub {
   font-size: var(--fs-12);
-  white-space: nowrap;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--gold-bright);
 }
 
-.map-pin--current .map-pin__diamond {
+.hex-node.is-locked + .hex-mark .hex-plate,
+.hex-node.is-later + .hex-mark .hex-plate {
+  border-color: var(--line);
+  color: var(--muted);
+}
+
+.hex-node.is-locked + .hex-mark .hex-plate-sub,
+.hex-node.is-later + .hex-mark .hex-plate-sub {
+  color: var(--muted);
+}
+
+.hex-node[aria-pressed="true"] + .hex-mark .hex-plate {
   border-color: var(--gold-bright);
-  background: linear-gradient(135deg, var(--gold-hover), var(--bar-bg));
-  box-shadow: 0 0 0 4px var(--glow-gold-soft), 0 0 20px var(--glow-gold);
-  animation: map-pin-pulse 2.4s var(--ease) infinite;
-}
-
-.map-pin--selected .map-pin__diamond {
-  border-color: var(--gold-bright);
-  box-shadow: 0 0 0 4px var(--glow-map-ring);
-  transform: rotate(45deg) scale(1.12);
-}
-
-.map-pin--locked .map-pin__diamond,
-.map-pin--later .map-pin__diamond {
-  border-style: dashed;
-  opacity: 0.65;
-}
-
-.map-pin:focus-visible {
-  outline: 2px solid var(--focus);
-  outline-offset: 4px;
-}
-
-@keyframes map-pin-pulse {
-  0%,
-  100% {
-    box-shadow: 0 0 0 4px var(--glow-gold-soft), 0 0 16px var(--glow-gold);
-  }
-  50% {
-    box-shadow: 0 0 0 8px var(--glow-map), 0 0 24px var(--glow-gold);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .map-pin,
-  .map-pin:hover,
-  .map-pin.is-hover {
-    transform: none;
-  }
-
-  .map-pin--current .map-pin__diamond {
+  .hex-pic,
+  .hex-node[aria-current="location"] + .hex-mark .hex-ring--outer {
+    transition: none;
     animation: none;
   }
 }

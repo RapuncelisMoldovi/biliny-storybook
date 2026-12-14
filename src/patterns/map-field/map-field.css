@@ -1,0 +1,209 @@
+/*
+ * The middle column of the Заречье map: tools, the wide bar, the canvas and the legend.
+ * Cell geometry is the registered --hex-* properties of the cell; the stage size and the
+ * frame widths come from the pattern's constants, as inline styles.
+ */
+.map-frame {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.map-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 4px;
+}
+
+.map-frame__title {
+  margin: 0;
+  color: var(--gold-bright);
+  font-family: var(--display);
+  font-size: var(--fs-18);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.map-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.map-zoom-group {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  background: var(--badge-bg);
+}
+
+.map-tool-btn {
+  padding: 4px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: var(--fs-12);
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 160ms var(--ease),
+    color 160ms var(--ease);
+}
+
+.map-tool-btn + .map-tool-btn {
+  border-left: 1px solid var(--border);
+}
+
+.map-tool-btn--label {
+  font-variant-numeric: tabular-nums;
+}
+
+.map-tool-btn:hover:not(:disabled) {
+  background: var(--hover);
+  color: var(--gold-bright);
+}
+
+.map-tool-btn:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.map-tool-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* The bar of the wide view. It exists only while the map spans the whole workspace. */
+.map-expanded-hud {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  background: var(--bar-bg);
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.map-frame[data-map-expanded="true"] .map-expanded-hud {
+  display: flex;
+}
+
+.map-expanded-hud__badge {
+  margin: 0;
+  color: var(--gold);
+  font-size: var(--fs-12);
+  font-weight: 600;
+}
+
+.map-expanded-hud__title {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: var(--fs-18);
+  font-weight: 700;
+}
+
+/* The canvas keeps its size and clips the field; the field is scaled inside it. */
+.map-canvas {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--badge-bg);
+  user-select: none;
+}
+
+.map-stage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: 50% 50%;
+  transition: transform 200ms var(--ease);
+}
+
+.hex-layer {
+  position: absolute;
+  inset: 0;
+}
+
+/* Terrain, then the route line, then the cells that take input. */
+.hex-layer--terrain {
+  z-index: 1;
+}
+
+.map-route-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.hex-layer--nodes {
+  z-index: 4;
+}
+
+/* A quiet terrain cell: one picture (set inline), masked to the hexagon in CSS. Never a control. */
+.hex-cell {
+  position: absolute;
+  width: var(--hex-w);
+  height: var(--hex-h);
+  background-size: 100% 100%;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+
+/* The ink contour of the sketch: a hairline frame made of two hexagons. */
+.hex-cell::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--border);
+  opacity: 0.5;
+  clip-path: polygon(
+    evenodd,
+    50% 0,
+    100% 25%,
+    100% 75%,
+    50% 100%,
+    0 75%,
+    0 25%,
+    50% 2px,
+    calc(100% - 2px) 25%,
+    calc(100% - 2px) 75%,
+    50% calc(100% - 2px),
+    2px 75%,
+    2px 25%
+  );
+}
+
+/* The mirrored copy of a picture, so two neighbours never show the same tree twice. */
+.hex-cell.is-flipped {
+  transform: scaleX(-1);
+}
+
+.map-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 4px;
+}
+
+/* The wind rose closes the legend row on the right and names where north is. */
+.map-rose {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  margin-left: auto;
+  opacity: 0.82;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-stage,
+  .map-tool-btn {
+    transition: none;
+  }
+}

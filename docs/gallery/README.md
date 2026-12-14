@@ -12,6 +12,7 @@ Captured from the running component gallery at its real size, dark manager theme
 | `stat-row.png` | `Components/Stat row · All stats` — 24 px painted icons |
 | `divine-frame.png` | The sacred frame at 10×: border light, dust, halo |
 | `icons.png` | `Foundations/Icons · Painted` — gold and silver |
+| `map-field.png` | `Patterns/Map field · Default` — the Заречье hex field, one picture per cell |
 
 ## Refreshing them
 

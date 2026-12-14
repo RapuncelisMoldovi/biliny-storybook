@@ -1,20 +1,21 @@
+import { HEX, hexPoints } from "../map-node/map-node";
 import "./map-legend.css";
 
 const MARKS = [
-  { mark: "◈", label: "текущая точка", tone: "current" },
-  { mark: "◆", label: "вылазка", tone: "open" },
-  { mark: "◇", label: "будущая точка", tone: "later" },
+  { label: "ты здесь", tone: "current" },
+  { label: "вылазка", tone: "open" },
+  { label: "закрыта или позже", tone: "closed" },
 ] as const;
 
-/** The three marks in the corner of the Заречье map. */
+/** The three cell states named under the Заречье hex field. */
 export function MapLegend() {
   return (
     <ul className="map-legend">
       {MARKS.map((item) => (
         <li key={item.tone}>
-          <span className={`map-legend__mark map-legend__mark--${item.tone}`} aria-hidden="true">
-            {item.mark}
-          </span>
+          <svg className="map-legend__glyph" viewBox={`0 0 ${HEX.w} ${HEX.h}`} aria-hidden="true" focusable="false">
+            <polygon className={`map-legend__hex map-legend__hex--${item.tone}`} points={hexPoints(-4)} />
+          </svg>
           {item.label}
         </li>
       ))}
