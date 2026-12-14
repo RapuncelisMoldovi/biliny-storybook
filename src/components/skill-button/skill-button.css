@@ -112,6 +112,22 @@
   line-height: 16px;
 }
 
+/* Current rank of an unlocked regular skill; ultimates and locked skills carry no badge. */
+.skill__rank {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  z-index: 2;
+  padding: 0 4px;
+  border: 1px solid var(--gold);
+  border-radius: var(--r-badge);
+  background: var(--badge-bg);
+  color: var(--gold-bright);
+  font-size: var(--fs-12);
+  line-height: 16px;
+  white-space: nowrap;
+}
+
 .skill[data-tone="ultimate"] .skill__cost {
   border-color: var(--gold);
   color: var(--gold-bright);

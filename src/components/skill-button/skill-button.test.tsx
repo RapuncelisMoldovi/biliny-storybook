@@ -49,4 +49,12 @@ describe("SkillButton", () => {
     expect(screen.getByRole("button", { name: "Выпад" })).toBeInTheDocument();
     expect(document.querySelector(".skill__cost")).toHaveTextContent("9");
   });
+
+  it("shows the current rank on the tile, in the accessible name and in the tooltip", () => {
+    render(<SkillButton {...skill} rank={2} />);
+    const button = screen.getByRole("button", { name: "Выпад, ранг 2" });
+    expect(button).toBeInTheDocument();
+    expect(document.querySelector(".skill__rank")).toHaveTextContent("р. 2");
+    expect(screen.getByRole("tooltip")).toHaveTextContent("Выпад · ранг 2");
+  });
 });

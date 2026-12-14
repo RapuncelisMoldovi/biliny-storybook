@@ -16,6 +16,8 @@ export type SkillButtonProps = {
   meta?: string;
   /** PNG dropped in later; while absent the square shows a placeholder. */
   icon?: string;
+  /** Level-derived rank for an unlocked regular skill; omit for attacks, prayers and ultimates. */
+  rank?: number;
   /** Placeholder mark, replaced by the painted PNG. */
   glyph?: string;
   /** Bar layout group; a new group gets extra space, the flee action sits on the right. */
@@ -41,6 +43,7 @@ export function SkillButton({
   cost,
   meta,
   icon,
+  rank,
   glyph,
   group,
   groupStart = false,
@@ -55,7 +58,7 @@ export function SkillButton({
       <button
         type="button"
         className="skill__button"
-        aria-label={name}
+        aria-label={rank ? `${name}, ранг ${rank}` : name}
         aria-describedby={tooltipId}
         disabled={disabled}
       >
@@ -66,11 +69,16 @@ export function SkillButton({
             <span className="skill__glyph">{glyph ?? "✦"}</span>
           </span>
         )}
+        {rank ? (
+          <span className="skill__rank" aria-hidden="true">
+            р. {rank}
+          </span>
+        ) : null}
         {cost ? <span className="skill__cost num">{cost}</span> : null}
       </button>
 
       <span className="skill__tooltip" id={tooltipId} role="tooltip">
-        <b className="skill__name">{name}</b>
+        <b className="skill__name">{rank ? `${name} · ранг ${rank}` : name}</b>
         <span className="skill__desc">{description}</span>
         {meta ? <span className="skill__meta">{meta}</span> : null}
       </span>

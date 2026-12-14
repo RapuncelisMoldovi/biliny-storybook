@@ -1,6 +1,8 @@
 /** Shared fixture data. Copied from the game design docs; the client never computes these. */
 import type { SkillButtonProps } from "../components/skill-button/skill-button";
 import type { MapPlace } from "../patterns/map-list/map-list";
+import type { HeroSkill } from "../patterns/hero-skills/hero-skills";
+import { SKILL_ART } from "../assets/skills";
 
 export const hero = {
   name: "Ведагор",
@@ -36,8 +38,8 @@ export const statuses = [
 ];
 
 export const prayers = [
-  { name: "Громовой удар", cost: 10, cooldown: 3 },
-  { name: "Пряжа", cost: 8, cooldown: 3 },
+  { name: "Пряжа", cost: 8, cooldown: 3, icon: SKILL_ART.pryazha },
+  { name: "Сглаз", cost: 8, cooldown: 3, icon: SKILL_ART.sglaz },
 ];
 
 export const logLines = [
@@ -54,57 +56,67 @@ export const combatSkills: SkillButtonProps[] = [
     description: "Обычный удар оружием. Не тратит дух.",
     tone: "attack",
     glyph: "⚔",
+    icon: SKILL_ART.attack,
     group: "attack",
   },
   {
     id: "lunge",
     name: "Выпад",
-    description: "Колющий удар с шагом вперёд: пробивает часть брони.",
+    description: "173% урона, пробитие 30%",
     tone: "skill",
     cost: "9",
     meta: "9 духа · кд 2",
     glyph: "➜",
+    icon: SKILL_ART.vypad,
+    rank: 2,
     group: "attack",
   },
   {
     id: "stance",
     name: "Стойка",
-    description: "Глухая защита: два раунда подряд входящий физический урон ниже вдвое.",
+    description: "Стойка: −57% физического урона на 2 р.",
     tone: "skill",
     cost: "кд 2",
     meta: "6 духа · кд 3",
     glyph: "◆",
+    icon: SKILL_ART.stoyka,
+    rank: 2,
     group: "attack",
     disabled: true,
   },
   {
     id: "call",
     name: "Боевой клич",
-    description: "Поднимает боевой дух: +40% к урону на 3 раунда.",
+    description: "Мощь: +46% к урону на 3 р.",
     tone: "skill",
     cost: "10",
     meta: "10 духа · кд 4",
     glyph: "✹",
+    icon: SKILL_ART.klich,
+    rank: 2,
     group: "attack",
   },
   {
     id: "slash",
     name: "Рассечение",
-    description: "Широкий удар, оставляет кровоточащую рану.",
+    description: "150% урона · Кровотечение",
     tone: "skill",
     cost: "11",
     meta: "11 духа · кд 3",
     glyph: "❖",
+    icon: SKILL_ART.rassechenie,
+    rank: 2,
     group: "attack",
   },
   {
     id: "crush",
     name: "Сокрушение",
-    description: "Обрушивает оружие на врага и оглушает его.",
+    description: "270% урона, пробитие 50% · Оглушение",
     tone: "ultimate",
     cost: "20",
     meta: "20 духа · раз за бой, с 3-го раунда",
     glyph: "⚡",
+    icon: SKILL_ART.sokrushenie,
     group: "attack",
   },
   {
@@ -115,6 +127,7 @@ export const combatSkills: SkillButtonProps[] = [
     cost: "8",
     meta: "8 духа · кд 3",
     glyph: "☾",
+    icon: SKILL_ART.pryazha,
     group: "prayer",
   },
   {
@@ -125,6 +138,7 @@ export const combatSkills: SkillButtonProps[] = [
     cost: "8",
     meta: "8 духа · кд 3",
     glyph: "✦",
+    icon: SKILL_ART.sglaz,
     group: "prayer",
   },
   {
@@ -133,6 +147,7 @@ export const combatSkills: SkillButtonProps[] = [
     description: "Прикрывается щитом до конца раунда: физический урон ниже вдвое, оглушение не сбивает с ног.",
     tone: "guard",
     glyph: "✚",
+    icon: SKILL_ART.guard,
     group: "utility",
   },
   {
@@ -143,6 +158,7 @@ export const combatSkills: SkillButtonProps[] = [
     cost: "1",
     meta: "1 заряд",
     glyph: "◍",
+    icon: SKILL_ART.potion_health,
     group: "utility",
   },
   {
@@ -151,7 +167,71 @@ export const combatSkills: SkillButtonProps[] = [
     description: "Уйти из боя. Это отступление, а не победа.",
     tone: "flee",
     glyph: "↩",
+    icon: SKILL_ART.flee,
     group: "flee",
+  },
+];
+
+export const heroSkills: HeroSkill[] = [
+  {
+    id: "vypad",
+    name: "Выпад",
+    icon: SKILL_ART.vypad,
+    unlock: 1,
+    ultimate: false,
+    rank: 2,
+    unlocked: true,
+    cost: 9,
+    cooldown: 2,
+    description: "173% урона, пробитие 30%",
+  },
+  {
+    id: "rassechenie",
+    name: "Рассечение",
+    icon: SKILL_ART.rassechenie,
+    unlock: 2,
+    ultimate: false,
+    rank: 2,
+    unlocked: true,
+    cost: 11,
+    cooldown: 3,
+    description: "150% урона · Кровотечение",
+  },
+  {
+    id: "stoyka",
+    name: "Стойка",
+    icon: SKILL_ART.stoyka,
+    unlock: 4,
+    ultimate: false,
+    rank: 2,
+    unlocked: true,
+    cost: 6,
+    cooldown: 3,
+    description: "Стойка: −57% физического урона на 2 р.",
+  },
+  {
+    id: "klich",
+    name: "Боевой клич",
+    icon: SKILL_ART.klich,
+    unlock: 6,
+    ultimate: false,
+    rank: null,
+    unlocked: false,
+    cost: 10,
+    cooldown: 4,
+    description: "Мощь: +40% к урону на 3 р.",
+  },
+  {
+    id: "sokrushenie",
+    name: "Сокрушение",
+    icon: SKILL_ART.sokrushenie,
+    unlock: 7,
+    ultimate: true,
+    rank: null,
+    unlocked: false,
+    cost: 20,
+    cooldown: 0,
+    description: "270% урона, пробитие 50% · Оглушение",
   },
 ];
 

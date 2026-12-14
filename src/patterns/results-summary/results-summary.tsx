@@ -1,6 +1,13 @@
 import { Button } from "../../components/button/button";
 import { Icon, type IconName } from "../../components/icon/icon";
 
+export type LevelUpDetails = {
+  level: number;
+  points: number;
+  unlockedSkills?: string[];
+  rankedSkills?: { name: string; rank: number }[];
+};
+
 export type ResultsOutcome = "win" | "loss" | "fled" | "cap";
 
 export type ResultsLootCard = {
@@ -16,7 +23,7 @@ export type ResultsProps = {
   rows: { label: string; value: string; icon?: IconName }[];
   loot?: string[];
   lootCards?: ResultsLootCard[];
-  levelUp?: boolean;
+  levelUp?: LevelUpDetails;
   onEquipLoot?: (id: string) => void;
   onContinue?: () => void;
 };
@@ -35,7 +42,7 @@ export function ResultsSummary({
   rows,
   loot = [],
   lootCards = [],
-  levelUp = false,
+  levelUp,
   onEquipLoot,
   onContinue,
 }: ResultsProps) {
@@ -47,7 +54,22 @@ export function ResultsSummary({
         <h2>{copy.heading}</h2>
         {subtitle ? <p className="muted results__subtitle">{subtitle}</p> : null}
       </div>
-      {levelUp ? <p className="stat-block__free">Новый уровень! Свободных очков: 1</p> : null}
+      {levelUp ? (
+        <div className="results__levelup" role="status">
+          <p className="results__levelup-title">Новый уровень: {levelUp.level}!</p>
+          <p>Получено очков характеристик: {levelUp.points}.</p>
+          {levelUp.unlockedSkills?.length ? (
+            <p>Открыты умения: {levelUp.unlockedSkills.join(", ")}.</p>
+          ) : null}
+          {levelUp.rankedSkills?.length ? (
+            <p>
+              Ранги повышены:{" "}
+              {levelUp.rankedSkills.map((skill) => `${skill.name} — ранг ${skill.rank}`).join(", ")}.
+            </p>
+          ) : null}
+          <p className="muted">Загляни в лист героя, чтобы вложить очки и посмотреть умения.</p>
+        </div>
+      ) : null}
       <div className="results__rows">
         {rows.map((row) => (
           <div className="results__row" key={row.label}>

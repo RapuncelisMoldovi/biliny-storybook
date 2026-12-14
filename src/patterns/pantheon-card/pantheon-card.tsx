@@ -1,10 +1,12 @@
 import { Button } from "../../components/button/button";
 import { Chip } from "../../components/chip/chip";
 
+export type PantheonPrayer = string | { name: string; icon?: string };
+
 export type PantheonCardProps = {
   god: string;
   boon: string;
-  prayers: string[];
+  prayers: PantheonPrayer[];
   selected?: boolean;
   locked?: boolean;
   onSelect?: () => void;
@@ -17,11 +19,15 @@ export function PantheonCard({ god, boon, prayers, selected = false, locked = fa
       <h3>{god}</h3>
       <p>{boon}</p>
       <div className="sb-row" style={{ gap: 4 }}>
-        {prayers.map((prayer) => (
-          <Chip key={prayer} tone="blue">
-            {prayer}
-          </Chip>
-        ))}
+        {prayers.map((prayer) => {
+          const item = typeof prayer === "string" ? { name: prayer } : prayer;
+          return (
+            <Chip key={item.name} tone="blue">
+              {item.icon ? <img className="pantheon-prayer__icon" src={item.icon} alt="" width={20} height={20} /> : null}
+              {item.name}
+            </Chip>
+          );
+        })}
       </div>
       <Button
         size="sm"

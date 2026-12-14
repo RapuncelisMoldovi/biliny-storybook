@@ -9,7 +9,9 @@ const meta = {
     docs: {
       description: {
         component:
-          "The expedition result for all four server outcomes (`complete`, `loss`, `fled`, `cap`): experience, silver, loot ready to equip from the bag, and return to the map.",
+          "The expedition result for all four server outcomes (`complete`, `loss`, `fled`, `cap`): experience, silver, " +
+          "loot ready to equip from the bag, and return to the map. A level-up names the new points, unlocked skills " +
+          "and rank-ups.",
       },
     },
   },
@@ -33,7 +35,24 @@ type Story = StoryObj<typeof meta>;
 
 export const Win: Story = {};
 
-export const LevelUp: Story = { args: { levelUp: true } };
+export const LevelUp: Story = {
+  args: { levelUp: { level: 2, points: 2, unlockedSkills: ["Рассечение"] } },
+};
+
+export const RankUp: Story = {
+  name: "Level up — rank rises",
+  args: {
+    levelUp: {
+      level: 5,
+      points: 2,
+      rankedSkills: [
+        { name: "Выпад", rank: 2 },
+        { name: "Рассечение", rank: 2 },
+        { name: "Стойка", rank: 2 },
+      ],
+    },
+  },
+};
 
 export const Loss: Story = {
   args: {

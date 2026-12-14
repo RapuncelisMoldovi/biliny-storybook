@@ -67,7 +67,10 @@ export function Button(props: ButtonProps) {
         title={props.title}
         aria-label={props["aria-label"]}
         aria-pressed={props["aria-pressed"]}
-        onClick={props.onClick}
+        aria-disabled={props.disabled ? true : undefined}
+        aria-busy={props.pending ? true : undefined}
+        tabIndex={props.disabled ? -1 : undefined}
+        onClick={props.disabled ? (event) => event.preventDefault() : props.onClick}
       >
         {body}
       </a>

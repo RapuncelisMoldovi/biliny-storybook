@@ -16,7 +16,7 @@ const meta = {
       },
     },
   },
-  args: { ...hero, statuses, prayers, footnotes: ["Покровители: Перун · Мокошь", "Ранги: Выпад 2 · Рассечение 2 · Стойка 2"] },
+  args: { ...hero, statuses, prayers, footnotes: ["Покровители: Мокошь · Велес", "Ранги: Выпад 2 · Рассечение 2 · Стойка 2"] },
 } satisfies Meta<typeof HeroRail>;
 
 export default meta;

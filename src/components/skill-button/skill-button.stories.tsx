@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import goldIcon from "../../assets/icons/gold.png";
+import { SKILL_ART } from "../../assets/skills";
 import { SkillButton } from "./skill-button";
 
 const meta = {
@@ -12,7 +12,8 @@ const meta = {
         component:
           "A 64 px square for one combat ability. The inside is a PNG when the art exists and a labelled placeholder " +
           "until then; the name and the description open in a tooltip on hover and on keyboard focus. The badge in the " +
-          "corner carries the cost, the cooldown or the charges. Gold marks the ultimate, blue marks a prayer.",
+          "corner carries the cost, the cooldown or the charges. Gold marks the ultimate, blue marks a prayer; " +
+          "an unlocked regular skill also shows its current rank in the top-right corner.",
       },
     },
   },
@@ -24,11 +25,13 @@ const meta = {
     cost: "9",
     meta: "9 духа · кд 2",
     glyph: "➜",
+    icon: SKILL_ART.vypad,
   },
   argTypes: {
     tone: { control: "select", options: ["attack", "skill", "ultimate", "prayer", "guard", "item", "flee"] },
     disabled: { control: "boolean" },
     open: { control: "boolean" },
+    rank: { control: "number" },
   },
 } satisfies Meta<typeof SkillButton>;
 
@@ -43,6 +46,12 @@ export const TooltipOpen: Story = {
   args: { open: true, edge: "center" },
 };
 
+/** Level 5 unlocks rank 2 for the regular skills and scales their description. */
+export const Ranked: Story = {
+  name: "Ranked — level 5",
+  args: { rank: 2, description: "173% урона, пробитие 30%", open: true },
+};
+
 export const Ultimate: Story = {
   args: {
     id: "crush",
@@ -52,6 +61,7 @@ export const Ultimate: Story = {
     cost: "20",
     meta: "20 духа · раз за бой, с 3-го раунда",
     glyph: "⚡",
+    icon: SKILL_ART.sokrushenie,
   },
 };
 
@@ -64,6 +74,7 @@ export const Prayer: Story = {
     cost: "8",
     meta: "8 духа · кд 3",
     glyph: "☾",
+    icon: SKILL_ART.pryazha,
   },
 };
 
@@ -75,12 +86,14 @@ export const Disabled: Story = {
     cost: "кд 2",
     meta: "6 духа · кд 3",
     glyph: "◆",
+    icon: SKILL_ART.stoyka,
     disabled: true,
     open: true,
   },
 };
 
-/** The slot is already a picture slot: drop a PNG into `icon` and the placeholder goes away. */
-export const WithImage: Story = {
-  args: { id: "demo", name: "Пример PNG", description: "Так выглядит настоящая картинка умения.", icon: goldIcon, cost: "8" },
+/** A skill without a painted PNG yet keeps the labelled placeholder and its glyph. */
+export const Placeholder: Story = {
+  name: "Placeholder without art",
+  args: { id: "demo", name: "Пример", description: "Так выглядит будущее умение без готовой картинки.", glyph: "✦", cost: "8" },
 };

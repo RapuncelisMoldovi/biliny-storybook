@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { SKILL_ART } from "../../assets/skills";
 import { PantheonCard } from "./pantheon-card";
 
 const meta = {
@@ -12,7 +13,11 @@ const meta = {
       },
     },
   },
-  args: { god: "Перун", boon: "+5% к урону", prayers: ["Громовой удар", "Клятва"] },
+  args: {
+    god: "Мокошь",
+    boon: "+15% к получаемому лечению",
+    prayers: [{ name: "Пряжа", icon: SKILL_ART.pryazha }, "Нить судьбы"],
+  },
 } satisfies Meta<typeof PantheonCard>;
 
 export default meta;
@@ -22,4 +27,11 @@ export const Available: Story = {};
 
 export const Selected: Story = { args: { selected: true } };
 
-export const Locked: Story = { args: { locked: true, god: "Велес", boon: "+10 к максимуму Духа" } };
+export const Locked: Story = {
+  args: {
+    locked: true,
+    god: "Велес",
+    boon: "+10 к максимуму Духа",
+    prayers: ["Навий шёпот", { name: "Сглаз", icon: SKILL_ART.sglaz }],
+  },
+};

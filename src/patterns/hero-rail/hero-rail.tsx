@@ -12,7 +12,7 @@ export type HeroRailProps = {
   hp: { value: number; max: number };
   sp: { value: number; max: number };
   statuses?: { label: string; tone: ChipTone }[];
-  prayers?: { name: string; cost: number; cooldown: number }[];
+  prayers?: { name: string; cost: number; cooldown: number; icon?: string }[];
   footnotes?: string[];
   /** The map adds its section list under the hero; combat passes nothing. */
   children?: ReactNode;
@@ -69,7 +69,10 @@ export function HeroRail({ name, cls, level, hp, sp, statuses = [], prayers = []
           <div className="prayers">
             {prayers.map((prayer) => (
               <Button key={prayer.name} className="prayer">
-                {prayer.name}
+                <span className="prayer__name">
+                  {prayer.icon ? <img className="prayer__icon" src={prayer.icon} alt="" width={24} height={24} /> : null}
+                  {prayer.name}
+                </span>
                 <span className="prayer__meta">
                   {prayer.cost} духа · кд {prayer.cooldown}
                 </span>

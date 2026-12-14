@@ -115,3 +115,18 @@ export const Link: Story = {
     onClick: (event) => event.preventDefault(),
   },
 };
+
+/** A disabled or pending anchor keeps link semantics but is inert: no tab stop, no navigation. */
+export const DisabledLink: Story = {
+  name: "Disabled and pending links",
+  render: () => row(
+    <>
+      <Button href="#hero" disabled>
+        Лист героя
+      </Button>
+      <Button href="#travel" pending>
+        Сохраняется
+      </Button>
+    </>,
+  ),
+};

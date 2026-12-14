@@ -16,6 +16,27 @@ describe("Button", () => {
     expect(screen.queryByRole("button")).toBeNull();
   });
 
+  it("makes a disabled anchor inert instead of leaving a live link", () => {
+    render(
+      <Button href="#hero" disabled>
+        Лист героя
+      </Button>,
+    );
+    const link = screen.getByRole("link", { name: "Лист героя" });
+    expect(link).toHaveAttribute("aria-disabled", "true");
+    expect(link).toHaveAttribute("tabindex", "-1");
+  });
+
+  it("marks a pending anchor with aria-busy and keeps its label", () => {
+    render(
+      <Button href="#hero" pending>
+        Сохраняется
+      </Button>,
+    );
+    const link = screen.getByRole("link", { name: "Сохраняется" });
+    expect(link).toHaveAttribute("aria-busy", "true");
+  });
+
   it("marks a pending action with aria-busy and keeps the label", () => {
     render(<Button pending>Сохраняется</Button>);
     const button = screen.getByRole("button", { name: "Сохраняется" });
