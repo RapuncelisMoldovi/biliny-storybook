@@ -157,7 +157,7 @@
     "components-map-legend": {
       "id": "components-map-legend",
       "name": "MapLegend",
-      "description": "The three marks in the corner of the Заречье map.",
+      "description": "The three cell states named under the Заречье hex field.",
       "docgen": {
         "$ref": "../services/core/docgen/components-map-legend.json#/components/components-map-legend"
       },
@@ -168,7 +168,7 @@
     "components-map-node": {
       "id": "components-map-node",
       "name": "MapNode",
-      "description": "Diamond pin from the Заречье map. The label sits under the pin.",
+      "description": "One destination of the Заречье hex field, as in the prototype: a button clipped to\nthe hexagon (so the hit area is the cell) followed by its mark. The mark draws outside\nthe clip: the state rings and the name plate. It never takes input.",
       "docgen": {
         "$ref": "../services/core/docgen/components-map-node.json#/components/components-map-node"
       },
@@ -179,7 +179,7 @@
     "components-map-route": {
       "id": "components-map-route",
       "name": "MapRoute",
-      "description": "The dashed preview from the hero's point to the chosen place. Not the map itself.",
+      "description": "The dashed preview from the hero's cell to the one being inspected, a straight line\nfrom the centre of one cell to the centre of the other. Not the field itself.",
       "docgen": {
         "$ref": "../services/core/docgen/components-map-route.json#/components/components-map-route"
       },
@@ -383,7 +383,7 @@
     "patterns-destination-card": {
       "id": "patterns-destination-card",
       "name": "DestinationCard",
-      "description": "The point card beside the Заречье map. Selection fills this card. The action is the\nonly control that enters the place; choosing a pin never moves the hero.",
+      "description": "The point card beside the Заречье map. Selection fills this card. The action is the\nonly control that enters the place; choosing a cell never moves the hero.",
       "docgen": {
         "$ref": "../services/core/docgen/patterns-destination-card.json#/components/patterns-destination-card"
       },
@@ -433,6 +433,28 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/patterns-hero-rail.json#/components/patterns-hero-rail"
+      }
+    },
+    "patterns-map-field": {
+      "id": "patterns-map-field",
+      "name": "MapField",
+      "description": "The middle column of the Заречье map: a flat field of pointy-top cells, one picture\nper cell, with the zoom tools, the wide bar and the legend. Selecting a cell moves\nthe selection only; the one action of a place lives on the destination card and on\nthe wide bar. Mist, ravens and the weather are the screen's ambient layer, not this.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-map-field.json#/components/patterns-map-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-map-field.json#/components/patterns-map-field"
+      }
+    },
+    "patterns-map-list": {
+      "id": "patterns-map-list",
+      "name": "MapList",
+      "description": "A frame too narrow for the hex field lists the same destinations with the same\nstates: the current one first, then the open ones. Each row is one large target.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-map-list.json#/components/patterns-map-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-map-list.json#/components/patterns-map-list"
       }
     },
     "patterns-merchant-offer": {

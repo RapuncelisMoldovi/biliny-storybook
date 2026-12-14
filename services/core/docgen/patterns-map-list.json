@@ -1,0 +1,157 @@
+{
+  "components": {
+    "patterns-map-list": {
+      "id": "patterns-map-list",
+      "path": "./src/patterns/map-list/map-list.stories.tsx",
+      "name": "MapList",
+      "description": "A frame too narrow for the hex field lists the same destinations with the same\nstates: the current one first, then the open ones. Each row is one large target.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapList",
+        "exportName": "MapList",
+        "filePath": "src/patterns/map-list/map-list.tsx",
+        "props": {
+          "places": {
+            "name": "places",
+            "required": true,
+            "type": {
+              "name": "readonly MapPlace[]",
+              "element": {
+                "name": "MapPlace"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapListProps",
+              "fileName": "src/patterns/map-list/map-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-list/map-list.tsx"
+              }
+            ]
+          },
+          "origin": {
+            "name": "origin",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Where the hero stands; its row says so and comes first.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapListProps",
+              "fileName": "src/patterns/map-list/map-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-list/map-list.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapListProps",
+              "fileName": "src/patterns/map-list/map-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-list/map-list.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapListProps",
+              "fileName": "src/patterns/map-list/map-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-list/map-list.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "places": {
+          "name": "places",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly MapPlace[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MapPlace"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly MapPlace[]"
+            }
+          }
+        },
+        "origin": {
+          "name": "origin",
+          "description": "Where the hero stands; its row says so and comes first.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

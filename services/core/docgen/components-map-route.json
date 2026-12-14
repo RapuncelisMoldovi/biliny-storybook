@@ -4,7 +4,7 @@
       "id": "components-map-route",
       "path": "./src/components/map-route/map-route.stories.tsx",
       "name": "MapRoute",
-      "description": "The dashed preview from the hero's point to the chosen place. Not the map itself.",
+      "description": "The dashed preview from the hero's cell to the one being inspected, a straight line\nfrom the centre of one cell to the centre of the other. Not the field itself.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "MapRoute",
@@ -40,6 +40,46 @@
                 "fileName": "src/components/map-route/map-route.tsx"
               }
             ]
+          },
+          "ends": {
+            "name": "ends",
+            "required": false,
+            "type": {
+              "name": "MapRouteEnds"
+            },
+            "description": "The two ends of the line. Default: the sample line between two neighbouring cells.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapRouteProps",
+              "fileName": "src/components/map-route/map-route.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-route/map-route.tsx"
+              }
+            ]
+          },
+          "embedded": {
+            "name": "embedded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Inside the hex field: no label and no size of its own. The field places the line.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MapRouteProps",
+              "fileName": "src/components/map-route/map-route.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-route/map-route.tsx"
+              }
+            ]
           }
         }
       },
@@ -62,6 +102,36 @@
             },
             "defaultValue": {
               "summary": "\"open\""
+            }
+          }
+        },
+        "ends": {
+          "name": "ends",
+          "description": "The two ends of the line. Default: the sample line between two neighbouring cells.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MapRouteEnds"
+          },
+          "table": {
+            "type": {
+              "summary": "MapRouteEnds"
+            }
+          }
+        },
+        "embedded": {
+          "name": "embedded",
+          "description": "Inside the hex field: no label and no size of its own. The field places the line.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
             }
           }
         }

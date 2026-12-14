@@ -4,18 +4,24 @@
       "id": "components-map-node",
       "name": "MapNode",
       "path": "./src/components/map-node/map-node.stories.tsx",
-      "import": "import { MapNode } from './map-node';",
+      "import": "import { MapNode } from './map-node';\nimport { HEX_ART } from '../../assets/map';",
       "stories": {
         "components-map-node--idle": {
           "id": "components-map-node--idle",
           "name": "Idle",
-          "snippet": "const Idle = () => <MapNode name=\"Заброшенная весь\" state=\"idle\" glyph=\"🏚️\" />;",
+          "snippet": "const Idle = () => (\n  <MapNode name=\"Заброшенная весь\" art={HEX_ART.ves} state=\"idle\" />\n);",
           "template": [
-            "const Idle = () => <MapNode",
+            "const Idle = () => (\n  <MapNode",
             {
               "kind": "attr",
               "arg": "name",
               "text": " name=\"Заброшенная весь\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": " art={HEX_ART.ves}",
               "space": " "
             },
             {
@@ -25,30 +31,24 @@
               "space": " "
             },
             {
-              "kind": "attr",
-              "arg": "glyph",
-              "text": " glyph=\"🏚️\"",
-              "space": " "
-            },
-            {
               "kind": "attrs",
               "spread": true,
               "except": [
                 "name",
-                "state",
-                "glyph"
+                "art",
+                "state"
               ],
               "separator": " ",
               "text": "",
               "space": " "
             },
-            " />;"
+            " />\n);"
           ]
         },
         "components-map-node--current": {
           "id": "components-map-node--current",
           "name": "Current",
-          "snippet": "const Current = () => (\n  <MapNode name=\"Острог\" state=\"current\" glyph=\"🏰\" sub=\"ты здесь\" />\n);",
+          "snippet": "const Current = () => (\n  <MapNode name=\"Острог\" art={HEX_ART.ostrog} state=\"current\" sub=\"ты здесь\" />\n);",
           "template": [
             "const Current = () => (\n  <MapNode",
             {
@@ -59,14 +59,14 @@
             },
             {
               "kind": "attr",
-              "arg": "state",
-              "text": " state=\"current\"",
+              "arg": "art",
+              "text": " art={HEX_ART.ostrog}",
               "space": " "
             },
             {
               "kind": "attr",
-              "arg": "glyph",
-              "text": " glyph=\"🏰\"",
+              "arg": "state",
+              "text": " state=\"current\"",
               "space": " "
             },
             {
@@ -80,8 +80,8 @@
               "spread": true,
               "except": [
                 "name",
+                "art",
                 "state",
-                "glyph",
                 "sub"
               ],
               "separator": " ",
@@ -94,7 +94,7 @@
         "components-map-node--selected": {
           "id": "components-map-node--selected",
           "name": "Selected",
-          "snippet": "const Selected = () => (\n  <MapNode name=\"Заброшенная весь\" state=\"selected\" glyph=\"🏚️\" />\n);",
+          "snippet": "const Selected = () => (\n  <MapNode name=\"Заброшенная весь\" art={HEX_ART.ves} state=\"selected\" />\n);",
           "template": [
             "const Selected = () => (\n  <MapNode",
             {
@@ -105,14 +105,14 @@
             },
             {
               "kind": "attr",
-              "arg": "state",
-              "text": " state=\"selected\"",
+              "arg": "art",
+              "text": " art={HEX_ART.ves}",
               "space": " "
             },
             {
               "kind": "attr",
-              "arg": "glyph",
-              "text": " glyph=\"🏚️\"",
+              "arg": "state",
+              "text": " state=\"selected\"",
               "space": " "
             },
             {
@@ -120,8 +120,8 @@
               "spread": true,
               "except": [
                 "name",
-                "state",
-                "glyph"
+                "art",
+                "state"
               ],
               "separator": " ",
               "text": "",
@@ -133,106 +133,113 @@
         "components-map-node--current-selected": {
           "id": "components-map-node--current-selected",
           "name": "Current Selected",
-          "snippet": "const CurrentSelected = () => (\n  <MapNode name=\"Острог\" state=\"current\" glyph=\"🏰\" sub=\"ты здесь\" selected />\n);",
+          "snippet": "const CurrentSelected = () => (\n  <MapNode\n    name=\"Острог\"\n    art={HEX_ART.ostrog}\n    state=\"current\"\n    sub=\"ты здесь\"\n    selected\n  />\n);",
           "template": [
             "const CurrentSelected = () => (\n  <MapNode",
             {
               "kind": "attr",
               "arg": "name",
-              "text": " name=\"Острог\"",
-              "space": " "
+              "text": "\n    name=\"Острог\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={HEX_ART.ostrog}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "state",
-              "text": " state=\"current\"",
-              "space": " "
-            },
-            {
-              "kind": "attr",
-              "arg": "glyph",
-              "text": " glyph=\"🏰\"",
-              "space": " "
+              "text": "\n    state=\"current\"",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "sub",
-              "text": " sub=\"ты здесь\"",
-              "space": " "
+              "text": "\n    sub=\"ты здесь\"",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "selected",
-              "text": " selected",
-              "space": " "
+              "text": "\n    selected",
+              "space": "\n    "
             },
             {
               "kind": "attrs",
               "spread": true,
               "except": [
                 "name",
+                "art",
                 "state",
-                "glyph",
                 "sub",
                 "selected"
               ],
-              "separator": " ",
+              "separator": "\n    ",
               "text": "",
-              "space": " "
+              "space": "\n    "
             },
-            " />\n);"
+            "\n  />\n);"
           ]
         },
         "components-map-node--locked": {
           "id": "components-map-node--locked",
           "name": "Locked",
-          "snippet": "const Locked = () => (\n  <MapNode name=\"Курган\" state=\"locked\" glyph=\"💀\" sub=\"нужен 6-й уровень\" />\n);",
+          "snippet": "const Locked = () => (\n  <MapNode\n    name=\"Курган\"\n    art={HEX_ART.kurgan}\n    state=\"locked\"\n    sub=\"6-й уровень\"\n    spoken=\"нужен 6-й уровень\"\n  />\n);",
           "template": [
             "const Locked = () => (\n  <MapNode",
             {
               "kind": "attr",
               "arg": "name",
-              "text": " name=\"Курган\"",
-              "space": " "
+              "text": "\n    name=\"Курган\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={HEX_ART.kurgan}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "state",
-              "text": " state=\"locked\"",
-              "space": " "
-            },
-            {
-              "kind": "attr",
-              "arg": "glyph",
-              "text": " glyph=\"💀\"",
-              "space": " "
+              "text": "\n    state=\"locked\"",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "sub",
-              "text": " sub=\"нужен 6-й уровень\"",
-              "space": " "
+              "text": "\n    sub=\"6-й уровень\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "spoken",
+              "text": "\n    spoken=\"нужен 6-й уровень\"",
+              "space": "\n    "
             },
             {
               "kind": "attrs",
               "spread": true,
               "except": [
                 "name",
+                "art",
                 "state",
-                "glyph",
-                "sub"
+                "sub",
+                "spoken"
               ],
-              "separator": " ",
+              "separator": "\n    ",
               "text": "",
-              "space": " "
+              "space": "\n    "
             },
-            " />\n);"
+            "\n  />\n);"
           ]
         },
         "components-map-node--later": {
           "id": "components-map-node--later",
           "name": "Later",
-          "snippet": "const Later = () => (\n  <MapNode name=\"Часовня\" state=\"later\" glyph=\"🕯️\" sub=\"экран позже\" />\n);",
+          "snippet": "const Later = () => (\n  <MapNode name=\"Часовня\" art={HEX_ART.chasovnya} state=\"later\" sub=\"позже\" />\n);",
           "template": [
             "const Later = () => (\n  <MapNode",
             {
@@ -243,20 +250,20 @@
             },
             {
               "kind": "attr",
+              "arg": "art",
+              "text": " art={HEX_ART.chasovnya}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
               "arg": "state",
               "text": " state=\"later\"",
               "space": " "
             },
             {
               "kind": "attr",
-              "arg": "glyph",
-              "text": " glyph=\"🕯️\"",
-              "space": " "
-            },
-            {
-              "kind": "attr",
               "arg": "sub",
-              "text": " sub=\"экран позже\"",
+              "text": " sub=\"позже\"",
               "space": " "
             },
             {
@@ -264,8 +271,8 @@
               "spread": true,
               "except": [
                 "name",
+                "art",
                 "state",
-                "glyph",
                 "sub"
               ],
               "separator": " ",
@@ -278,7 +285,7 @@
         "components-map-node--hovered": {
           "id": "components-map-node--hovered",
           "name": "Hovered",
-          "snippet": "const Hovered = () => (\n  <MapNode name=\"Тихий бор\" state=\"idle\" glyph=\"🌲\" raised />\n);",
+          "snippet": "const Hovered = () => (\n  <MapNode name=\"Тихий бор\" art={HEX_ART.bor} state=\"idle\" raised />\n);",
           "template": [
             "const Hovered = () => (\n  <MapNode",
             {
@@ -289,14 +296,14 @@
             },
             {
               "kind": "attr",
-              "arg": "state",
-              "text": " state=\"idle\"",
+              "arg": "art",
+              "text": " art={HEX_ART.bor}",
               "space": " "
             },
             {
               "kind": "attr",
-              "arg": "glyph",
-              "text": " glyph=\"🌲\"",
+              "arg": "state",
+              "text": " state=\"idle\"",
               "space": " "
             },
             {
@@ -310,8 +317,8 @@
               "spread": true,
               "except": [
                 "name",
+                "art",
                 "state",
-                "glyph",
                 "raised"
               ],
               "separator": " ",
@@ -324,9 +331,9 @@
         "components-map-node--all-states": {
           "id": "components-map-node--all-states",
           "name": "All States",
-          "snippet": "const AllStates = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 24 }}>\n    <MapNode name=\"Тихий бор\" state=\"idle\" glyph=\"🌲\" />\n    <MapNode name=\"Острог\" sub=\"ты здесь\" state=\"current\" glyph=\"🏰\" />\n    <MapNode name=\"Заброшенная весь\" state=\"selected\" glyph=\"🏚️\" />\n    <MapNode name=\"Острог\" sub=\"ты здесь\" state=\"current\" selected glyph=\"🏰\" />\n    <MapNode name=\"Курган\" sub=\"нужен 6-й уровень\" state=\"locked\" glyph=\"💀\" />\n    <MapNode name=\"Часовня\" sub=\"экран позже\" state=\"later\" glyph=\"🕯️\" />\n    <MapNode name=\"Поле\" sub=\"экран позже\" state=\"later\" glyph=\"⚔️\" />\n  </div>\n);",
+          "snippet": "const AllStates = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 48 }}>\n    <Slot>\n      <MapNode name=\"Тихий бор\" art={HEX_ART.bor} />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Острог\" art={HEX_ART.ostrog} sub=\"ты здесь\" state=\"current\" />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Заброшенная весь\" art={HEX_ART.ves} state=\"selected\" />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Острог\" art={HEX_ART.ostrog} sub=\"ты здесь\" state=\"current\" selected />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Курган\" art={HEX_ART.kurgan} sub=\"6-й уровень\" spoken=\"нужен 6-й уровень\" state=\"locked\" />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Часовня\" art={HEX_ART.chasovnya} sub=\"позже\" state=\"later\" />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Поле\" art={HEX_ART.pole} sub=\"позже\" state=\"later\" />\n    </Slot>\n  </div>\n);",
           "template": [
-            "const AllStates = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 24 }}>\n    <MapNode name=\"Тихий бор\" state=\"idle\" glyph=\"🌲\" />\n    <MapNode name=\"Острог\" sub=\"ты здесь\" state=\"current\" glyph=\"🏰\" />\n    <MapNode name=\"Заброшенная весь\" state=\"selected\" glyph=\"🏚️\" />\n    <MapNode name=\"Острог\" sub=\"ты здесь\" state=\"current\" selected glyph=\"🏰\" />\n    <MapNode name=\"Курган\" sub=\"нужен 6-й уровень\" state=\"locked\" glyph=\"💀\" />\n    <MapNode name=\"Часовня\" sub=\"экран позже\" state=\"later\" glyph=\"🕯️\" />\n    <MapNode name=\"Поле\" sub=\"экран позже\" state=\"later\" glyph=\"⚔️\" />\n  </div>\n);"
+            "const AllStates = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 48 }}>\n    <Slot>\n      <MapNode name=\"Тихий бор\" art={HEX_ART.bor} />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Острог\" art={HEX_ART.ostrog} sub=\"ты здесь\" state=\"current\" />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Заброшенная весь\" art={HEX_ART.ves} state=\"selected\" />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Острог\" art={HEX_ART.ostrog} sub=\"ты здесь\" state=\"current\" selected />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Курган\" art={HEX_ART.kurgan} sub=\"6-й уровень\" spoken=\"нужен 6-й уровень\" state=\"locked\" />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Часовня\" art={HEX_ART.chasovnya} sub=\"позже\" state=\"later\" />\n    </Slot>\n    <Slot>\n      <MapNode name=\"Поле\" art={HEX_ART.pole} sub=\"позже\" state=\"later\" />\n    </Slot>\n  </div>\n);"
           ]
         }
       }

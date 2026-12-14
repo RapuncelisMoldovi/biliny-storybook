@@ -9,7 +9,7 @@
         "patterns-destination-card--available": {
           "id": "patterns-destination-card--available",
           "name": "Available",
-          "snippet": "const Available = () => (\n  <DestinationCard\n    name=\"Заброшенная весь\"\n    summary=\"Локация 1–3-го уровня. Три боя; начало вылазки стоит 5 Сил.\"\n    facts={[\n      { label: \"Переход\", value: \"0 Сил\" },\n      { label: \"Вылазка\", value: \"3 боя · 5 Сил\" },\n    ]}\n    action={{ label: \"К вылазке (5 Сил)\", href: \"#expedition\" }}\n    art={vesArt}\n    kind=\"available\"\n  />\n);",
+          "snippet": "const Available = () => (\n  <DestinationCard\n    name=\"Заброшенная весь\"\n    summary=\"Локация 1–3-го уровня. Три боя; начало вылазки стоит 5 Сил. Дым стелется над покосившимися избами, а в погребах прячется нежить.\"\n    facts={[\n      { label: \"Переход\", value: \"0 Сил\" },\n      { label: \"Вылазка\", value: \"3 боя · 5 Сил\" },\n    ]}\n    action={{ label: \"К вылазке (5 Сил)\", href: \"#expedition\" }}\n    art={vesArt}\n    kind=\"available\"\n  />\n);",
           "template": [
             "const Available = () => (\n  <DestinationCard",
             {
@@ -21,7 +21,7 @@
             {
               "kind": "attr",
               "arg": "summary",
-              "text": "\n    summary=\"Локация 1–3-го уровня. Три боя; начало вылазки стоит 5 Сил.\"",
+              "text": "\n    summary=\"Локация 1–3-го уровня. Три боя; начало вылазки стоит 5 Сил. Дым стелется над покосившимися избами, а в погребах прячется нежить.\"",
               "space": "\n    "
             },
             {
@@ -69,7 +69,7 @@
         "patterns-destination-card--current": {
           "id": "patterns-destination-card--current",
           "name": "Current",
-          "snippet": "const Current = () => (\n  <DestinationCard\n    name=\"Острог\"\n    summary=\"Безопасный город: бесплатное полное лечение, торговец, Капище и лист героя.\"\n    facts={[\n      { label: \"Переход\", value: \"0 Сил\" },\n      { label: \"Лечение\", value: \"Бесплатно\" },\n    ]}\n    action={{ label: \"Войти в Острог (лечение)\", href: \"#ostrog\" }}\n    art={ostrogArt}\n    kind=\"current\"\n  />\n);",
+          "snippet": "const Current = () => (\n  <DestinationCard\n    name=\"Острог\"\n    summary=\"Безопасный город: бесплатное полное лечение, торговец, Капище и лист героя.\"\n    facts={[\n      { label: \"Переход\", value: \"0 Сил\" },\n      { label: \"Лечение\", value: \"Бесплатно\" },\n    ]}\n    action={{ label: \"Войти в Острог\", href: \"#ostrog\" }}\n    art={ostrogArt}\n    kind=\"current\"\n  />\n);",
           "template": [
             "const Current = () => (\n  <DestinationCard",
             {
@@ -93,7 +93,7 @@
             {
               "kind": "attr",
               "arg": "action",
-              "text": "\n    action={{ label: \"Войти в Острог (лечение)\", href: \"#ostrog\" }}",
+              "text": "\n    action={{ label: \"Войти в Острог\", href: \"#ostrog\" }}",
               "space": "\n    "
             },
             {
@@ -196,7 +196,7 @@
         "patterns-destination-card--later": {
           "id": "patterns-destination-card--later",
           "name": "Later",
-          "snippet": "const Later = () => (\n  <DestinationCard\n    name=\"Поле\"\n    summary=\"Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.\"\n    facts={[]}\n    action={undefined}\n    art={poleArt}\n    kind=\"later\"\n    reason=\"Экран позже\"\n  />\n);",
+          "snippet": "const Later = () => (\n  <DestinationCard\n    name=\"Поле\"\n    summary=\"Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.\"\n    facts={[]}\n    action={undefined}\n    art={poleArt}\n    kind=\"later\"\n    reason=\"Позже\"\n  />\n);",
           "template": [
             "const Later = () => (\n  <DestinationCard",
             {
@@ -238,7 +238,7 @@
             {
               "kind": "attr",
               "arg": "reason",
-              "text": "\n    reason=\"Экран позже\"",
+              "text": "\n    reason=\"Позже\"",
               "space": "\n    "
             },
             {
@@ -263,9 +263,9 @@
         "patterns-destination-card--all-kinds": {
           "id": "patterns-destination-card--all-kinds",
           "name": "All Kinds",
-          "snippet": "const AllKinds = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 16 }}>\n    <div style={{ width: 280 }}>\n      <DestinationCard {...raid} />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard\n        name=\"Острог\"\n        kind=\"current\"\n        summary=\"Безопасный город: бесплатное полное лечение, торговец, Капище и лист героя.\"\n        facts={[\n          { label: \"Переход\", value: \"0 Сил\" },\n          { label: \"Лечение\", value: \"Бесплатно\" },\n        ]}\n        action={{ label: \"Войти в Острог (лечение)\" }}\n      />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard name=\"Курган\" kind=\"locked\" reason=\"Нужен 6-й уровень\" summary=\"Локация 6–10-го уровня.\" />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard\n        name=\"Поле\"\n        kind=\"later\"\n        reason=\"Экран позже\"\n        summary=\"Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.\"\n      />\n    </div>\n  </div>\n);",
+          "snippet": "const AllKinds = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 16 }}>\n    <div style={{ width: 280 }}>\n      <DestinationCard {...raid} />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard\n        name=\"Острог\"\n        kind=\"current\"\n        summary=\"Безопасный город: бесплатное полное лечение, торговец, Капище и лист героя.\"\n        facts={[\n          { label: \"Переход\", value: \"0 Сил\" },\n          { label: \"Лечение\", value: \"Бесплатно\" },\n        ]}\n        action={{ label: \"Войти в Острог\" }}\n      />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard name=\"Курган\" kind=\"locked\" reason=\"Нужен 6-й уровень\" summary=\"Локация 6–10-го уровня.\" />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard\n        name=\"Поле\"\n        kind=\"later\"\n        reason=\"Позже\"\n        summary=\"Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.\"\n      />\n    </div>\n  </div>\n);",
           "template": [
-            "const AllKinds = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 16 }}>\n    <div style={{ width: 280 }}>\n      <DestinationCard {...raid} />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard\n        name=\"Острог\"\n        kind=\"current\"\n        summary=\"Безопасный город: бесплатное полное лечение, торговец, Капище и лист героя.\"\n        facts={[\n          { label: \"Переход\", value: \"0 Сил\" },\n          { label: \"Лечение\", value: \"Бесплатно\" },\n        ]}\n        action={{ label: \"Войти в Острог (лечение)\" }}\n      />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard name=\"Курган\" kind=\"locked\" reason=\"Нужен 6-й уровень\" summary=\"Локация 6–10-го уровня.\" />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard\n        name=\"Поле\"\n        kind=\"later\"\n        reason=\"Экран позже\"\n        summary=\"Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.\"\n      />\n    </div>\n  </div>\n);"
+            "const AllKinds = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"flex-start\", gap: 16 }}>\n    <div style={{ width: 280 }}>\n      <DestinationCard {...raid} />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard\n        name=\"Острог\"\n        kind=\"current\"\n        summary=\"Безопасный город: бесплатное полное лечение, торговец, Капище и лист героя.\"\n        facts={[\n          { label: \"Переход\", value: \"0 Сил\" },\n          { label: \"Лечение\", value: \"Бесплатно\" },\n        ]}\n        action={{ label: \"Войти в Острог\" }}\n      />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard name=\"Курган\" kind=\"locked\" reason=\"Нужен 6-й уровень\" summary=\"Локация 6–10-го уровня.\" />\n    </div>\n    <div style={{ width: 280 }}>\n      <DestinationCard\n        name=\"Поле\"\n        kind=\"later\"\n        reason=\"Позже\"\n        summary=\"Этот ориентир показывает будущее расширение карты. Сейчас здесь нет действий и наград.\"\n      />\n    </div>\n  </div>\n);"
           ]
         }
       }

@@ -1,0 +1,283 @@
+{
+  "components": {
+    "patterns-map-field": {
+      "id": "patterns-map-field",
+      "name": "MapField",
+      "path": "./src/patterns/map-field/map-field.stories.tsx",
+      "import": "import { MapField } from './map-field';\nimport { mapDestinations, mapOrigin } from '../../fixtures';",
+      "stories": {
+        "patterns-map-field--default": {
+          "id": "patterns-map-field--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <MapField\n    places={mapDestinations}\n    origin={mapOrigin}\n    defaultSelected=\"ves\"\n    defaultExpanded={false}\n    width={666}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <MapField",
+            {
+              "kind": "attr",
+              "arg": "places",
+              "text": "\n    places={mapDestinations}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "origin",
+              "text": "\n    origin={mapOrigin}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelected",
+              "text": "\n    defaultSelected=\"ves\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpanded",
+              "text": "\n    defaultExpanded={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={666}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "places",
+                "origin",
+                "defaultSelected",
+                "defaultExpanded",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "An open place is selected: a gold route from the hero's cell and the raid action."
+        },
+        "patterns-map-field--locked-selected": {
+          "id": "patterns-map-field--locked-selected",
+          "name": "Locked Selected",
+          "snippet": "const LockedSelected = () => (\n  <MapField\n    places={mapDestinations}\n    origin={mapOrigin}\n    defaultSelected=\"kurgan\"\n    defaultExpanded={false}\n    width={666}\n  />\n);",
+          "template": [
+            "const LockedSelected = () => (\n  <MapField",
+            {
+              "kind": "attr",
+              "arg": "places",
+              "text": "\n    places={mapDestinations}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "origin",
+              "text": "\n    origin={mapOrigin}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelected",
+              "text": "\n    defaultSelected=\"kurgan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpanded",
+              "text": "\n    defaultExpanded={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={666}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "places",
+                "origin",
+                "defaultSelected",
+                "defaultExpanded",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The place locked by level: a muted route and the reason in place of the action."
+        },
+        "patterns-map-field--current-selected": {
+          "id": "patterns-map-field--current-selected",
+          "name": "Current Selected",
+          "snippet": "const CurrentSelected = () => (\n  <MapField\n    places={mapDestinations}\n    origin={mapOrigin}\n    defaultSelected=\"ostrog\"\n    defaultExpanded={false}\n    width={666}\n  />\n);",
+          "template": [
+            "const CurrentSelected = () => (\n  <MapField",
+            {
+              "kind": "attr",
+              "arg": "places",
+              "text": "\n    places={mapDestinations}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "origin",
+              "text": "\n    origin={mapOrigin}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelected",
+              "text": "\n    defaultSelected=\"ostrog\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpanded",
+              "text": "\n    defaultExpanded={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={666}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "places",
+                "origin",
+                "defaultSelected",
+                "defaultExpanded",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The hero's own point is selected: no route, and «Войти в Острог»."
+        },
+        "patterns-map-field--expanded": {
+          "id": "patterns-map-field--expanded",
+          "name": "Expanded",
+          "snippet": "const Expanded = () => (\n  <MapField\n    places={mapDestinations}\n    origin={mapOrigin}\n    defaultSelected=\"ves\"\n    defaultExpanded\n    width={666}\n  />\n);",
+          "template": [
+            "const Expanded = () => (\n  <MapField",
+            {
+              "kind": "attr",
+              "arg": "places",
+              "text": "\n    places={mapDestinations}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "origin",
+              "text": "\n    origin={mapOrigin}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelected",
+              "text": "\n    defaultSelected=\"ves\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpanded",
+              "text": "\n    defaultExpanded",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={666}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "places",
+                "origin",
+                "defaultSelected",
+                "defaultExpanded",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "After «На всю ширину»: the frame fills its row and the bar carries the selection and the action."
+        },
+        "patterns-map-field--narrow": {
+          "id": "patterns-map-field--narrow",
+          "name": "Narrow",
+          "snippet": "const Narrow = () => (\n  <MapField\n    places={mapDestinations}\n    origin={mapOrigin}\n    defaultSelected=\"ves\"\n    defaultExpanded={false}\n    width={512}\n  />\n);",
+          "template": [
+            "const Narrow = () => (\n  <MapField",
+            {
+              "kind": "attr",
+              "arg": "places",
+              "text": "\n    places={mapDestinations}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "origin",
+              "text": "\n    origin={mapOrigin}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelected",
+              "text": "\n    defaultSelected=\"ves\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultExpanded",
+              "text": "\n    defaultExpanded={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={512}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "places",
+                "origin",
+                "defaultSelected",
+                "defaultExpanded",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "A column too narrow for the field (512 px keeps 85 %): the list, without zoom tools."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

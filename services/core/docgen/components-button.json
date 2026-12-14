@@ -346,6 +346,25 @@
                 "fileName": "src/components/button/button.tsx"
               }
             ]
+          },
+          "aria-pressed": {
+            "name": "aria-pressed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "A toggle, not a one-shot action: «На всю ширину» and the like. Forwarded, like `aria-label`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
           }
         }
       },
@@ -576,6 +595,19 @@
           "table": {
             "type": {
               "summary": "string"
+            }
+          }
+        },
+        "aria-pressed": {
+          "name": "aria-pressed",
+          "description": "A toggle, not a one-shot action: «На всю ширину» and the like. Forwarded, like `aria-label`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         }

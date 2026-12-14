@@ -4,7 +4,7 @@
       "id": "components-map-node",
       "path": "./src/components/map-node/map-node.stories.tsx",
       "name": "MapNode",
-      "description": "Diamond pin from the Заречье map. The label sits under the pin.",
+      "description": "One destination of the Заречье hex field, as in the prototype: a button clipped to\nthe hexagon (so the hit area is the cell) followed by its mark. The mark draws outside\nthe clip: the state rings and the name plate. It never takes input.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "MapNode",
@@ -30,13 +30,51 @@
               }
             ]
           },
+          "art": {
+            "name": "art",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The cell picture: one of `HEX_ART`, shown whole and masked to the hexagon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          },
           "sub": {
             "name": "sub",
             "required": false,
             "type": {
               "name": "string"
             },
-            "description": "",
+            "description": "The second plate line: «ты здесь», «6-й уровень» or «позже».",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          },
+          "spoken": {
+            "name": "spoken",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "What a screen reader hears after the name. Defaults to the status phrase or `sub`.",
             "defaultValue": null,
             "parent": {
               "name": "MapNodeProps",
@@ -73,7 +111,7 @@
                 }
               ]
             },
-            "description": "Prototype pin: idle, the hero's current point, the selected point, locked, or later.",
+            "description": "Prototype cell: open, the hero's current point, the selected point, locked, or later.",
             "defaultValue": {
               "value": "\"idle\""
             },
@@ -94,7 +132,7 @@
             "type": {
               "name": "boolean"
             },
-            "description": "The chosen pin. Independent of `state`, so the hero's current point can also be selected.\n`state=\"selected\"` already marks the pin.",
+            "description": "The chosen cell. Independent of `state`, so the hero's current point can also be selected.\n`state=\"selected\"` already marks the cell.",
             "defaultValue": {
               "value": "false"
             },
@@ -115,7 +153,7 @@
             "type": {
               "name": "boolean"
             },
-            "description": "Paints the raised hover, for the story where the pointer is not on the pin.",
+            "description": "Paints the hover ring and the brightened picture, for a story where the pointer is not on the cell.",
             "defaultValue": {
               "value": "false"
             },
@@ -130,16 +168,33 @@
               }
             ]
           },
-          "glyph": {
-            "name": "glyph",
+          "style": {
+            "name": "style",
             "required": false,
             "type": {
-              "name": "string"
+              "name": "CSSProperties"
+            },
+            "description": "Places the cell inside a field, in stage pixels.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapNodeProps",
+              "fileName": "src/components/map-node/map-node.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/map-node/map-node.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
             },
             "description": "",
-            "defaultValue": {
-              "value": "\"◆\""
-            },
+            "defaultValue": null,
             "parent": {
               "name": "MapNodeProps",
               "fileName": "src/components/map-node/map-node.tsx"
@@ -167,9 +222,35 @@
             }
           }
         },
+        "art": {
+          "name": "art",
+          "description": "The cell picture: one of `HEX_ART`, shown whole and masked to the hexagon.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
         "sub": {
           "name": "sub",
-          "description": "",
+          "description": "The second plate line: «ты здесь», «6-й уровень» or «позже».",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "spoken": {
+          "name": "spoken",
+          "description": "What a screen reader hears after the name. Defaults to the status phrase or `sub`.",
           "type": {
             "required": false,
             "name": "string"
@@ -182,7 +263,7 @@
         },
         "state": {
           "name": "state",
-          "description": "Prototype pin: idle, the hero's current point, the selected point, locked, or later.",
+          "description": "Prototype cell: open, the hero's current point, the selected point, locked, or later.",
           "type": {
             "required": false,
             "raw": "\"idle\" | \"current\" | \"selected\" | \"locked\" | \"later\"",
@@ -206,7 +287,7 @@
         },
         "selected": {
           "name": "selected",
-          "description": "The chosen pin. Independent of `state`, so the hero's current point can also be selected.\n`state=\"selected\"` already marks the pin.",
+          "description": "The chosen cell. Independent of `state`, so the hero's current point can also be selected.\n`state=\"selected\"` already marks the cell.",
           "type": {
             "required": false,
             "name": "boolean"
@@ -222,7 +303,7 @@
         },
         "raised": {
           "name": "raised",
-          "description": "Paints the raised hover, for the story where the pointer is not on the pin.",
+          "description": "Paints the hover ring and the brightened picture, for a story where the pointer is not on the cell.",
           "type": {
             "required": false,
             "name": "boolean"
@@ -236,19 +317,31 @@
             }
           }
         },
-        "glyph": {
-          "name": "glyph",
-          "description": "",
+        "style": {
+          "name": "style",
+          "description": "Places the cell inside a field, in stage pixels.",
           "type": {
             "required": false,
-            "name": "string"
+            "name": "other",
+            "value": "CSSProperties"
           },
           "table": {
             "type": {
-              "summary": "string"
-            },
-            "defaultValue": {
-              "summary": "\"◆\""
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
             }
           }
         }

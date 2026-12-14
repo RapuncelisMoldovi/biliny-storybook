@@ -4,7 +4,7 @@
       "id": "components-map-legend",
       "path": "./src/components/map-legend/map-legend.stories.tsx",
       "name": "MapLegend",
-      "description": "The three marks in the corner of the Заречье map.",
+      "description": "The three cell states named under the Заречье hex field.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "MapLegend",

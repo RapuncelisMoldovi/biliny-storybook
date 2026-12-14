@@ -59,9 +59,9 @@
         "components-map-route--both": {
           "id": "components-map-route--both",
           "name": "Both",
-          "snippet": "const Both = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"center\", gap: 24 }}>\n    <MapRoute tone=\"open\" />\n    <MapRoute tone=\"closed\" />\n  </div>\n);",
+          "snippet": "const Both = () => (\n  <div className=\"sb-col\" style={{ alignItems: \"center\", gap: 24 }}>\n    <MapRoute tone=\"open\" />\n    <MapRoute tone=\"closed\" />\n  </div>\n);",
           "template": [
-            "const Both = () => (\n  <div className=\"sb-row\" style={{ alignItems: \"center\", gap: 24 }}>\n    <MapRoute tone=\"open\" />\n    <MapRoute tone=\"closed\" />\n  </div>\n);"
+            "const Both = () => (\n  <div className=\"sb-col\" style={{ alignItems: \"center\", gap: 24 }}>\n    <MapRoute tone=\"open\" />\n    <MapRoute tone=\"closed\" />\n  </div>\n);"
           ]
         }
       }

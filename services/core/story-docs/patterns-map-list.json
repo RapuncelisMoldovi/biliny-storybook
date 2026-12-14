@@ -1,0 +1,130 @@
+{
+  "components": {
+    "patterns-map-list": {
+      "id": "patterns-map-list",
+      "name": "MapList",
+      "path": "./src/patterns/map-list/map-list.stories.tsx",
+      "import": "import { MapList } from './map-list';\nimport { mapDestinations, mapOrigin } from '../../fixtures';",
+      "stories": {
+        "patterns-map-list--default": {
+          "id": "patterns-map-list--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <MapList places={mapDestinations} origin={mapOrigin} selected=\"ves\" />\n);",
+          "template": [
+            "const Default = () => (\n  <MapList",
+            {
+              "kind": "attr",
+              "arg": "places",
+              "text": " places={mapDestinations}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "origin",
+              "text": " origin={mapOrigin}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"ves\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "places",
+                "origin",
+                "selected"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-map-list--locked-selected": {
+          "id": "patterns-map-list--locked-selected",
+          "name": "Locked Selected",
+          "snippet": "const LockedSelected = () => (\n  <MapList places={mapDestinations} origin={mapOrigin} selected=\"kurgan\" />\n);",
+          "template": [
+            "const LockedSelected = () => (\n  <MapList",
+            {
+              "kind": "attr",
+              "arg": "places",
+              "text": " places={mapDestinations}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "origin",
+              "text": " origin={mapOrigin}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"kurgan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "places",
+                "origin",
+                "selected"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-map-list--current-selected": {
+          "id": "patterns-map-list--current-selected",
+          "name": "Current Selected",
+          "snippet": "const CurrentSelected = () => (\n  <MapList places={mapDestinations} origin={mapOrigin} selected=\"ostrog\" />\n);",
+          "template": [
+            "const CurrentSelected = () => (\n  <MapList",
+            {
+              "kind": "attr",
+              "arg": "places",
+              "text": " places={mapDestinations}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "origin",
+              "text": " origin={mapOrigin}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected=\"ostrog\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "places",
+                "origin",
+                "selected"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -4,7 +4,7 @@
       "id": "patterns-destination-card",
       "path": "./src/patterns/destination-card/destination-card.stories.tsx",
       "name": "DestinationCard",
-      "description": "The point card beside the Заречье map. Selection fills this card. The action is the\nonly control that enters the place; choosing a pin never moves the hero.",
+      "description": "The point card beside the Заречье map. Selection fills this card. The action is the\nonly control that enters the place; choosing a cell never moves the hero.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "DestinationCard",

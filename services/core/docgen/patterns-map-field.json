@@ -1,0 +1,203 @@
+{
+  "components": {
+    "patterns-map-field": {
+      "id": "patterns-map-field",
+      "path": "./src/patterns/map-field/map-field.stories.tsx",
+      "name": "MapField",
+      "description": "The middle column of the Заречье map: a flat field of pointy-top cells, one picture\nper cell, with the zoom tools, the wide bar and the legend. Selecting a cell moves\nthe selection only; the one action of a place lives on the destination card and on\nthe wide bar. Mist, ravens and the weather are the screen's ambient layer, not this.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapField",
+        "exportName": "MapField",
+        "filePath": "src/patterns/map-field/map-field.tsx",
+        "props": {
+          "places": {
+            "name": "places",
+            "required": true,
+            "type": {
+              "name": "readonly MapPlace[]",
+              "element": {
+                "name": "MapPlace"
+              }
+            },
+            "description": "The destinations of the field. Each one stands on the cell its `col` and `row` name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapFieldProps",
+              "fileName": "src/patterns/map-field/map-field.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-field/map-field.tsx"
+              }
+            ]
+          },
+          "origin": {
+            "name": "origin",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Where the hero stands. The mark of this cell never moves with the selection.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapFieldProps",
+              "fileName": "src/patterns/map-field/map-field.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-field/map-field.tsx"
+              }
+            ]
+          },
+          "defaultSelected": {
+            "name": "defaultSelected",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"ves\""
+            },
+            "parent": {
+              "name": "MapFieldProps",
+              "fileName": "src/patterns/map-field/map-field.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-field/map-field.tsx"
+              }
+            ]
+          },
+          "defaultExpanded": {
+            "name": "defaultExpanded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The wide view, as after «На всю ширину»: the frame fills its row and shows the bar.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MapFieldProps",
+              "fileName": "src/patterns/map-field/map-field.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-field/map-field.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Content width of the frame's column, as the screen measured it. Default: the 1440 map column.",
+            "defaultValue": {
+              "value": "MAP_FRAME.width"
+            },
+            "parent": {
+              "name": "MapFieldProps",
+              "fileName": "src/patterns/map-field/map-field.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/patterns/map-field/map-field.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "places": {
+          "name": "places",
+          "description": "The destinations of the field. Each one stands on the cell its `col` and `row` name.",
+          "type": {
+            "required": true,
+            "raw": "readonly MapPlace[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MapPlace"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly MapPlace[]"
+            }
+          }
+        },
+        "origin": {
+          "name": "origin",
+          "description": "Where the hero stands. The mark of this cell never moves with the selection.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultSelected": {
+          "name": "defaultSelected",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"ves\""
+            }
+          }
+        },
+        "defaultExpanded": {
+          "name": "defaultExpanded",
+          "description": "The wide view, as after «На всю ширину»: the frame fills its row and shows the bar.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Content width of the frame's column, as the screen measured it. Default: the 1440 map column.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "MAP_FRAME.width"
+            }
+          }
+        }
+      }
+    }
+  }
+}

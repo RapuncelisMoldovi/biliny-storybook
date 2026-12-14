@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{k as t}from"./iframe-0fubBRUu.js";function n(){return(0,r.jsx)(`div`,{className:`knot`,role:`separator`,children:(0,r.jsx)(`span`,{"aria-hidden":`true`})})}var r;function i(){return(i=e((()=>{r=t()})))()}export{i as n,n as t};
